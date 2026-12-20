@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:10:36Z",
+ "updated": "2026-12-20T12:16:41Z",
  "source": "wp-json",
  "notices": [
   {
@@ -560,7 +560,7 @@
   },
   {
    "id": "d7cb1026421d",
-   "cat": "u",
+   "cat": "p",
    "title": "Executive (Finacle Operations)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
@@ -571,7 +571,7 @@
   },
   {
    "id": "95f5171e7d2a",
-   "cat": "u",
+   "cat": "p",
    "title": "Lead System Administrator (IT EDP Department)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
@@ -582,7 +582,7 @@
   },
   {
    "id": "d16ae96c0534",
-   "cat": "u",
+   "cat": "p",
    "title": "Lead Support Engineer (IT GRC)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
@@ -593,7 +593,7 @@
   },
   {
    "id": "4420c9af77d5",
-   "cat": "u",
+   "cat": "p",
    "title": "Executive (Finance Treasury)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
@@ -604,7 +604,7 @@
   },
   {
    "id": "53ffb89ef81b",
-   "cat": "u",
+   "cat": "p",
    "title": "Commercial Bank Internship Opportunities 2026",
    "org": null,
    "date": "2026-12-10",
@@ -615,7 +615,7 @@
   },
   {
    "id": "5034fc798aa9",
-   "cat": "u",
+   "cat": "p",
    "title": "IT Procurement Specialist",
    "org": "Commercial Bank",
    "date": "2026-12-10",
@@ -626,7 +626,7 @@
   },
   {
    "id": "2e9f481a1a07",
-   "cat": "u",
+   "cat": "p",
    "title": "Executive Officer (Talent Development)",
    "org": "Commercial Bank",
    "date": "2026-12-10",
@@ -637,7 +637,7 @@
   },
   {
    "id": "7aed1da55c05",
-   "cat": "u",
+   "cat": "g",
    "title": "Head of Digital",
    "org": "Peoples Bank",
    "date": "2026-12-10",
@@ -648,7 +648,7 @@
   },
   {
    "id": "7626092f41a0",
-   "cat": "u",
+   "cat": "g",
    "title": "Works Engineer, Project Manager",
    "org": "Wayamba University of Sri Lanka",
    "date": "2026-12-10",
@@ -659,7 +659,7 @@
   },
   {
    "id": "bb4a8ff82aaf",
-   "cat": "u",
+   "cat": "g",
    "title": "Garden Labor",
    "org": "Telecommunications Regulatory Commission",
    "date": "2026-12-09",
@@ -670,7 +670,7 @@
   },
   {
    "id": "46e91f7596b3",
-   "cat": "u",
+   "cat": "g",
    "title": "Hydrogeologist",
    "org": "Water Resources Board",
    "date": "2026-12-09",
@@ -680,8 +680,85 @@
    "modified": "2026-12-09T11:12:41"
   },
   {
+   "id": "b097d67b128d",
+   "cat": "g",
+   "title": "Northern Province Graduate Teaching Vacancies 2026/2027",
+   "org": "Recruitment of Bachelor of Education (BEd) Graduates",
+   "date": "2026-12-08",
+   "closing": "2026-12-22",
+   "url": "https://www.gazette.lk/2026/12/northern-province-graduate-teaching-vacancies-2026-2027-recruitment-of-bachelor-of-education-bed-graduates.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-08T14:41:31"
+  },
+  {
+   "id": "9d39127c0e4e",
+   "cat": "g",
+   "title": "Management Assistant, Flying Squad Officer, OIC (Bus Stand)",
+   "org": "Northern Province Road Passenger Transport Authority",
+   "date": "2026-12-08",
+   "closing": "2026-12-14",
+   "url": "https://www.gazette.lk/2026/12/management-assistant-flying-squad-officer-oic-bus-stand-northern-province-road-passenger-transport-authority-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-08T14:21:38"
+  },
+  {
+   "id": "150f53b216f4",
+   "cat": "g",
+   "title": "Labour",
+   "org": "Department of Probation and Child Care Services, Eastern Province",
+   "date": "2026-12-08",
+   "closing": "2026-12-15",
+   "url": "https://www.gazette.lk/2026/12/labour-department-of-probation-and-child-care-services-eastern-province-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-08T13:40:24"
+  },
+  {
+   "id": "952d916824ba",
+   "cat": "g",
+   "title": "Cook",
+   "org": "Department of Probation and Child Care Services, Eastern Province",
+   "date": "2026-12-08",
+   "closing": "2026-12-15",
+   "url": "https://www.gazette.lk/2026/12/cook-department-of-probation-and-child-care-services-eastern-province-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-08T13:32:52"
+  },
+  {
+   "id": "441c9c7763cc",
+   "cat": "g",
+   "title": "Internal Auditor, Protection Officer, Communication Officer, Assistant Safe House Keeper",
+   "org": "National Authority for the Protection of Victims of Crime and Witnesses",
+   "date": "2026-12-08",
+   "closing": "2026-12-29",
+   "url": "https://www.gazette.lk/2026/12/internal-auditor-protection-officer-communication-officer-assistant-safe-house-keeper-national-authority-for-the-protection-of-victims-of-crime-and-witnesses-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-08T12:45:30"
+  },
+  {
+   "id": "e77547303284",
+   "cat": "g",
+   "title": "Fitter",
+   "org": "Sri Lanka Thriposha Limited Job",
+   "date": "2026-12-08",
+   "closing": "2026-12-18",
+   "url": "https://www.gazette.lk/2026/12/fitter-sri-lanka-thriposha-limited-job-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-08T11:24:03"
+  },
+  {
+   "id": "c451b8a69e24",
+   "cat": "g",
+   "title": "Tourism Promotion Officer, Project Assistant, Managing Director",
+   "org": "Ruhunu Tourist Bureau",
+   "date": "2026-12-08",
+   "closing": "2026-12-22",
+   "url": "https://www.gazette.lk/2026/12/tourism-promotion-officer-project-assistant-managing-director-ruhunu-tourist-bureau-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-08T11:05:24"
+  },
+  {
    "id": "3ef3e601c09e",
-   "cat": "u",
+   "cat": "p",
    "title": "Senior Relationship Manager",
    "org": "Seylan Bank",
    "date": "2026-12-08",
@@ -692,7 +769,7 @@
   },
   {
    "id": "7796863e2227",
-   "cat": "u",
+   "cat": "g",
    "title": "Quantity Surveyor / Senior Engineering Assistant",
    "org": "Urban Development Authority (UDA)",
    "date": "2026-12-08",
@@ -703,7 +780,7 @@
   },
   {
    "id": "b1b721b1a065",
-   "cat": "u",
+   "cat": "g",
    "title": "Director General (Special Grade)",
    "org": "Ministry of Rural Development, Social Security and Community Empowerment",
    "date": "2026-12-08",
@@ -711,6 +788,161 @@
    "url": "https://www.gazette.lk/2026/12/director-general-special-grade-ministry-of-rural-development-social-security-and-community-empowerment-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-08T14:50:18"
+  },
+  {
+   "id": "de590717682d",
+   "cat": "g",
+   "title": "Director General (DG) / Chief Executive Officer (CEO)",
+   "org": "Office for Reparations",
+   "date": "2026-12-06",
+   "closing": "2026-12-21",
+   "url": "https://www.gazette.lk/2026/12/director-general-dg-chief-executive-officer-ceo-office-for-reparations-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T18:02:25"
+  },
+  {
+   "id": "7a9ccf334bf2",
+   "cat": "g",
+   "title": "Assistant Director / Deputy Director (Project)",
+   "org": "Office for Reparations",
+   "date": "2026-12-06",
+   "closing": "2026-12-21",
+   "url": "https://www.gazette.lk/2026/12/assistant-director-deputy-director-project-office-for-reparations-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T17:59:54"
+  },
+  {
+   "id": "5626c1938bce",
+   "cat": "g",
+   "title": "Lake House Journalist Vacancies 2026",
+   "org": null,
+   "date": "2026-12-06",
+   "closing": "2026-12-13",
+   "url": "https://www.gazette.lk/2026/12/lake-house-journalist-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T16:09:06"
+  },
+  {
+   "id": "4551906c3d2a",
+   "cat": "g",
+   "title": "Driver",
+   "org": "Ministry of Finance, Planning and Economic Development",
+   "date": "2026-12-06",
+   "closing": "2026-12-14",
+   "url": "https://www.gazette.lk/2026/12/driver-ministry-of-finance-planning-and-economic-development-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-08T14:57:18"
+  },
+  {
+   "id": "2a70f86f5ba4",
+   "cat": "g",
+   "title": "Nursing Officer, Carpenter",
+   "org": "ITUM",
+   "date": "2026-12-06",
+   "closing": "2026-12-30",
+   "url": "https://www.gazette.lk/2026/12/nursing-officer-carpenter-itum-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T15:43:34"
+  },
+  {
+   "id": "20efac45d47d",
+   "cat": "g",
+   "title": "Works Superintendent, Laboratory Attendant, Gymnasium Attendant, Craft Demonstrator, Blacksmith, Tinsmith",
+   "org": "ITUM",
+   "date": "2026-12-06",
+   "closing": "2026-12-30",
+   "url": "https://www.gazette.lk/2026/12/works-superintendent-laboratory-attendant-gymnasium-attendant-craft-demonstrator-blacksmith-tinsmith-itum-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T15:39:03"
+  },
+  {
+   "id": "f6a64f21f0e0",
+   "cat": "g",
+   "title": "Vice Chancellor",
+   "org": "University of Vavuniya",
+   "date": "2026-12-06",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/vice-chancellor-university-of-vavuniya-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T15:17:06",
+   "ctry": 1
+  },
+  {
+   "id": "70d13aca0c16",
+   "cat": "g",
+   "title": "Internal Auditor, Deputy General Manager",
+   "org": "State Pharmaceuticals Manufacturing Corporation (SPMC)",
+   "date": "2026-12-06",
+   "closing": "2026-12-16",
+   "url": "https://www.gazette.lk/2026/12/internal-auditor-deputy-general-manager-state-pharmaceuticals-manufacturing-corporation-spmc-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T15:04:58"
+  },
+  {
+   "id": "1ee953d80473",
+   "cat": "g",
+   "title": "Administrative Officer, Project Manager",
+   "org": "University of Sri Jayewardenepura",
+   "date": "2026-12-06",
+   "closing": "2026-12-21",
+   "url": "https://www.gazette.lk/2026/12/administrative-officer-project-manager-university-of-sri-jayewardenepura-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T14:52:50"
+  },
+  {
+   "id": "bc4ac3c66d2a",
+   "cat": "g",
+   "title": "Programme Manager (PCBS)",
+   "org": "University of Sri Jayewardenepura",
+   "date": "2026-12-06",
+   "closing": "2026-12-18",
+   "url": "https://www.gazette.lk/2026/12/programme-manager-pcbs-university-of-sri-jayewardenepura-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T14:47:42"
+  },
+  {
+   "id": "419e18911621",
+   "cat": "g",
+   "title": "Instructor in English",
+   "org": "University College Batangala",
+   "date": "2026-12-06",
+   "closing": "2026-12-21",
+   "url": "https://www.gazette.lk/2026/12/instructor-in-english-university-college-batangala-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T14:05:22"
+  },
+  {
+   "id": "81d6d974d447",
+   "cat": "g",
+   "title": "Head of Security",
+   "org": "Bank of Ceylon (BOC)",
+   "date": "2026-12-06",
+   "closing": "2026-12-19",
+   "url": "https://www.gazette.lk/2026/12/head-of-security-bank-of-ceylon-boc-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T13:51:37"
+  },
+  {
+   "id": "0112cb313423",
+   "cat": "g",
+   "title": "Legal Officer",
+   "org": "Sri Lanka Bureau of Foreign Employment",
+   "date": "2026-12-06",
+   "closing": "2026-12-21",
+   "url": "https://www.gazette.lk/2026/12/legal-officer-sri-lanka-bureau-of-foreign-employment-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T13:38:20"
+  },
+  {
+   "id": "3ff03b3ba54b",
+   "cat": "g",
+   "title": "Legal Officer & Board Secretary, Director",
+   "org": "Sri Lanka Tourism Promotion Bureau",
+   "date": "2026-12-06",
+   "closing": "2026-12-21",
+   "url": "https://www.gazette.lk/2026/12/legal-officer-board-secretary-director-sri-lanka-tourism-promotion-bureau-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-06T13:01:55"
   },
   {
    "id": "34fce2cdd583",
@@ -721,7 +953,7 @@
    "closing": "2026-12-06",
    "url": "https://www.gazette.lk/2026/12/consultant-radiologist-lanka-hospitals-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
-   "modified": null
+   "modified": "2026-12-06T18:26:13"
   },
   {
    "id": "56d5278f956b",
@@ -732,7 +964,7 @@
    "closing": "2026-12-12",
    "url": "https://www.gazette.lk/2026/12/biomedical-engineer-resident-consultant-anaesthesiologist-resident-consultant-general-surgeon-nawaloka-hospitals-plc-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
-   "modified": null
+   "modified": "2026-12-06T18:18:09"
   },
   {
    "id": "daf73f94fec7",
@@ -743,7 +975,62 @@
    "closing": "2026-12-21",
    "url": "https://www.gazette.lk/2026/12/holiday-bungalow-caretaker-social-environmental-officer-lanka-electricity-company-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
-   "modified": null
+   "modified": "2026-12-06T13:21:09"
+  },
+  {
+   "id": "a11d682d4ded",
+   "cat": "g",
+   "title": "Central Province Graduate Teaching Vacancies 2026/2027",
+   "org": "Recruitment of Bachelor of Education (BEd) Graduates",
+   "date": "2026-12-05",
+   "closing": "2026-12-30",
+   "url": "https://www.gazette.lk/2026/12/central-province-graduate-teaching-vacancies-2026-2027-recruitment-of-bachelor-of-education-bed-graduates.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-05T16:23:01"
+  },
+  {
+   "id": "b4ccfd9998bc",
+   "cat": "g",
+   "title": "Management Assistant, Driver, Office Aide, Mechanic, Sales Officer, Pump Operator, Assistant Store Keeper, Saltern Officer",
+   "org": "National Salt Limited",
+   "date": "2026-12-05",
+   "closing": "2026-12-22",
+   "url": "https://www.gazette.lk/2026/12/management-assistant-driver-office-aide-mechanic-sales-officer-pump-operator-assistant-store-keeper-saltern-officer-national-salt-limited-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-05T14:32:56"
+  },
+  {
+   "id": "9193ed510c17",
+   "cat": "g",
+   "title": "Assistant General Manager",
+   "org": "Paranthan Chemicals Company Limited",
+   "date": "2026-12-05",
+   "closing": "2026-12-24",
+   "url": "https://www.gazette.lk/2026/12/assistant-general-manager-paranthan-chemicals-company-limited-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-05T14:02:53"
+  },
+  {
+   "id": "8dc22a17bc5c",
+   "cat": "g",
+   "title": "Deputy Director",
+   "org": "Sri Lanka Atomic Energy Regulatory Council",
+   "date": "2026-12-05",
+   "closing": "2026-12-10",
+   "url": "https://www.gazette.lk/2026/12/deputy-director-sri-lanka-atomic-energy-regulatory-council-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-05T13:57:03"
+  },
+  {
+   "id": "3da2ef50dc32",
+   "cat": "g",
+   "title": "Bungalow Keeper",
+   "org": "Inland Revenue Department",
+   "date": "2026-12-05",
+   "closing": "2026-12-18",
+   "url": "https://www.gazette.lk/2026/12/bungalow-keeper-inland-revenue-department-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-05T13:20:37"
   },
   {
    "id": "f10d73042836",
@@ -754,7 +1041,73 @@
    "closing": "2026-12-10",
    "url": "https://www.gazette.lk/2026/12/investigation-officer-lrdc-services-pvt-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
-   "modified": null
+   "modified": "2026-12-05T13:43:24"
+  },
+  {
+   "id": "1ddd8597cbf9",
+   "cat": "g",
+   "title": "Director (Planning)",
+   "org": "Central Province Ministry of Health",
+   "date": "2026-12-04",
+   "closing": "2026-12-21",
+   "url": "https://www.gazette.lk/2026/12/director-planning-central-province-ministry-of-health-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-04T13:19:33"
+  },
+  {
+   "id": "a90839aab97c",
+   "cat": "g",
+   "title": "Information and Communication Technology Assistant",
+   "org": "Central Provincial Public Service Commission",
+   "date": "2026-12-04",
+   "closing": "2026-12-18",
+   "url": "https://www.gazette.lk/2026/12/information-and-communication-technology-assistant-central-provincial-public-service-commission-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-04T13:14:21"
+  },
+  {
+   "id": "af7473bafc38",
+   "cat": "g",
+   "title": "Scientific Officer",
+   "org": "National Science and Technology Commission",
+   "date": "2026-12-04",
+   "closing": "2026-12-18",
+   "url": "https://www.gazette.lk/2026/12/scientific-officer-national-science-and-technology-commission-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-04T12:44:21"
+  },
+  {
+   "id": "9d8ac3d37a5e",
+   "cat": "p",
+   "title": "Cook",
+   "org": "Hillwood College Kandy",
+   "date": "2026-12-04",
+   "closing": "2026-12-10",
+   "url": "https://www.gazette.lk/2026/12/cook-hillwood-college-kandy-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-05T13:38:13"
+  },
+  {
+   "id": "01e5597e09e3",
+   "cat": "g",
+   "title": "Management Assistant, Driver, Office Assistant / KKS",
+   "org": "Ministry of Transport, Highways and Urban Development",
+   "date": "2026-12-04",
+   "closing": "2026-12-14",
+   "url": "https://www.gazette.lk/2026/12/management-assistant-driver-office-assistant-kks-ministry-of-transport-highways-and-urban-development-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-04T12:29:39"
+  },
+  {
+   "id": "6f3313f338e9",
+   "cat": "g",
+   "title": "Director General",
+   "org": "Road Development Authority",
+   "date": "2026-12-04",
+   "closing": "2026-12-16",
+   "url": "https://www.gazette.lk/2026/12/director-general-road-development-authority-vacancies-2026.html",
+   "firstSeen": "2026-12-20T12:16:41Z",
+   "modified": "2026-12-04T12:04:23"
   },
   {
    "id": "224a185069b8",
