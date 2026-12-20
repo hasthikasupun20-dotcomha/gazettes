@@ -103,13 +103,26 @@ body{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
 @keyframes up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 header h1::before{content:"G";display:inline-grid;place-items:center;width:30px;height:30px;margin-right:9px;border-radius:9px;background:linear-gradient(180deg,#fff,#DBEAFE);color:#1D4ED8;font-weight:900;text-shadow:none;vertical-align:-3px;box-shadow:0 3px 0 #1E3A8A,0 6px 8px rgba(8,20,70,.35)}
+header{align-items:center}header small{max-width:44%}
+.fav{position:relative;margin-left:auto;margin-right:10px;width:38px;height:38px;border:0;border-radius:12px;background:linear-gradient(180deg,#fff,#DBEAFE);color:#F59E0B;font-size:20px;line-height:1;text-shadow:none;box-shadow:0 3px 0 #1E3A8A,0 6px 9px rgba(8,20,70,.35);transition:transform .08s,box-shadow .08s}
+.fav:active{transform:translateY(2px);box-shadow:0 1px 0 #1E3A8A}
+.fav b{position:absolute;top:-7px;right:-7px;min-width:19px;height:19px;padding:0 5px;border-radius:99px;background:#EF4444;color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;box-shadow:0 2px 4px rgba(0,0,0,.35)}.fav b:empty{display:none}
+#savedp{position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;align-items:flex-end;z-index:9}#savedp.on{display:flex}
+.spane{background:var(--bg);width:100%;max-width:720px;margin:0 auto;border-radius:22px 22px 0 0;padding:14px 14px calc(18px + env(safe-area-inset-bottom,0px));max-height:80%;overflow-y:auto;box-shadow:0 -14px 40px rgba(0,0,0,.4);animation:up .25s ease}
+.spane h3{font-size:17px;margin-bottom:4px}
+.srow{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:14px;padding:10px 8px 10px 12px;margin-top:8px;box-shadow:var(--shd);cursor:pointer}
+.srow.done{opacity:.6}.srow .tx{flex:1;min-width:0}
+.srow .t{font-size:14px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.srow .o{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.srow .cd{font-size:12px}
+.srow .unsave{border:0;background:none;color:#F59E0B;font-size:24px;padding:4px 8px;line-height:1}
 </style>
 </head>
 <body>
-<header><h1>Gazettes</h1><small id="snap"></small></header>
+<header><h1>Gazettes</h1><button class="fav" id="favbtn" data-fav aria-label="Saved">★<b id="favn"></b></button><small id="snap"></small></header>
 <main id="main"></main>
 <nav id="nav"></nav>
 <div id="sheet"><div class="pane" id="pane"></div></div>
+<div id="savedp"><div class="spane" id="spane"></div></div>
 <div class="toast" id="toast"></div>
 <script>
 "use strict";
@@ -160,7 +173,7 @@ const endOf=n=>new Date(String(n.closing).length<=10?n.closing+"T23:59:59":n.clo
 const rk=n=>n.closing&&!isNaN(endOf(n))?(endOf(n)>=Date.now()?0:2):1;
 const byClose=(a,b)=>{const x=rk(a),y=rk(b);if(x!==y)return x-y;if(x===0)return endOf(a)-endOf(b);if(x===2)return endOf(b)-endOf(a);return byDate(a,b)};
 const MAX_CLOSED=10;
-const vis=arr=>{if(S.q)return arr;const by={},drop=new Set();arr.forEach(n=>{if(rk(n)===2&&!S.saved.includes(n.id))(by[n.cat]=by[n.cat]||[]).push(n)});
+const vis=arr=>{if(S.q)return arr;const by={},drop=new Set();arr.forEach(n=>{if(rk(n)===2)(by[n.cat]=by[n.cat]||[]).push(n)});
  Object.values(by).forEach(a=>a.sort((x,y)=>endOf(y)-endOf(x)).slice(MAX_CLOSED).forEach(n=>drop.add(n.id)));return arr.filter(n=>!drop.has(n.id))};
 const FB_CFG={apiKey:"AIzaSyDIF6emyQK1kXxY-Vdd0mjL-RZf8_ytaXY",authDomain:"gazettes-app.firebaseapp.com",projectId:"gazettes-app",storageBucket:"gazettes-app.firebasestorage.app",messagingSenderId:"36665521420",appId:"1:36665521420:web:48c9cb4076d89c340f8529"};
 const VAPID="BBp1TZM1lH5xFP5dsQOf546W7g-JPYYShe_ggZcoNWsabyx_i0vxAjMXyHl2m5cI26SWdx19eRI-RNptzgF8YW0";
@@ -199,7 +212,7 @@ function match(n){const q=S.q.trim().toLowerCase();return !q||(n.title+" "+n.org
 function render(){
  document.documentElement.lang=S.lang;
  const th=S.theme;th==="auto"?document.documentElement.removeAttribute("data-theme"):document.documentElement.setAttribute("data-theme",th);
- $("#snap").textContent=t("snap")+": "+fmtUpd(UPDATED);
+ $("#snap").textContent=t("snap")+": "+fmtUpd(UPDATED);favCount();
  $("#nav").innerHTML=["home","g","c","p","set"].map(k=>`<button data-tab="${k}" ${S.tab===k?'aria-current="page"':""}><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>${t(k)}</button>`).join("");
  let h="";
  if(S.tab==="set"){
@@ -211,7 +224,7 @@ function render(){
   if(S.tab==="home"){
    const all=vis(N.filter(match)).sort(byDate);
    h+=`<h2>${t("latest")}</h2>`+list(all.slice(0,S.q?99:6),t("nomatch"));
-   if(!S.q){const sv=N.filter(n=>S.saved.includes(n.id));h+=`<h2>${t("saved")}</h2>`+list(sv,t("nosaved"))}
+   
   }else h+=sortBar()+list(vis(N.filter(n=>n.cat===S.tab&&match(n))).sort(S.sort==="new"?byDate:byClose),S.q?t("nomatch"):t("none"));
  }
  const y=window.scrollY;$("#main").innerHTML=h;
@@ -228,11 +241,16 @@ function sheet(id){
  $("#sheet").classList.add("on");
 }
 function toast(m){const e=$("#toast");e.textContent=m;e.style.display="block";setTimeout(()=>e.style.display="none",1800)}
-function toggleSave(id){const i=S.saved.indexOf(id);i<0?S.saved.push(id):S.saved.splice(i,1);store.set("saved",S.saved)}
+function toggleSave(id){const i=S.saved.indexOf(id);i<0?S.saved.push(id):S.saved.splice(i,1);store.set("saved",S.saved);favCount();if($("#savedp").classList.contains("on"))renderSaved()}
+const savedList=()=>{const a=N.filter(x=>S.saved.includes(x.id));const drop=new Set(a.filter(n=>rk(n)===2).sort((x,y)=>endOf(y)-endOf(x)).slice(MAX_CLOSED).map(n=>n.id));return a.filter(n=>!drop.has(n.id))};
+function favCount(){const n=savedList().length;const e=$("#favn");if(e)e.textContent=n?String(n):""}
+function renderSaved(){const L=savedList().sort(byClose);
+ $("#spane").innerHTML=`<button class="close" data-fclose aria-label="Close">\u00d7</button><h3>\u2605 ${t("saved")}</h3>`+(L.length?L.map(n=>`<div class="srow${rk(n)===2?" done":""}" style="--c:${CAT[n.cat].v}" data-open="${n.id}"><div class="tx"><div class="t">${esc(n.title)}</div><div class="o">${esc(n.org||"")}</div>${n.closing?`<div>${cdTag(n)}</div>`:""}</div><button class="unsave" data-unsave="${n.id}" aria-label="${t("unsave")}">\u2605</button></div>`).join(""):`<p class="empty">${t("nosaved")}</p>`)}
 
 document.addEventListener("click",e=>{
- const b=e.target.closest("[data-tab],[data-open],[data-save],[data-share],[data-close],[data-sort],[data-push]");
+ const b=e.target.closest("[data-tab],[data-open],[data-save],[data-share],[data-close],[data-sort],[data-push],[data-fav],[data-fclose],[data-unsave]");
  if(e.target.id==="sheet"){$("#sheet").classList.remove("on");return}
+ if(e.target.id==="savedp"){$("#savedp").classList.remove("on");return}
  if(!b)return;
  if(b.dataset.tab){S.tab=b.dataset.tab;S.q="";render();scrollTo(0,0)}
  else if(b.dataset.open)sheet(b.dataset.open);
@@ -240,6 +258,9 @@ document.addEventListener("click",e=>{
  else if(b.dataset.share){const n=N.find(x=>x.id===b.dataset.share);
   if(navigator.share)navigator.share({title:n.title,url:n.url}).catch(()=>{});
   else if(navigator.clipboard)navigator.clipboard.writeText(n.url).then(()=>toast(t("copied")),()=>{});}
+ else if(b.dataset.fav!==undefined){renderSaved();$("#savedp").classList.add("on")}
+ else if(b.dataset.fclose!==undefined)$("#savedp").classList.remove("on");
+ else if(b.dataset.unsave){toggleSave(b.dataset.unsave);render()}
  else if(b.dataset.push!==undefined){if(S.pstat!=="busy"){S.pstat="busy";render();pushSync(true).then(render)}}
  else if(b.dataset.sort){S.sort=b.dataset.sort;store.set("sort",S.sort);render()}
  else if(b.dataset.close!==undefined)$("#sheet").classList.remove("on");
