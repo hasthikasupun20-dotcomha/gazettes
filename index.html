@@ -29,6 +29,7 @@ h2{font-size:17px;margin:18px 0 10px}
 .cat{color:var(--c);font-weight:600}
 .badge{background:var(--acc);color:#0F172A;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px}
 .cd{color:var(--crs);font-weight:600}.cd.soon{color:var(--danger)}.cd.over{color:var(--mut);font-weight:400}
+.bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--crs);border-radius:99px}.bar i.soon{background:var(--danger)}.bar i.over{background:var(--mut)}
 .row{display:flex;gap:8px;margin-top:10px}
 button{font:inherit;cursor:pointer}
 .btn{background:var(--pri);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:600;text-decoration:none;display:inline-block}
@@ -107,6 +108,9 @@ const cdInfo=c=>{const end=new Date(String(c).length<=10?c+"T23:59:59":c);const 
  const f=s=>s.replace("{d}",d).replace("{h}",h).replace("{m}",m);
  return{x:f(d>=1?t("cdD"):h>=1?t("cdH"):t("cdM")),c:"cd"+(ms<3*864e5?" soon":"")}};
 const cdTag=n=>{const i=n.closing&&cdInfo(n.closing);return i?`<span class="${i.c}" data-cd="${esc(n.closing)}">⏳ ${i.x}</span>`:""};
+const pg=(pub,c)=>{const s=new Date(pub+"T00:00:00"),e=new Date(String(c).length<=10?c+"T23:59:59":c),now=Date.now();if(isNaN(s)||isNaN(e)||e<=s)return{p:0,c:""};
+ return{p:Math.round(Math.min(100,Math.max(0,(now-s)/(e-s)*100))),c:now>=e?"over":(e-now<3*864e5?"soon":"")}};
+const bar=n=>{if(!n.closing)return"";const g=pg(n.date,n.closing);return `<div class="bar"><i class="${g.c}" data-pg="${esc(n.date)}|${esc(n.closing)}" style="width:${g.p}%"></i></div>`};
 const isNew=n=>(Date.now()-new Date(n.date+"T00:00:00"))/864e5<=7;
 const byDate=(a,b)=>(b.date||"").localeCompare(a.date||"");
 
@@ -114,7 +118,7 @@ function card(n){
  const sv=S.saved.includes(n.id);
  return `<article class="card" style="--c:${CAT[n.cat].v}"><h3>${esc(n.title)}</h3>${n.org?`<div class="org">${esc(n.org)}</div>`:""}
  <div class="meta"><span class="cat">${t(n.cat)}</span><span>${t("pub")}: ${fmt(n.date)}</span>${n.closing?`<span>${t("close")}: ${fmt(n.closing)}</span>${cdTag(n)}`:""}${isNew(n)?`<span class="badge">${t("nw")}</span>`:""}</div>
- <div class="row"><button class="btn" data-open="${n.id}">${t("view")}</button><button class="save" data-save="${n.id}" aria-pressed="${sv}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button></div></article>`;
+ ${bar(n)}<div class="row"><button class="btn" data-open="${n.id}">${t("view")}</button><button class="save" data-save="${n.id}" aria-pressed="${sv}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button></div></article>`;
 }
 function list(arr,msg){return arr.length?arr.map(card).join(""):`<p class="empty">${msg||t("none")}</p>`}
 function match(n){const q=S.q.trim().toLowerCase();return !q||(n.title+" "+n.org).toLowerCase().includes(q)}
@@ -144,7 +148,7 @@ function render(){
 function sheet(id){
  const n=N.find(x=>x.id===id);if(!n)return;const sv=S.saved.includes(id);
  $("#pane").innerHTML=`<button class="close" data-close aria-label="Close">×</button><h3>${esc(n.title)}</h3>
- <dl><dt>${t("org")}</dt><dd>${n.org?esc(n.org):"–"}</dd><dt>${t("pub")}</dt><dd>${fmt(n.date)}</dd><dt>${t("close")}</dt><dd>${n.closing?fmt(n.closing)+" "+cdTag(n):t("closeNA")}</dd><dt>${t("src")}</dt><dd>${esc(n.url.replace("https://",""))}</dd></dl>
+ <dl><dt>${t("org")}</dt><dd>${n.org?esc(n.org):"–"}</dd><dt>${t("pub")}</dt><dd>${fmt(n.date)}</dd><dt>${t("close")}</dt><dd>${n.closing?fmt(n.closing)+" "+cdTag(n)+bar(n):t("closeNA")}</dd><dt>${t("src")}</dt><dd>${esc(n.url.replace("https://",""))}</dd></dl>
  <p class="note">${t("unc")}</p>
  <div class="stack"><a class="btn" href="${esc(n.url)}" target="_blank" rel="noopener">${t("open")}</a>
  <button class="btn alt" data-save="${n.id}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button><button class="btn alt" data-share="${n.id}">${t("share")}</button></div>`;
@@ -173,6 +177,7 @@ document.addEventListener("change",e=>{
  else if(el.dataset.pref){S.prefs[el.dataset.pref]=el.checked;store.set("prefs",S.prefs)}
 });
 setInterval(()=>document.querySelectorAll("[data-cd]").forEach(e=>{const i=cdInfo(e.dataset.cd);if(i){e.className=i.c;e.textContent="\u23f3 "+i.x}}),30000);
+setInterval(()=>document.querySelectorAll("[data-pg]").forEach(e=>{const a=e.dataset.pg.split("|"),g=pg(a[0],a[1]);e.className=g.c;e.style.width=g.p+"%"}),30000);
 (async function(){
  const c=store.get("cache",null);
  if(c&&c.notices){N=c.notices.filter(n=>CAT[n.cat]);UPDATED=c.updated}
