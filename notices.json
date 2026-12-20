@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-20T09:50:28Z",
+ "updated": "2026-12-20T10:44:57Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "64300925e48b",
+   "cat": "u",
+   "title": "IT Technician, Technical Assistant, Electrician, Store Keeper, Welder & More Vacancies",
+   "org": "Sugathadasa National Sports Complex Authority 2026",
+   "date": "2026-12-20",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/it-technician-technical-assistant-electrician-store-keeper-welder-more-vacancies-sugathadasa-national-sports-complex-authority-2026.html",
+   "firstSeen": "2026-12-20T10:44:57Z",
+   "modified": "2026-12-20T16:14:22"
+  },
   {
    "id": "955bdfc56980",
    "cat": "u",
@@ -45,7 +56,7 @@
    "url": "https://www.gazette.lk/2026/12/financial-analyst-hayleys-plc-vacancies-2026.html",
    "firstSeen": "2026-12-20T09:24:29Z",
    "modified": "2026-12-20T14:19:58",
-   "ctry": 3
+   "ctry": 4
   },
   {
    "id": "60dace795df5",
