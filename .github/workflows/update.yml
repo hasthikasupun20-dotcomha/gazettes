@@ -1,7 +1,7 @@
 name: Update notices
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,9 +20,17 @@ jobs:
       - name: Add closing dates
         continue-on-error: true
         run: python scripts/add_closing.py
+      - name: Send push notifications
+        continue-on-error: true
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          pip install firebase-admin
+          python scripts/send_push.py
       - name: Commit changes
         run: |
           git config user.name "gazettes-bot"
           git config user.email "gazettes-bot@users.noreply.github.com"
           git add notices.json
+          git add pushed.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Update notices" && git push)
