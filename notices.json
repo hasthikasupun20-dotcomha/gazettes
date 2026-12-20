@@ -1,7 +1,74 @@
 {
- "updated": "2026-12-20T07:36:36Z",
+ "updated": "2026-12-20T09:24:29Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "ffc679dc052b",
+   "cat": "u",
+   "title": "Emergency Medical Technician (EMT), Emergency Medical Dispatcher (EMD)",
+   "org": "1990 Suwa Seriya Foundation",
+   "date": "2026-12-20",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/emergency-medical-technician-emt-emergency-medical-dispatcher-emd-1990-suwa-seriya-foundation-vacancies-2026.html",
+   "firstSeen": "2026-12-20T09:24:29Z",
+   "modified": "2026-12-20T14:44:16"
+  },
+  {
+   "id": "094849bdf757",
+   "cat": "u",
+   "title": "Chief Information Security Officer",
+   "org": "RDB Job",
+   "date": "2026-12-20",
+   "closing": "2026-12-29",
+   "url": "https://www.gazette.lk/2026/12/chief-information-security-officer-rdb-job-vacancies-2026.html",
+   "firstSeen": "2026-12-20T09:24:29Z",
+   "modified": "2026-12-20T14:25:44"
+  },
+  {
+   "id": "3f6272a7ae48",
+   "cat": "u",
+   "title": "Financial Analyst",
+   "org": "Hayleys PLC",
+   "date": "2026-12-20",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/financial-analyst-hayleys-plc-vacancies-2026.html",
+   "firstSeen": "2026-12-20T09:24:29Z",
+   "modified": "2026-12-20T14:19:58",
+   "ctry": 1
+  },
+  {
+   "id": "60dace795df5",
+   "cat": "u",
+   "title": "Assistant Manager (HRIS)",
+   "org": "Central Bank of Sri Lanka (CBSL)",
+   "date": "2026-12-20",
+   "closing": "2027-01-03",
+   "url": "https://www.gazette.lk/2026/12/assistant-manager-hris-central-bank-of-sri-lanka-cbsl-vacancies-2026.html",
+   "firstSeen": "2026-12-20T09:24:29Z",
+   "modified": "2026-12-20T14:07:21"
+  },
+  {
+   "id": "27c5d80a9650",
+   "cat": "u",
+   "title": "Manager (Talent Management)",
+   "org": "Central Bank of Sri Lanka (CBSL)",
+   "date": "2026-12-20",
+   "closing": "2027-01-03",
+   "url": "https://www.gazette.lk/2026/12/manager-talent-management-central-bank-of-sri-lanka-cbsl-vacancies-2026.html",
+   "firstSeen": "2026-12-20T09:24:29Z",
+   "modified": "2026-12-20T14:04:29"
+  },
+  {
+   "id": "6753e19ed0ed",
+   "cat": "u",
+   "title": "Technical Officer",
+   "org": "Central Bank of Sri Lanka (CBSL)",
+   "date": "2026-12-20",
+   "closing": "2027-01-03",
+   "url": "https://www.gazette.lk/2026/12/technical-officer-central-bank-of-sri-lanka-cbsl-vacancies-2026.html",
+   "firstSeen": "2026-12-20T09:24:29Z",
+   "modified": "2026-12-20T13:54:43"
+  },
   {
    "id": "ac9ffa44d2d6",
    "cat": "u",
