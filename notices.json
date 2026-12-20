@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-20T16:10:15Z",
+ "updated": "2026-12-20T20:05:56Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "8e483724baaf",
+   "cat": "g",
+   "title": "Quantity Surveyor, Technical Officer, Legal Officer, Accounts Officer, Engineer, Engineering Assistant & More Vacancies",
+   "org": "Sri Lanka Land Development Corporation 2026",
+   "date": "2026-12-20",
+   "closing": "2026-12-28",
+   "url": "https://www.gazette.lk/2026/12/quantity-surveyor-technical-officer-legal-officer-accounts-officer-engineer-engineering-assistant-more-vacancies-sri-lanka-land-development-corporation-2026.html",
+   "firstSeen": "2026-12-20T20:05:56Z",
+   "modified": "2026-12-20T23:16:12"
+  },
+  {
+   "id": "2fd900c5129c",
+   "cat": "g",
+   "title": "Estimator",
+   "org": "Lake House",
+   "date": "2026-12-20",
+   "closing": "2026-12-27",
+   "url": "https://www.gazette.lk/2026/12/estimator-lake-house-vacancies-2026.html",
+   "firstSeen": "2026-12-20T20:05:56Z",
+   "modified": "2026-12-20T22:49:19"
+  },
+  {
+   "id": "6c4a39813223",
+   "cat": "g",
+   "title": "Court Clerk",
+   "org": "Lake House",
+   "date": "2026-12-20",
+   "closing": "2026-12-27",
+   "url": "https://www.gazette.lk/2026/12/court-clerk-lake-house-vacancies-2026.html",
+   "firstSeen": "2026-12-20T20:05:56Z",
+   "modified": "2026-12-20T22:44:46"
+  },
   {
    "id": "d8c5eda472ba",
    "cat": "g",
