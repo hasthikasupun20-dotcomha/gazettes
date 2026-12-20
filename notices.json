@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:15:27Z",
+ "updated": "2026-12-20T06:37:04Z",
  "source": "wp-json",
  "notices": [
   {
@@ -11,7 +11,8 @@
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/2026-a-l-results-release-date-gce-advanced-level-results.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-20T10:30:36"
+   "modified": "2026-12-20T10:30:36",
+   "ctry": 1
   },
   {
    "id": "b00d8c503aba",
@@ -22,7 +23,19 @@
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/gce-a-l-results-2026-doenets-lk-department-of-education-sri-lanka.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-20T10:30:21"
+   "modified": "2026-12-20T10:30:21",
+   "ctry": 1
+  },
+  {
+   "id": "2b018957c75e",
+   "cat": "u",
+   "title": "Legal Officer, Manager, General Manager",
+   "org": "Ceylon Fishery Harbours Corporation",
+   "date": "2026-12-18",
+   "closing": "2026-12-31",
+   "url": "https://www.gazette.lk/2026/12/legal-officer-manager-general-manager-ceylon-fishery-harbours-corporation-vacancies-2026.html",
+   "firstSeen": "2026-12-20T06:37:04Z",
+   "modified": "2026-12-20T12:01:57"
   },
   {
    "id": "055126436e8f",
@@ -33,7 +46,8 @@
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/sri-lanka-government-gazette-2026-december-18-sinhala-tamil-english.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-19T15:36:10"
+   "modified": "2026-12-19T15:36:10",
+   "ctry": 1
   },
   {
    "id": "4358341668e2",
@@ -44,7 +58,8 @@
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/gce-ol-exam-time-table-2026-download-pdf-www-doenets-lk.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-18T06:53:09"
+   "modified": "2026-12-18T06:53:09",
+   "ctry": 1
   },
   {
    "id": "88f5bed45d64",
@@ -52,7 +67,7 @@
    "title": "Deputy General Manager",
    "org": "National Water Supply and Drainage Board",
    "date": "2026-12-18",
-   "closing": null,
+   "closing": "2026-12-28",
    "url": "https://www.gazette.lk/2026/12/deputy-general-manager-national-water-supply-and-drainage-board-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": "2026-12-18T13:37:17"
@@ -63,7 +78,7 @@
    "title": "Quantity Surveyor, Technical Officer, Driver, Human Resources & Administration Officer, Project Secretary",
    "org": "Ministry of Ports and Civil Aviation",
    "date": "2026-12-16",
-   "closing": null,
+   "closing": "2026-12-29",
    "url": "https://www.gazette.lk/2026/12/quantity-surveyor-technical-officer-driver-human-resources-administration-officer-project-secretary-ministry-of-ports-and-civil-aviation-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": "2026-12-16T13:02:10"
@@ -74,7 +89,7 @@
    "title": "Computer Programme Assistant, Driver, Social Security Officer",
    "org": "Sri Lanka Social Security Board",
    "date": "2026-12-16",
-   "closing": null,
+   "closing": "2026-12-28",
    "url": "https://www.gazette.lk/2026/12/computer-programme-assistant-driver-social-security-officer-sri-lanka-social-security-board-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": "2026-12-16T12:39:56"
@@ -85,7 +100,7 @@
    "title": "Supervisor (Electrical) on Contract",
    "org": "UCSC",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-20",
    "url": "https://www.gazette.lk/2026/12/supervisor-electrical-on-contract-ucsc-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T21:24:58"
@@ -96,7 +111,7 @@
    "title": "Marshal",
    "org": "South Eastern University of Sri Lanka",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-31",
    "url": "https://www.gazette.lk/2026/12/marshal-south-eastern-university-of-sri-lanka-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T21:20:40"
@@ -107,7 +122,7 @@
    "title": "Lecturer, Senior Lecturer, Temporary Lecturer, Professor, Demonstrator",
    "org": "NSBM Green University Town",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-25",
    "url": "https://www.gazette.lk/2026/12/lecturer-senior-lecturer-temporary-lecturer-professor-demonstrator-nsbm-green-university-town-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T21:12:59"
@@ -118,7 +133,7 @@
    "title": "Temporary Demonstrator (Department of Indigenous Social Sciences)",
    "org": "Gampaha Wickramarachchi University\u0003of Indigenous Medicine",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-21",
    "url": "https://www.gazette.lk/2026/12/temporary-demonstrator-department-of-indigenous-social-sciences-gampaha-wickramarachchi-universityof-indigenous-medicine-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T21:00:33"
@@ -129,7 +144,7 @@
    "title": "Director (SLJSC)",
    "org": "University of Peradeniya",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-21",
    "url": "https://www.gazette.lk/2026/12/director-sljsc-university-of-peradeniya-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T20:53:54"
@@ -140,7 +155,7 @@
    "title": "Temporary Demonstrator (Faculty of Medicine)",
    "org": "KDU",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-21",
    "url": "https://www.gazette.lk/2026/12/temporary-demonstrator-faculty-of-medicine-kdu-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T20:33:15"
@@ -151,7 +166,7 @@
    "title": "Rowing Coach",
    "org": "Kotelawala Defense University (KDU)",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-31",
    "url": "https://www.gazette.lk/2026/12/rowing-coach-kotelawala-defense-university-kdu-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T20:29:29"
@@ -162,7 +177,7 @@
    "title": "Manager (Claims)",
    "org": "National Credit Guarantee Institution Limited",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-21",
    "url": "https://www.gazette.lk/2026/12/manager-claims-national-credit-guarantee-institution-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T16:08:14"
@@ -173,7 +188,7 @@
    "title": "Manager (Marketing – International Fuel Sale)",
    "org": "CEYPETCO",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-28",
    "url": "https://www.gazette.lk/2026/12/manager-marketing-international-fuel-sale-ceypetco-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T15:53:29"
@@ -184,7 +199,7 @@
    "title": "Manager (Investigation)",
    "org": "CEYPETCO",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-28",
    "url": "https://www.gazette.lk/2026/12/manager-investigation-ceypetco-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T15:53:41"
@@ -195,7 +210,7 @@
    "title": "Provincial Director",
    "org": "Department of Animal Production and Health of the Western Province",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2027-01-12",
    "url": "https://www.gazette.lk/2026/12/provincial-director-department-of-animal-production-and-health-of-the-western-province-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-14T14:59:56"
@@ -206,7 +221,7 @@
    "title": "Temporary Demonstrator (Department of Anatomy)",
    "org": "Wayamba University of Sri Lanka",
    "date": "2026-12-14",
-   "closing": null,
+   "closing": "2026-12-20",
    "url": "https://www.gazette.lk/2026/12/temporary-demonstrator-department-of-anatomy-wayamba-university-of-sri-lanka-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": "2026-12-14T21:31:21"
@@ -217,7 +232,7 @@
    "title": "Registrar",
    "org": "University of Peradeniya Job",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2026-12-28",
    "url": "https://www.gazette.lk/2026/12/registrar-university-of-peradeniya-job-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T17:27:27"
@@ -228,7 +243,7 @@
    "title": "Driver",
    "org": "Gampaha Municipal Council",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2026-12-28",
    "url": "https://www.gazette.lk/2026/12/driver-gampaha-municipal-council-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T17:08:28"
@@ -239,7 +254,7 @@
    "title": "IT Technician",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-04",
    "url": "https://www.gazette.lk/2026/12/it-technician-airport-and-aviation-services-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T16:36:25"
@@ -250,7 +265,7 @@
    "title": "Technician (Welding)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-04",
    "url": "https://www.gazette.lk/2026/12/technician-welding-airport-and-aviation-services-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T16:29:25"
@@ -261,7 +276,7 @@
    "title": "Technician (Plumbing)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-04",
    "url": "https://www.gazette.lk/2026/12/technician-plumbing-airport-and-aviation-services-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T16:28:04"
