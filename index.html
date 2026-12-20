@@ -6,16 +6,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#2563EB">
 <style>
-:root{--pri:#2563EB;--acc:#38BDF8;--bg:#F8FAFC;--card:#fff;--txt:#1E293B;--mut:#64748B;--line:#E2E8F0;--gov:#2563EB;--crs:#0E9F6E;--prv:#D97706;
+:root{--pri:#2563EB;--acc:#38BDF8;--bg:#F8FAFC;--card:#fff;--txt:#1E293B;--mut:#64748B;--line:#E2E8F0;--gov:#2563EB;--crs:#0E9F6E;--prv:#D97706;--danger:#DC2626;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F172A;--card:#1E293B;--txt:#E2E8F0;--mut:#94A3B8;--line:#334155;--gov:#60A5FA;--crs:#34D399;--prv:#FBBF24}}
-:root[data-theme="dark"]{--bg:#0F172A;--card:#1E293B;--txt:#E2E8F0;--mut:#94A3B8;--line:#334155;--gov:#60A5FA;--crs:#34D399;--prv:#FBBF24}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F172A;--card:#1E293B;--txt:#E2E8F0;--mut:#94A3B8;--line:#334155;--gov:#60A5FA;--crs:#34D399;--prv:#FBBF24;--danger:#F87171}}
+:root[data-theme="dark"]{--bg:#0F172A;--card:#1E293B;--txt:#E2E8F0;--mut:#94A3B8;--line:#334155;--gov:#60A5FA;--crs:#34D399;--prv:#FBBF24;--danger:#F87171}
 *{box-sizing:border-box;margin:0}
 html{height:100%}
 body{min-height:100%;background:var(--bg);color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Noto Sans Sinhala","Noto Sans Tamil","Segoe UI",Roboto,sans-serif;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 header{position:sticky;top:0;z-index:5;background:var(--pri);color:#fff;padding:14px 16px 12px;display:flex;align-items:baseline;justify-content:space-between}
 header h1{font-size:22px;font-weight:700;letter-spacing:-.2px}
-header small{opacity:.85;font-size:12px}
+header small{opacity:.9;font-size:12px;text-align:right;margin-left:12px}
 main{max-width:720px;margin:0 auto;padding:14px 14px 8px}
 .search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--txt);font:inherit;margin-bottom:14px}
 .search:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -28,6 +28,7 @@ h2{font-size:17px;margin:18px 0 10px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--mut);margin-top:8px;align-items:center}
 .cat{color:var(--c);font-weight:600}
 .badge{background:var(--acc);color:#0F172A;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px}
+.cd{color:var(--crs);font-weight:600}.cd.soon{color:var(--danger)}.cd.over{color:var(--mut);font-weight:400}
 .row{display:flex;gap:8px;margin-top:10px}
 button{font:inherit;cursor:pointer}
 .btn{background:var(--pri);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:600;text-decoration:none;display:inline-block}
@@ -69,7 +70,7 @@ dd{font-size:15px}
 <script>
 "use strict";
 /* Real notices copied from gazette.lk home page on 2026-12-20. Closing dates are not on the listing, so they are left empty (null). */
-let SNAPSHOT="2026-12-20";
+let UPDATED="2026-12-20";
 let N=[
 ["g","Deputy General Manager","National Water Supply and Drainage Board","2026-12-18","https://www.gazette.lk/2026/12/deputy-general-manager-national-water-supply-and-drainage-board-vacancies-2026.html"],
 ["g","Quantity Surveyor, Technical Officer, Driver, Human Resources & Administration Officer, Project Secretary","Ministry of Ports and Civil Aviation","2026-12-16","https://www.gazette.lk/2026/12/quantity-surveyor-technical-officer-driver-human-resources-administration-officer-project-secretary-ministry-of-ports-and-civil-aviation-vacancies-2026.html"],
@@ -86,9 +87,9 @@ let N=[
 ].map((r,i)=>({id:"n"+i,cat:r[0],title:r[1],org:r[2],date:r[3],url:r[4],closing:null}));
 
 const T={
-en:{home:"Home",g:"Government Jobs",c:"Courses",p:"Private Jobs",set:"Settings",search:"Search title or organization",latest:"Latest updates",saved:"Saved notices",none:"Nothing here yet.",nosaved:"Tap Save on a notice to keep it here.",nomatch:"No notices match your search.",nw:"New",view:"View details",save:"Save",unsave:"Saved",pub:"Published",close:"Closing date",closeNA:"Not listed – check the article",org:"Organization",src:"Gazette.lk article",open:"Open on Gazette.lk",share:"Share",lang:"Language",dark:"Dark mode",notif:"Notifications",nGov:"New government jobs",nCrs:"New courses",nPrv:"New private jobs",nDl:"Closing soon reminders",nnote:"Notification switches are saved on this phone. Push messages start working once Firebase is connected.",snap:"Updated",unc:"Details such as qualifications and age limits will appear here once the extraction backend is connected.",copied:"Link copied",lng:"en-GB"},
-si:{home:"මුල් පිටුව",g:"රාජ්‍ය රැකියා",c:"පාඨමාලා",p:"පෞද්ගලික රැකියා",set:"සැකසුම්",search:"මාතෘකාව හෝ ආයතනය සොයන්න",latest:"නවතම යාවත්කාලීන",saved:"සුරැකි දැන්වීම්",none:"තවම කිසිවක් නැත.",nosaved:"දැන්වීමක Save ඔබා මෙතැන තබාගන්න.",nomatch:"ගැලපෙන දැන්වීම් නැත.",nw:"නව",view:"විස්තර බලන්න",save:"සුරකින්න",unsave:"සුරැකිණි",pub:"ප්‍රකාශිත දිනය",close:"අවසාන දිනය",closeNA:"සඳහන් නැත – ලිපිය බලන්න",org:"ආයතනය",src:"Gazette.lk ලිපිය",open:"Gazette.lk හි විවෘත කරන්න",share:"බෙදාගන්න",lang:"භාෂාව",dark:"අඳුරු තේමාව",notif:"දැනුම්දීම්",nGov:"නව රාජ්‍ය රැකියා",nCrs:"නව පාඨමාලා",nPrv:"නව පෞද්ගලික රැකියා",nDl:"අවසන් දිනය ළං වීමේ මතක්කිරීම්",nnote:"මෙම ස්විච් දුරකථනයේ සුරැකේ. Firebase සම්බන්ධ කළ පසු push පණිවිඩ ක්‍රියාත්මක වේ.",snap:"යාවත්කාලීන",unc:"සුදුසුකම්, වයස් සීමා වැනි විස්තර extraction backend එක සම්බන්ධ කළ පසු මෙතැන පෙනේ.",copied:"Link එක copy විය",lng:"si-LK"},
-ta:{home:"முகப்பு",g:"அரசு வேலைகள்",c:"பாடநெறிகள்",p:"தனியார் வேலைகள்",set:"அமைப்புகள்",search:"தலைப்பு அல்லது நிறுவனத்தைத் தேடுங்கள்",latest:"சமீபத்திய அறிவிப்புகள்",saved:"சேமித்தவை",none:"இன்னும் எதுவும் இல்லை.",nosaved:"அறிவிப்பில் சேமி என்பதைத் தொட்டால் இங்கே இருக்கும்.",nomatch:"பொருந்தும் அறிவிப்புகள் இல்லை.",nw:"புதியது",view:"விவரங்களைப் பார்",save:"சேமி",unsave:"சேமிக்கப்பட்டது",pub:"வெளியிடப்பட்டது",close:"இறுதி நாள்",closeNA:"குறிப்பிடப்படவில்லை – கட்டுரையைப் பாருங்கள்",org:"நிறுவனம்",src:"Gazette.lk கட்டுரை",open:"Gazette.lk இல் திற",share:"பகிர்",lang:"மொழி",dark:"இருண்ட பயன்முறை",notif:"அறிவிப்புகள்",nGov:"புதிய அரசு வேலைகள்",nCrs:"புதிய பாடநெறிகள்",nPrv:"புதிய தனியார் வேலைகள்",nDl:"இறுதி நாள் நினைவூட்டல்கள்",nnote:"இந்த மாற்றங்கள் இந்தத் தொலைபேசியில் சேமிக்கப்படும். Firebase இணைந்த பின் push செய்திகள் செயல்படும்.",snap:"புதுப்பிக்கப்பட்டது",unc:"தகுதிகள், வயது வரம்பு போன்ற விவரங்கள் extraction backend இணைந்த பின் இங்கே தோன்றும்.",copied:"இணைப்பு நகலெடுக்கப்பட்டது",lng:"ta-LK"}
+en:{home:"Home",g:"Government Jobs",c:"Courses",p:"Private Jobs",set:"Settings",search:"Search title or organization",latest:"Latest updates",saved:"Saved notices",none:"Nothing here yet.",nosaved:"Tap Save on a notice to keep it here.",nomatch:"No notices match your search.",nw:"New",view:"View details",save:"Save",unsave:"Saved",pub:"Published",close:"Closing date",closeNA:"Not listed – check the article",org:"Organization",src:"Gazette.lk article",open:"Open on Gazette.lk",share:"Share",lang:"Language",dark:"Dark mode",notif:"Notifications",nGov:"New government jobs",nCrs:"New courses",nPrv:"New private jobs",nDl:"Closing soon reminders",nnote:"Notification switches are saved on this phone. Push messages start working once Firebase is connected.",snap:"Last updated",unc:"Details such as qualifications and age limits will appear here once the extraction backend is connected.",copied:"Link copied",cdD:"{d}d {h}h left",cdH:"{h}h {m}m left",cdM:"{m}m left",cdX:"Closed",lng:"en-GB"},
+si:{home:"මුල් පිටුව",g:"රාජ්‍ය රැකියා",c:"පාඨමාලා",p:"පෞද්ගලික රැකියා",set:"සැකසුම්",search:"මාතෘකාව හෝ ආයතනය සොයන්න",latest:"නවතම යාවත්කාලීන",saved:"සුරැකි දැන්වීම්",none:"තවම කිසිවක් නැත.",nosaved:"දැන්වීමක Save ඔබා මෙතැන තබාගන්න.",nomatch:"ගැලපෙන දැන්වීම් නැත.",nw:"නව",view:"විස්තර බලන්න",save:"සුරකින්න",unsave:"සුරැකිණි",pub:"ප්‍රකාශිත දිනය",close:"අවසාන දිනය",closeNA:"සඳහන් නැත – ලිපිය බලන්න",org:"ආයතනය",src:"Gazette.lk ලිපිය",open:"Gazette.lk හි විවෘත කරන්න",share:"බෙදාගන්න",lang:"භාෂාව",dark:"අඳුරු තේමාව",notif:"දැනුම්දීම්",nGov:"නව රාජ්‍ය රැකියා",nCrs:"නව පාඨමාලා",nPrv:"නව පෞද්ගලික රැකියා",nDl:"අවසන් දිනය ළං වීමේ මතක්කිරීම්",nnote:"මෙම ස්විච් දුරකථනයේ සුරැකේ. Firebase සම්බන්ධ කළ පසු push පණිවිඩ ක්‍රියාත්මක වේ.",snap:"අවසන් යාවත්කාලීනය",unc:"සුදුසුකම්, වයස් සීමා වැනි විස්තර extraction backend එක සම්බන්ධ කළ පසු මෙතැන පෙනේ.",copied:"Link එක copy විය",cdD:"දින {d}ක් පැය {h}ක් ඉතිරියි",cdH:"පැය {h}ක් විනාඩි {m}ක් ඉතිරියි",cdM:"විනාඩි {m}ක් ඉතිරියි",cdX:"අවසන්",lng:"si-LK"},
+ta:{home:"முகப்பு",g:"அரசு வேலைகள்",c:"பாடநெறிகள்",p:"தனியார் வேலைகள்",set:"அமைப்புகள்",search:"தலைப்பு அல்லது நிறுவனத்தைத் தேடுங்கள்",latest:"சமீபத்திய அறிவிப்புகள்",saved:"சேமித்தவை",none:"இன்னும் எதுவும் இல்லை.",nosaved:"அறிவிப்பில் சேமி என்பதைத் தொட்டால் இங்கே இருக்கும்.",nomatch:"பொருந்தும் அறிவிப்புகள் இல்லை.",nw:"புதியது",view:"விவரங்களைப் பார்",save:"சேமி",unsave:"சேமிக்கப்பட்டது",pub:"வெளியிடப்பட்டது",close:"இறுதி நாள்",closeNA:"குறிப்பிடப்படவில்லை – கட்டுரையைப் பாருங்கள்",org:"நிறுவனம்",src:"Gazette.lk கட்டுரை",open:"Gazette.lk இல் திற",share:"பகிர்",lang:"மொழி",dark:"இருண்ட பயன்முறை",notif:"அறிவிப்புகள்",nGov:"புதிய அரசு வேலைகள்",nCrs:"புதிய பாடநெறிகள்",nPrv:"புதிய தனியார் வேலைகள்",nDl:"இறுதி நாள் நினைவூட்டல்கள்",nnote:"இந்த மாற்றங்கள் இந்தத் தொலைபேசியில் சேமிக்கப்படும். Firebase இணைந்த பின் push செய்திகள் செயல்படும்.",snap:"கடைசியாகப் புதுப்பிக்கப்பட்டது",unc:"தகுதிகள், வயது வரம்பு போன்ற விவரங்கள் extraction backend இணைந்த பின் இங்கே தோன்றும்.",copied:"இணைப்பு நகலெடுக்கப்பட்டது",cdD:"{d} நாள் {h} மணி மீதம்",cdH:"{h} மணி {m} நிமிடம் மீதம்",cdM:"{m} நிமிடம் மீதம்",cdX:"முடிந்தது",lng:"ta-LK"}
 };
 const CAT={g:{k:"g",v:"var(--gov)"},c:{k:"c",v:"var(--crs)"},p:{k:"p",v:"var(--prv)"}};
 const ICON={home:'<path d="M3 11l9-8 9 8M5 10v10h14V10"/>',g:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2"/>',c:'<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/>',p:'<path d="M4 21V5a1 1 0 011-1h9a1 1 0 011 1v16M15 9h4a1 1 0 011 1v11M8 8h3M8 12h3M8 16h3"/>',set:'<circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 00-.1-1.2l2-1.5-2-3.4-2.3.9a7 7 0 00-2-1.2L14.2 3h-4l-.4 2.6a7 7 0 00-2 1.2l-2.3-.9-2 3.4 2 1.5a7 7 0 000 2.4l-2 1.5 2 3.4 2.3-.9a7 7 0 002 1.2l.4 2.6h4l.4-2.6a7 7 0 002-1.2l2.3.9 2-3.4-2-1.5c.1-.4.1-.8.1-1.2z"/>'};
@@ -99,13 +100,20 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const t=k=>T[S.lang][k];
 const fmt=d=>{try{return new Date(d+"T00:00:00").toLocaleDateString(t("lng"),{day:"numeric",month:"short",year:"numeric"})}catch(e){return d}};
+const fmtUpd=s=>{try{let x=String(s);if(x.length<=10)return fmt(x);if(!/(Z|[+-]\d\d:?\d\d)$/.test(x))x+="Z";const d=new Date(x);if(isNaN(d))return fmt(x.slice(0,10));return d.toLocaleString(t("lng"),{day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit",hour12:true})}catch(e){return String(s)}};
+const cdInfo=c=>{const end=new Date(String(c).length<=10?c+"T23:59:59":c);const ms=end-Date.now();if(isNaN(ms))return null;
+ if(ms<=0)return{x:t("cdX"),c:"cd over"};
+ const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+ const f=s=>s.replace("{d}",d).replace("{h}",h).replace("{m}",m);
+ return{x:f(d>=1?t("cdD"):h>=1?t("cdH"):t("cdM")),c:"cd"+(ms<3*864e5?" soon":"")}};
+const cdTag=n=>{const i=n.closing&&cdInfo(n.closing);return i?`<span class="${i.c}" data-cd="${esc(n.closing)}">⏳ ${i.x}</span>`:""};
 const isNew=n=>(Date.now()-new Date(n.date+"T00:00:00"))/864e5<=7;
 const byDate=(a,b)=>(b.date||"").localeCompare(a.date||"");
 
 function card(n){
  const sv=S.saved.includes(n.id);
  return `<article class="card" style="--c:${CAT[n.cat].v}"><h3>${esc(n.title)}</h3>${n.org?`<div class="org">${esc(n.org)}</div>`:""}
- <div class="meta"><span class="cat">${t(n.cat)}</span><span>${t("pub")}: ${fmt(n.date)}</span>${n.closing?`<span>${t("close")}: ${fmt(n.closing)}</span>`:""}${isNew(n)?`<span class="badge">${t("nw")}</span>`:""}</div>
+ <div class="meta"><span class="cat">${t(n.cat)}</span><span>${t("pub")}: ${fmt(n.date)}</span>${n.closing?`<span>${t("close")}: ${fmt(n.closing)}</span>${cdTag(n)}`:""}${isNew(n)?`<span class="badge">${t("nw")}</span>`:""}</div>
  <div class="row"><button class="btn" data-open="${n.id}">${t("view")}</button><button class="save" data-save="${n.id}" aria-pressed="${sv}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button></div></article>`;
 }
 function list(arr,msg){return arr.length?arr.map(card).join(""):`<p class="empty">${msg||t("none")}</p>`}
@@ -114,7 +122,7 @@ function match(n){const q=S.q.trim().toLowerCase();return !q||(n.title+" "+n.org
 function render(){
  document.documentElement.lang=S.lang;
  const th=S.theme;th==="auto"?document.documentElement.removeAttribute("data-theme"):document.documentElement.setAttribute("data-theme",th);
- $("#snap").textContent=t("snap")+": "+fmt(SNAPSHOT);
+ $("#snap").textContent=t("snap")+": "+fmtUpd(UPDATED);
  $("#nav").innerHTML=["home","g","c","p","set"].map(k=>`<button data-tab="${k}" ${S.tab===k?'aria-current="page"':""}><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>${t(k)}</button>`).join("");
  let h="";
  if(S.tab==="set"){
@@ -136,7 +144,7 @@ function render(){
 function sheet(id){
  const n=N.find(x=>x.id===id);if(!n)return;const sv=S.saved.includes(id);
  $("#pane").innerHTML=`<button class="close" data-close aria-label="Close">×</button><h3>${esc(n.title)}</h3>
- <dl><dt>${t("org")}</dt><dd>${n.org?esc(n.org):"–"}</dd><dt>${t("pub")}</dt><dd>${fmt(n.date)}</dd><dt>${t("close")}</dt><dd>${n.closing?fmt(n.closing):t("closeNA")}</dd><dt>${t("src")}</dt><dd>${esc(n.url.replace("https://",""))}</dd></dl>
+ <dl><dt>${t("org")}</dt><dd>${n.org?esc(n.org):"–"}</dd><dt>${t("pub")}</dt><dd>${fmt(n.date)}</dd><dt>${t("close")}</dt><dd>${n.closing?fmt(n.closing)+" "+cdTag(n):t("closeNA")}</dd><dt>${t("src")}</dt><dd>${esc(n.url.replace("https://",""))}</dd></dl>
  <p class="note">${t("unc")}</p>
  <div class="stack"><a class="btn" href="${esc(n.url)}" target="_blank" rel="noopener">${t("open")}</a>
  <button class="btn alt" data-save="${n.id}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button><button class="btn alt" data-share="${n.id}">${t("share")}</button></div>`;
@@ -164,16 +172,17 @@ document.addEventListener("change",e=>{
  else if(el.id==="dark"){S.theme=el.checked?"dark":"light";store.set("theme",S.theme);render()}
  else if(el.dataset.pref){S.prefs[el.dataset.pref]=el.checked;store.set("prefs",S.prefs)}
 });
+setInterval(()=>document.querySelectorAll("[data-cd]").forEach(e=>{const i=cdInfo(e.dataset.cd);if(i){e.className=i.c;e.textContent="\u23f3 "+i.x}}),30000);
 (async function(){
  const c=store.get("cache",null);
- if(c&&c.notices){N=c.notices.filter(n=>CAT[n.cat]);SNAPSHOT=c.updated.slice(0,10)}
+ if(c&&c.notices){N=c.notices.filter(n=>CAT[n.cat]);UPDATED=c.updated}
  render();
  try{
   const r=await fetch("notices.json?"+Date.now(),{cache:"no-store"});
   if(!r.ok)throw 0;
   const j=await r.json();
-  N=j.notices.filter(n=>CAT[n.cat]);SNAPSHOT=j.updated.slice(0,10);
-  store.set("cache",{updated:j.updated,notices:j.notices});render();
+  N=j.notices.filter(n=>CAT[n.cat]);UPDATED=j.updated;const lm=r.headers.get("Last-Modified");if(String(UPDATED).length<=10&&lm){const d=new Date(lm);if(!isNaN(d))UPDATED=d.toISOString()}
+  store.set("cache",{updated:UPDATED,notices:j.notices});render();
  }catch(e){}
 })();
 </script>
