@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:37:04Z",
+ "updated": "2026-12-20T06:48:55Z",
  "source": "wp-json",
  "notices": [
   {
@@ -12,7 +12,7 @@
    "url": "https://www.gazette.lk/2026/12/2026-a-l-results-release-date-gce-advanced-level-results.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-20T10:30:36",
-   "ctry": 1
+   "ctry": 2
   },
   {
    "id": "b00d8c503aba",
@@ -24,7 +24,18 @@
    "url": "https://www.gazette.lk/2026/12/gce-a-l-results-2026-doenets-lk-department-of-education-sri-lanka.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-20T10:30:21",
-   "ctry": 1
+   "ctry": 2
+  },
+  {
+   "id": "46848d584c48",
+   "cat": "u",
+   "title": "Marine Engineer (Fisheries and Aquatic Resources)",
+   "org": "Department of Fisheries and Aquatic Resources",
+   "date": "2026-12-18",
+   "closing": "2027-01-01",
+   "url": "https://www.gazette.lk/2026/12/marine-engineer-fisheries-and-aquatic-resources-department-of-fisheries-and-aquatic-resources-vacancies-2026.html",
+   "firstSeen": "2026-12-20T06:48:55Z",
+   "modified": "2026-12-20T12:16:07"
   },
   {
    "id": "2b018957c75e",
@@ -47,7 +58,7 @@
    "url": "https://www.gazette.lk/2026/12/sri-lanka-government-gazette-2026-december-18-sinhala-tamil-english.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-19T15:36:10",
-   "ctry": 1
+   "ctry": 2
   },
   {
    "id": "4358341668e2",
@@ -59,7 +70,7 @@
    "url": "https://www.gazette.lk/2026/12/gce-ol-exam-time-table-2026-download-pdf-www-doenets-lk.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-18T06:53:09",
-   "ctry": 1
+   "ctry": 2
   },
   {
    "id": "88f5bed45d64",
@@ -287,7 +298,7 @@
    "title": "Technician (Lineman)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-04",
    "url": "https://www.gazette.lk/2026/12/technician-lineman-airport-and-aviation-services-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T16:26:37"
@@ -298,7 +309,7 @@
    "title": "Technician (Electrical)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-04",
    "url": "https://www.gazette.lk/2026/12/technician-electrical-airport-and-aviation-services-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T16:25:05"
@@ -309,7 +320,7 @@
    "title": "Technician (Automobile)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-04",
    "url": "https://www.gazette.lk/2026/12/technician-automobile-airport-and-aviation-services-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T16:32:18"
@@ -320,7 +331,7 @@
    "title": "Technician (Auto Electrical)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-04",
    "url": "https://www.gazette.lk/2026/12/technician-auto-electrical-airport-and-aviation-services-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T16:18:21"
@@ -331,7 +342,7 @@
    "title": "Legal Officer",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-04",
    "url": "https://www.gazette.lk/2026/12/legal-officer-airport-and-aviation-services-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T16:07:16"
@@ -342,7 +353,7 @@
    "title": "Team Leader, Contract Specialist",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-04",
    "url": "https://www.gazette.lk/2026/12/team-leader-contract-specialist-airport-and-aviation-services-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T16:07:12"
@@ -353,7 +364,7 @@
    "title": "Accounts Assistant, Marketing Officer",
    "org": "GSMB Technical Service (Private) Limited",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2027-01-05",
    "url": "https://www.gazette.lk/2026/12/accounts-assistant-marketing-officer-gsmb-technical-service-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T15:33:46"
@@ -364,7 +375,7 @@
    "title": "Deputy General Manager (Finance)",
    "org": "Lanka Sathosa",
    "date": "2026-12-13",
-   "closing": null,
+   "closing": "2026-12-30",
    "url": "https://www.gazette.lk/2026/12/deputy-general-manager-finance-lanka-sathosa-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-13T15:22:35"
@@ -375,7 +386,7 @@
    "title": "Management Assistant, Quantity Surveyor, IT Specialist, Engineer, Administration Officer & More Vacancies",
    "org": "National Building Research Institute 2026",
    "date": "2026-12-11",
-   "closing": null,
+   "closing": "2026-12-26",
    "url": "https://www.gazette.lk/2026/12/management-assistant-quantity-surveyor-it-specialist-engineer-administration-officer-more-vacancies-national-building-research-institute-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-11T12:14:06"
@@ -389,7 +400,8 @@
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/sri-lanka-government-gazette-2026-december-11-sinhala-tamil-english.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-18T14:25:49"
+   "modified": "2026-12-18T14:25:49",
+   "ctry": 1
   },
   {
    "id": "2bab48ceed5c",
@@ -397,7 +409,7 @@
    "title": "Manager (Operational Risk & Outsourced Business Operations)",
    "org": "Seylan Bank",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-17",
    "url": "https://www.gazette.lk/2026/12/manager-operational-risk-outsourced-business-operations-seylan-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T14:26:50"
@@ -408,7 +420,7 @@
    "title": "Manager Engineering (Engineering Department)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-16",
    "url": "https://www.gazette.lk/2026/12/manager-engineering-engineering-department-sampath-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T14:12:37"
@@ -419,7 +431,7 @@
    "title": "Executive (Finacle Operations)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-16",
    "url": "https://www.gazette.lk/2026/12/executive-finacle-operations-sampath-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T14:08:47"
@@ -430,7 +442,7 @@
    "title": "Lead System Administrator (IT EDP Department)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-16",
    "url": "https://www.gazette.lk/2026/12/lead-system-administrator-it-edp-department-sampath-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T14:03:04"
@@ -441,7 +453,7 @@
    "title": "Lead Support Engineer (IT GRC)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-16",
    "url": "https://www.gazette.lk/2026/12/lead-support-engineer-it-grc-sampath-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T13:59:05"
@@ -452,7 +464,7 @@
    "title": "Executive (Finance Treasury)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-16",
    "url": "https://www.gazette.lk/2026/12/executive-finance-treasury-sampath-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T13:54:23"
@@ -463,7 +475,7 @@
    "title": "Commercial Bank Internship Opportunities 2026",
    "org": null,
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-31",
    "url": "https://www.gazette.lk/2026/12/commercial-bank-internship-opportunities-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T13:35:47"
@@ -474,7 +486,7 @@
    "title": "IT Procurement Specialist",
    "org": "Commercial Bank",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-13",
    "url": "https://www.gazette.lk/2026/12/it-procurement-specialist-commercial-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T13:30:47"
@@ -485,7 +497,7 @@
    "title": "Executive Officer (Talent Development)",
    "org": "Commercial Bank",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-12",
    "url": "https://www.gazette.lk/2026/12/executive-officer-talent-development-commercial-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T13:27:26"
@@ -496,7 +508,7 @@
    "title": "Head of Digital",
    "org": "Peoples Bank",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-21",
    "url": "https://www.gazette.lk/2026/12/head-of-digital-peoples-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T13:18:24"
@@ -507,7 +519,7 @@
    "title": "Works Engineer, Project Manager",
    "org": "Wayamba University of Sri Lanka",
    "date": "2026-12-10",
-   "closing": null,
+   "closing": "2026-12-30",
    "url": "https://www.gazette.lk/2026/12/works-engineer-project-manager-wayamba-university-of-sri-lanka-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T12:58:13"
@@ -518,7 +530,7 @@
    "title": "Garden Labor",
    "org": "Telecommunications Regulatory Commission",
    "date": "2026-12-09",
-   "closing": null,
+   "closing": "2026-12-29",
    "url": "https://www.gazette.lk/2026/12/garden-labor-telecommunications-regulatory-commission-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-09T11:28:16"
@@ -529,7 +541,7 @@
    "title": "Hydrogeologist",
    "org": "Water Resources Board",
    "date": "2026-12-09",
-   "closing": null,
+   "closing": "2026-12-28",
    "url": "https://www.gazette.lk/2026/12/hydrogeologist-water-resources-board-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-09T11:12:41"
@@ -540,7 +552,7 @@
    "title": "Senior Relationship Manager",
    "org": "Seylan Bank",
    "date": "2026-12-08",
-   "closing": null,
+   "closing": "2026-12-10",
    "url": "https://www.gazette.lk/2026/12/senior-relationship-manager-seylan-bank-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-10T14:24:02"
@@ -551,7 +563,7 @@
    "title": "Quantity Surveyor / Senior Engineering Assistant",
    "org": "Urban Development Authority (UDA)",
    "date": "2026-12-08",
-   "closing": null,
+   "closing": "2026-12-10",
    "url": "https://www.gazette.lk/2026/12/quantity-surveyor-senior-engineering-assistant-urban-development-authority-uda-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-08T15:04:05"
@@ -562,7 +574,7 @@
    "title": "Director General (Special Grade)",
    "org": "Ministry of Rural Development, Social Security and Community Empowerment",
    "date": "2026-12-08",
-   "closing": null,
+   "closing": "2026-12-21",
    "url": "https://www.gazette.lk/2026/12/director-general-special-grade-ministry-of-rural-development-social-security-and-community-empowerment-vacancies-2026.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-08T14:50:18"
@@ -573,7 +585,7 @@
    "title": "Consultant Radiologist",
    "org": "Lanka Hospitals",
    "date": "2026-12-06",
-   "closing": null,
+   "closing": "2026-12-06",
    "url": "https://www.gazette.lk/2026/12/consultant-radiologist-lanka-hospitals-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": null
@@ -584,7 +596,7 @@
    "title": "Biomedical Engineer, Resident Consultant Anaesthesiologist, Resident Consultant General Surgeon",
    "org": "Nawaloka Hospitals PLC",
    "date": "2026-12-06",
-   "closing": null,
+   "closing": "2026-12-12",
    "url": "https://www.gazette.lk/2026/12/biomedical-engineer-resident-consultant-anaesthesiologist-resident-consultant-general-surgeon-nawaloka-hospitals-plc-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": null
@@ -595,7 +607,7 @@
    "title": "Holiday Bungalow Caretaker, Social & Environmental Officer",
    "org": "Lanka Electricity Company (Private) Limited",
    "date": "2026-12-06",
-   "closing": null,
+   "closing": "2026-12-21",
    "url": "https://www.gazette.lk/2026/12/holiday-bungalow-caretaker-social-environmental-officer-lanka-electricity-company-private-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": null
@@ -606,7 +618,7 @@
    "title": "Investigation Officer",
    "org": "LRDC Services (Pvt) Limited",
    "date": "2026-12-05",
-   "closing": null,
+   "closing": "2026-12-10",
    "url": "https://www.gazette.lk/2026/12/investigation-officer-lrdc-services-pvt-limited-vacancies-2026.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": null
@@ -617,7 +629,7 @@
    "title": "Diploma in Sports 2026/2027",
    "org": "National Institute of Sports Science (NISS)",
    "date": "2026-11-27",
-   "closing": null,
+   "closing": "2026-12-01",
    "url": "https://www.gazette.lk/2026/11/diploma-in-sports-2026-2027-national-institute-of-sports-science-niss.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": null
@@ -628,7 +640,7 @@
    "title": "Technical College Courses 2027 – DTET Admission, Gazette & Online Application",
    "org": "Department of Technical Education and Training (DTET)",
    "date": "2026-11-26",
-   "closing": null,
+   "closing": "2026-12-04",
    "url": "https://www.gazette.lk/2026/11/technical-college-courses-2027-dtet-admission-gazette-online-application.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": null
