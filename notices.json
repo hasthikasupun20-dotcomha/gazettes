@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-20T09:24:29Z",
+ "updated": "2026-12-20T09:48:49Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "955bdfc56980",
+   "cat": "u",
+   "title": "Management Assistant",
+   "org": "Airport and Aviation Services Private Limited",
+   "date": "2026-12-20",
+   "closing": "2027-01-11",
+   "url": "https://www.gazette.lk/2026/12/management-assistant-airport-and-aviation-services-private-limited-vacancies-2026.html",
+   "firstSeen": "2026-12-20T09:48:49Z",
+   "modified": "2026-12-20T15:06:54"
+  },
   {
    "id": "ffc679dc052b",
    "cat": "u",
@@ -34,7 +45,7 @@
    "url": "https://www.gazette.lk/2026/12/financial-analyst-hayleys-plc-vacancies-2026.html",
    "firstSeen": "2026-12-20T09:24:29Z",
    "modified": "2026-12-20T14:19:58",
-   "ctry": 1
+   "ctry": 2
   },
   {
    "id": "60dace795df5",
