@@ -10,7 +10,7 @@ from datetime import date, timedelta
 FILE = "notices.json"
 UA = "Mozilla/5.0 (compatible; GazettesApp/1.0; personal use)"
 MAX_TRIES = 4        # attempts per notice before giving up
-MAX_PER_RUN = 25     # articles fetched per run
+MAX_PER_RUN = 60     # articles fetched per run
 RECENT_DAYS = 90     # only look at notices published in the last N days
 DELAY = 1.5          # seconds between requests
 
