@@ -110,12 +110,18 @@ def main():
         except Exception as e:
             print("closing: fetch failed:", e)
             continue
-        d = find_closing(page_text(page), pub)
+        text = page_text(page)
+        d = find_closing(text, pub)
+        title = (n.get("title") or "")[:40]
         if d:
             n["closing"] = d.isoformat()
             found += 1
+            print(f"closing: FOUND {d.isoformat()} <- {title}")
         else:
             n["ctry"] = n.get("ctry", 0) + 1
+            m = re.search(r"clos|deadline|on or before|last date", text, re.I)
+            snip = text[max(0, m.start() - 40):m.start() + 100] if m else "(no keyword on page)"
+            print(f"closing: NOT FOUND <- {title} | {snip}")
         changed = True
         time.sleep(DELAY)
     if changed:
