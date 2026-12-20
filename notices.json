@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:48:55Z",
+ "updated": "2026-12-20T06:56:13Z",
  "source": "wp-json",
  "notices": [
   {
@@ -12,7 +12,7 @@
    "url": "https://www.gazette.lk/2026/12/2026-a-l-results-release-date-gce-advanced-level-results.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-20T10:30:36",
-   "ctry": 2
+   "ctry": 3
   },
   {
    "id": "b00d8c503aba",
@@ -24,7 +24,18 @@
    "url": "https://www.gazette.lk/2026/12/gce-a-l-results-2026-doenets-lk-department-of-education-sri-lanka.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-20T10:30:21",
-   "ctry": 2
+   "ctry": 3
+  },
+  {
+   "id": "8488e30d8dc3",
+   "cat": "u",
+   "title": "Design Draughtsman, Mechanical Superintendent",
+   "org": "Department of Government Factory",
+   "date": "2026-12-18",
+   "closing": "2027-01-01",
+   "url": "https://www.gazette.lk/2026/12/design-draughtsman-mechanical-superintendent-department-of-government-factory-vacancies-2026.html",
+   "firstSeen": "2026-12-20T06:56:13Z",
+   "modified": "2026-12-20T12:20:33"
   },
   {
    "id": "46848d584c48",
@@ -58,7 +69,7 @@
    "url": "https://www.gazette.lk/2026/12/sri-lanka-government-gazette-2026-december-18-sinhala-tamil-english.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-19T15:36:10",
-   "ctry": 2
+   "ctry": 3
   },
   {
    "id": "4358341668e2",
@@ -70,7 +81,7 @@
    "url": "https://www.gazette.lk/2026/12/gce-ol-exam-time-table-2026-download-pdf-www-doenets-lk.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-18T06:53:09",
-   "ctry": 2
+   "ctry": 3
   },
   {
    "id": "88f5bed45d64",
@@ -401,7 +412,7 @@
    "url": "https://www.gazette.lk/2026/12/sri-lanka-government-gazette-2026-december-11-sinhala-tamil-english.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-18T14:25:49",
-   "ctry": 1
+   "ctry": 2
   },
   {
    "id": "2bab48ceed5c",
