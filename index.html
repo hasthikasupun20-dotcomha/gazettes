@@ -94,7 +94,7 @@ header{background:linear-gradient(180deg,#4F8FF7,#1D4ED8);border-radius:0;box-sh
 .save:active,.sort button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
 .sort button[aria-pressed="true"]{background:linear-gradient(180deg,#4F8FF7,#1D4ED8);box-shadow:0 3px 0 #1E3A8A,0 6px 10px rgba(29,78,216,.3)}
 .set,.note{border-radius:16px;box-shadow:var(--shd)}
-nav{left:10px;right:10px;bottom:calc(8px + env(safe-area-inset-bottom,0px));padding-bottom:0;border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 30px rgba(15,23,42,.28),inset 0 1px 0 rgba(255,255,255,.5)}
+nav{left:max(10px,calc(50% - 346px));right:max(10px,calc(50% - 346px));bottom:calc(8px + env(safe-area-inset-bottom,0px));padding-bottom:0;border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 30px rgba(15,23,42,.28),inset 0 1px 0 rgba(255,255,255,.5)}
 nav button svg{transition:transform .2s,filter .2s}
 nav button[aria-current="page"] svg{transform:translateY(-4px) scale(1.15);filter:drop-shadow(0 5px 3px rgba(37,99,235,.45))}
 body{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
@@ -115,6 +115,7 @@ header{align-items:center}header small{max-width:44%}
 .srow .o{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.srow .cd{font-size:12px}
 .srow .unsave{border:0;background:none;color:#F59E0B;font-size:24px;padding:4px 8px;line-height:1}
 header h1{white-space:nowrap;flex:none}header small{margin-left:auto;margin-right:0;max-width:none;flex:0 1 auto}.fav{margin-left:12px;margin-right:0;flex:none}
+body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:calc(150px + env(safe-area-inset-bottom,0px));z-index:5;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--bg) 55%)}
 </style>
 </head>
 <body>
