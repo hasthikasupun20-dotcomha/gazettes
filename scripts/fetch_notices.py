@@ -56,14 +56,14 @@ def split_title(raw, cat):
     return head, (org or None)
 
 
-GOV_RX = re.compile(r"\b(Ministry|Department|Commission|Authority|Board|Council|University|Universit\w*|Central Bank|Provincial|Municipal|Pradeshiya|Sabha|Police|Army|Navy|Air Force|Tribunal|Institute|Corporation|Foundation|Secretariat|Bureau|Court|College|CEYPETCO|Peoples Bank|UCSC|KDU)\b", re.I)
-PRV_RX = re.compile(r"\b(PLC|Pvt|Private|Ltd|Limited|Holdings|Hospitals?|Group|Insurance|Finance|Leasing|Capital|Seylan|Hayleys|Dialog|Cargills|Commercial Bank|Sampath|HNB|NDB|DFCC|Union Bank|Amana|Softlogic|Brandix)\b", re.I)
+GOV_RX = re.compile(r"\b(Ministry|Department|Commission|Authority|Board|Council|University|Universit\w*|Central Bank|Provincial|Municipal|Pradeshiya|Sabha|Police|Army|Navy|Air Force|Tribunal|Institute|Corporation|Foundation|Secretariat|Bureau|Court|College|CEYPETCO|Peoples Bank|People\'s Bank|Bank of Ceylon|National Savings Bank|Regional Development Bank|Sanasa|UCSC|KDU)\b", re.I)
+PRV_RX = re.compile(r"\b(PLC|Pvt|Private|Ltd|Limited|Holdings|Hospitals?|Group|Insurance|Finance|Leasing|Capital|Seylan|Hayleys|Dialog|Cargills|Commercial Bank|Sampath|HNB|NDB|DFCC|Union Bank|Bank|Amana|Softlogic|Brandix)\b", re.I)
 COURSE_RX = re.compile(r"admission|course|diploma|degree|scholarship|intake|bachelor|postgraduate|\bm\.?sc\b|\bmba\b|training|certificate|\bnvq\b|entrance", re.I)
 
 
-def guess_cat(title, org, url):
+def guess_cat(title, org, url, job=False):
     """Last-resort category guess; the real category (wp-json / listing page) always overrides it."""
-    if "vacanc" in url.rsplit("/", 1)[-1].lower():
+    if job or "vacanc" in url.rsplit("/", 1)[-1].lower():
         if GOV_RX.search(org or ""):
             return "g"
         if PRV_RX.search((org or "") + " " + (title or "")):
@@ -72,6 +72,11 @@ def guess_cat(title, org, url):
     if COURSE_RX.search(title or ""):
         return "c"
     return None
+
+
+def job_hint(it):
+    """True when any category slug of the post looks like a vacancy/job category."""
+    return any(re.search(r"vacanc|job", s) for s in it.get("slugs", []))
 
 
 def all_categories(cu):
@@ -111,7 +116,8 @@ def via_rest(rp):
         cat = next((c for c in map(top, p.get("categories", [])) if c), None)
         if cat is None:
             unmapped.update(cats[i]["slug"] for i in p.get("categories", []) if i in cats)
-        items.append({"url": p["link"], "title": p["title"]["rendered"], "cat": cat,
+        slugs = [cats[i]["slug"] for i in p.get("categories", []) if i in cats]
+        items.append({"slugs": slugs, "url": p["link"], "title": p["title"]["rendered"], "cat": cat,
                       "date": (p.get("date") or "")[:10] or None, "modified": p.get("modified")})
     if unmapped:
         print("category slugs not under g/p/c:", sorted(unmapped))
@@ -170,13 +176,13 @@ def main():
                 date = article_date(rp, it["url"])
                 time.sleep(2)
             title, org = split_title(it["title"], real or "u")
-            cat = real or guess_cat(title, org, it["url"]) or "u"
+            cat = real or guess_cat(title, org, it["url"], job_hint(it)) or "u"
             by[it["url"]] = {"id": hashlib.sha1(it["url"].encode()).hexdigest()[:12], "cat": cat,
                              "title": title, "org": org, "date": date or now[:10], "closing": None,
                              "url": it["url"], "firstSeen": now, "modified": mod}
             new += 1
         else:
-            want = real or (guess_cat(cur.get("title"), cur.get("org"), cur["url"]) if cur.get("cat") == "u" else None)
+            want = real or (guess_cat(cur.get("title"), cur.get("org"), cur["url"], job_hint(it)) if cur.get("cat") == "u" else None)
             if want and want != cur.get("cat"):
                 cur["cat"] = want
                 fixed += 1
