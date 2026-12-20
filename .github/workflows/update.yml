@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      test_push:
+        description: "Send a test notification to every device"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -24,6 +29,7 @@ jobs:
         continue-on-error: true
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          TEST_PUSH: ${{ github.event.inputs.test_push }}
         run: |
           pip install firebase-admin
           python scripts/send_push.py
