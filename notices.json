@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-20T06:56:13Z",
+ "updated": "2026-12-20T07:04:42Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "3d736e290716",
+   "cat": "u",
+   "title": "Labour Officer",
+   "org": "Department of Labour",
+   "date": "2026-12-20",
+   "closing": "2026-12-31",
+   "url": "https://www.gazette.lk/2026/12/labour-officer-department-of-labour-vacancies-2026.html",
+   "firstSeen": "2026-12-20T07:04:42Z",
+   "modified": "2026-12-20T12:27:27"
+  },
   {
    "id": "6f2562432f05",
    "cat": "u",
@@ -12,7 +23,7 @@
    "url": "https://www.gazette.lk/2026/12/2026-a-l-results-release-date-gce-advanced-level-results.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-20T10:30:36",
-   "ctry": 3
+   "ctry": 4
   },
   {
    "id": "b00d8c503aba",
@@ -24,7 +35,7 @@
    "url": "https://www.gazette.lk/2026/12/gce-a-l-results-2026-doenets-lk-department-of-education-sri-lanka.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-20T10:30:21",
-   "ctry": 3
+   "ctry": 4
   },
   {
    "id": "8488e30d8dc3",
@@ -69,7 +80,7 @@
    "url": "https://www.gazette.lk/2026/12/sri-lanka-government-gazette-2026-december-18-sinhala-tamil-english.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-19T15:36:10",
-   "ctry": 3
+   "ctry": 4
   },
   {
    "id": "4358341668e2",
@@ -81,7 +92,7 @@
    "url": "https://www.gazette.lk/2026/12/gce-ol-exam-time-table-2026-download-pdf-www-doenets-lk.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-18T06:53:09",
-   "ctry": 3
+   "ctry": 4
   },
   {
    "id": "88f5bed45d64",
@@ -412,7 +423,7 @@
    "url": "https://www.gazette.lk/2026/12/sri-lanka-government-gazette-2026-december-11-sinhala-tamil-english.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-18T14:25:49",
-   "ctry": 2
+   "ctry": 3
   },
   {
    "id": "2bab48ceed5c",
