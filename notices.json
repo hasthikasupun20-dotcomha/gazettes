@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-20T11:08:33Z",
+ "updated": "2026-12-20T11:59:41Z",
  "source": "wp-json",
  "notices": [
   {
+   "id": "d8c5eda472ba",
+   "cat": "g",
+   "title": "Technical Officer, Driver, Assistant Project Director",
+   "org": "Ministry of Digital Economy",
+   "date": "2026-12-20",
+   "closing": "2027-01-05",
+   "url": "https://www.gazette.lk/2026/12/technical-officer-driver-assistant-project-director-ministry-of-digital-economy-vacancies-2026.html",
+   "firstSeen": "2026-12-20T11:59:41Z",
+   "modified": "2026-12-20T16:50:24"
+  },
+  {
    "id": "64300925e48b",
-   "cat": "u",
+   "cat": "g",
    "title": "IT Technician, Technical Assistant, Electrician, Store Keeper, Welder & More Vacancies",
    "org": "Sugathadasa National Sports Complex Authority 2026",
    "date": "2026-12-20",
@@ -15,7 +26,7 @@
   },
   {
    "id": "955bdfc56980",
-   "cat": "u",
+   "cat": "g",
    "title": "Management Assistant",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-20",
@@ -26,7 +37,7 @@
   },
   {
    "id": "ffc679dc052b",
-   "cat": "u",
+   "cat": "g",
    "title": "Emergency Medical Technician (EMT), Emergency Medical Dispatcher (EMD)",
    "org": "1990 Suwa Seriya Foundation",
    "date": "2026-12-20",
@@ -37,7 +48,7 @@
   },
   {
    "id": "094849bdf757",
-   "cat": "u",
+   "cat": "g",
    "title": "Chief Information Security Officer",
    "org": "RDB Job",
    "date": "2026-12-20",
@@ -48,7 +59,7 @@
   },
   {
    "id": "3f6272a7ae48",
-   "cat": "u",
+   "cat": "p",
    "title": "Financial Analyst",
    "org": "Hayleys PLC",
    "date": "2026-12-20",
@@ -60,7 +71,7 @@
   },
   {
    "id": "60dace795df5",
-   "cat": "u",
+   "cat": "g",
    "title": "Assistant Manager (HRIS)",
    "org": "Central Bank of Sri Lanka (CBSL)",
    "date": "2026-12-20",
@@ -71,7 +82,7 @@
   },
   {
    "id": "27c5d80a9650",
-   "cat": "u",
+   "cat": "g",
    "title": "Manager (Talent Management)",
    "org": "Central Bank of Sri Lanka (CBSL)",
    "date": "2026-12-20",
@@ -82,7 +93,7 @@
   },
   {
    "id": "6753e19ed0ed",
-   "cat": "u",
+   "cat": "g",
    "title": "Technical Officer",
    "org": "Central Bank of Sri Lanka (CBSL)",
    "date": "2026-12-20",
@@ -93,7 +104,7 @@
   },
   {
    "id": "ac9ffa44d2d6",
-   "cat": "u",
+   "cat": "g",
    "title": "Technical Officer (Biomedical)",
    "org": "Ministry of Health & Mass Media",
    "date": "2026-12-20",
@@ -104,7 +115,7 @@
   },
   {
    "id": "3d736e290716",
-   "cat": "u",
+   "cat": "g",
    "title": "Labour Officer",
    "org": "Department of Labour",
    "date": "2026-12-20",
@@ -139,7 +150,7 @@
   },
   {
    "id": "8488e30d8dc3",
-   "cat": "u",
+   "cat": "g",
    "title": "Design Draughtsman, Mechanical Superintendent",
    "org": "Department of Government Factory",
    "date": "2026-12-18",
@@ -150,7 +161,7 @@
   },
   {
    "id": "46848d584c48",
-   "cat": "u",
+   "cat": "g",
    "title": "Marine Engineer (Fisheries and Aquatic Resources)",
    "org": "Department of Fisheries and Aquatic Resources",
    "date": "2026-12-18",
@@ -161,7 +172,7 @@
   },
   {
    "id": "2b018957c75e",
-   "cat": "u",
+   "cat": "g",
    "title": "Legal Officer, Manager, General Manager",
    "org": "Ceylon Fishery Harbours Corporation",
    "date": "2026-12-18",
@@ -229,7 +240,7 @@
   },
   {
    "id": "9f676e2df9ba",
-   "cat": "u",
+   "cat": "g",
    "title": "Supervisor (Electrical) on Contract",
    "org": "UCSC",
    "date": "2026-12-14",
@@ -240,7 +251,7 @@
   },
   {
    "id": "29919e4355ed",
-   "cat": "u",
+   "cat": "g",
    "title": "Marshal",
    "org": "South Eastern University of Sri Lanka",
    "date": "2026-12-14",
@@ -251,7 +262,7 @@
   },
   {
    "id": "1ad82633dd2e",
-   "cat": "u",
+   "cat": "g",
    "title": "Lecturer, Senior Lecturer, Temporary Lecturer, Professor, Demonstrator",
    "org": "NSBM Green University Town",
    "date": "2026-12-14",
@@ -262,7 +273,7 @@
   },
   {
    "id": "89a5bc4a25a0",
-   "cat": "u",
+   "cat": "g",
    "title": "Temporary Demonstrator (Department of Indigenous Social Sciences)",
    "org": "Gampaha Wickramarachchi University\u0003of Indigenous Medicine",
    "date": "2026-12-14",
@@ -273,7 +284,7 @@
   },
   {
    "id": "8d9e191f6308",
-   "cat": "u",
+   "cat": "g",
    "title": "Director (SLJSC)",
    "org": "University of Peradeniya",
    "date": "2026-12-14",
@@ -284,7 +295,7 @@
   },
   {
    "id": "7f836da407bc",
-   "cat": "u",
+   "cat": "g",
    "title": "Temporary Demonstrator (Faculty of Medicine)",
    "org": "KDU",
    "date": "2026-12-14",
@@ -295,7 +306,7 @@
   },
   {
    "id": "ec343ee9d3dc",
-   "cat": "u",
+   "cat": "g",
    "title": "Rowing Coach",
    "org": "Kotelawala Defense University (KDU)",
    "date": "2026-12-14",
@@ -306,7 +317,7 @@
   },
   {
    "id": "78c59df98be6",
-   "cat": "u",
+   "cat": "g",
    "title": "Manager (Claims)",
    "org": "National Credit Guarantee Institution Limited",
    "date": "2026-12-14",
@@ -317,7 +328,7 @@
   },
   {
    "id": "34a67ebb53d1",
-   "cat": "u",
+   "cat": "g",
    "title": "Manager (Marketing – International Fuel Sale)",
    "org": "CEYPETCO",
    "date": "2026-12-14",
@@ -328,7 +339,7 @@
   },
   {
    "id": "2dccaffa509a",
-   "cat": "u",
+   "cat": "g",
    "title": "Manager (Investigation)",
    "org": "CEYPETCO",
    "date": "2026-12-14",
@@ -339,7 +350,7 @@
   },
   {
    "id": "bded67ab7258",
-   "cat": "u",
+   "cat": "g",
    "title": "Provincial Director",
    "org": "Department of Animal Production and Health of the Western Province",
    "date": "2026-12-14",
@@ -361,7 +372,7 @@
   },
   {
    "id": "c8b76ea419d8",
-   "cat": "u",
+   "cat": "g",
    "title": "Registrar",
    "org": "University of Peradeniya Job",
    "date": "2026-12-13",
@@ -372,7 +383,7 @@
   },
   {
    "id": "a21cb61ab3e2",
-   "cat": "u",
+   "cat": "g",
    "title": "Driver",
    "org": "Gampaha Municipal Council",
    "date": "2026-12-13",
@@ -383,7 +394,7 @@
   },
   {
    "id": "369ffd54df4f",
-   "cat": "u",
+   "cat": "g",
    "title": "IT Technician",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
@@ -394,7 +405,7 @@
   },
   {
    "id": "2c7302d56641",
-   "cat": "u",
+   "cat": "g",
    "title": "Technician (Welding)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
@@ -405,7 +416,7 @@
   },
   {
    "id": "95efe0c6d36f",
-   "cat": "u",
+   "cat": "g",
    "title": "Technician (Plumbing)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
@@ -416,7 +427,7 @@
   },
   {
    "id": "3718d85ae21a",
-   "cat": "u",
+   "cat": "g",
    "title": "Technician (Lineman)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
@@ -427,7 +438,7 @@
   },
   {
    "id": "fc7b2a28597d",
-   "cat": "u",
+   "cat": "g",
    "title": "Technician (Electrical)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
@@ -438,7 +449,7 @@
   },
   {
    "id": "4900d2c01eb5",
-   "cat": "u",
+   "cat": "g",
    "title": "Technician (Automobile)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
@@ -449,7 +460,7 @@
   },
   {
    "id": "928c1636eefd",
-   "cat": "u",
+   "cat": "g",
    "title": "Technician (Auto Electrical)",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
@@ -460,7 +471,7 @@
   },
   {
    "id": "c6008e8f98a3",
-   "cat": "u",
+   "cat": "g",
    "title": "Legal Officer",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
@@ -471,7 +482,7 @@
   },
   {
    "id": "af42dc06b57e",
-   "cat": "u",
+   "cat": "g",
    "title": "Team Leader, Contract Specialist",
    "org": "Airport and Aviation Services Private Limited",
    "date": "2026-12-13",
@@ -482,7 +493,7 @@
   },
   {
    "id": "65993e2ed754",
-   "cat": "u",
+   "cat": "g",
    "title": "Accounts Assistant, Marketing Officer",
    "org": "GSMB Technical Service (Private) Limited",
    "date": "2026-12-13",
@@ -493,7 +504,7 @@
   },
   {
    "id": "117a4361535f",
-   "cat": "u",
+   "cat": "g",
    "title": "Deputy General Manager (Finance)",
    "org": "Lanka Sathosa",
    "date": "2026-12-13",
@@ -504,7 +515,7 @@
   },
   {
    "id": "ba44bc89a54a",
-   "cat": "u",
+   "cat": "g",
    "title": "Management Assistant, Quantity Surveyor, IT Specialist, Engineer, Administration Officer & More Vacancies",
    "org": "National Building Research Institute 2026",
    "date": "2026-12-11",
@@ -527,7 +538,7 @@
   },
   {
    "id": "2bab48ceed5c",
-   "cat": "u",
+   "cat": "p",
    "title": "Manager (Operational Risk & Outsourced Business Operations)",
    "org": "Seylan Bank",
    "date": "2026-12-10",
@@ -538,7 +549,7 @@
   },
   {
    "id": "fffa310fe860",
-   "cat": "u",
+   "cat": "p",
    "title": "Manager Engineering (Engineering Department)",
    "org": "Sampath Bank",
    "date": "2026-12-10",
