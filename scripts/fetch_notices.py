@@ -56,12 +56,45 @@ def split_title(raw, cat):
     return head, (org or None)
 
 
+GOV_RX = re.compile(r"\b(Ministry|Department|Commission|Authority|Board|Council|University|Universit\w*|Central Bank|Provincial|Municipal|Pradeshiya|Sabha|Police|Army|Navy|Air Force|Tribunal|Institute|Corporation|Foundation|Secretariat|Bureau|Court|College|CEYPETCO|Peoples Bank|UCSC|KDU)\b", re.I)
+PRV_RX = re.compile(r"\b(PLC|Pvt|Private|Ltd|Limited|Holdings|Hospitals?|Group|Insurance|Finance|Leasing|Capital|Seylan|Hayleys|Dialog|Cargills|Commercial Bank|Sampath|HNB|NDB|DFCC|Union Bank|Amana|Softlogic|Brandix)\b", re.I)
+COURSE_RX = re.compile(r"admission|course|diploma|degree|scholarship|intake|bachelor|postgraduate|\bm\.?sc\b|\bmba\b|training|certificate|\bnvq\b|entrance", re.I)
+
+
+def guess_cat(title, org, url):
+    """Last-resort category guess; the real category (wp-json / listing page) always overrides it."""
+    if "vacanc" in url.rsplit("/", 1)[-1].lower():
+        if GOV_RX.search(org or ""):
+            return "g"
+        if PRV_RX.search((org or "") + " " + (title or "")):
+            return "p"
+        return "g"
+    if COURSE_RX.search(title or ""):
+        return "c"
+    return None
+
+
+def all_categories(cu):
+    """Fetch every category page (100 per page); the old code only read page 1."""
+    cats = {}
+    for page in range(1, 11):
+        try:
+            batch = json.loads(get(f"{cu}&page={page}"))
+        except Exception:
+            break
+        for c in batch:
+            cats[c["id"]] = c
+        if len(batch) < 100:
+            break
+    return cats
+
+
 def via_rest(rp):
     cu = BASE + "/wp-json/wp/v2/categories?per_page=100&_fields=id,slug,parent"
     pu = BASE + "/wp-json/wp/v2/posts?per_page=50&_fields=id,link,title,date,modified,categories"
     if not (rp.can_fetch(UA, cu) and rp.can_fetch(UA, pu)):
         raise PermissionError("robots.txt disallows wp-json")
-    cats = {c["id"]: c for c in json.loads(get(cu))}
+    cats = all_categories(cu)
 
     def top(cid):
         seen = set()
@@ -73,10 +106,15 @@ def via_rest(rp):
         return None
 
     items = []
+    unmapped = set()
     for p in json.loads(get(pu)):
-        cat = next((c for c in map(top, p.get("categories", [])) if c), "u")
+        cat = next((c for c in map(top, p.get("categories", [])) if c), None)
+        if cat is None:
+            unmapped.update(cats[i]["slug"] for i in p.get("categories", []) if i in cats)
         items.append({"url": p["link"], "title": p["title"]["rendered"], "cat": cat,
                       "date": (p.get("date") or "")[:10] or None, "modified": p.get("modified")})
+    if unmapped:
+        print("category slugs not under g/p/c:", sorted(unmapped))
     return items
 
 
@@ -112,24 +150,36 @@ def main():
     if not items:
         sys.exit("No notices found; keeping existing notices.json")
 
+    html_cat = {}
+    if src == "wp-json":
+        try:
+            html_cat = {i["url"]: i["cat"] for i in via_html(rp)}
+        except Exception as e:
+            print("listing pages not usable:", e)
     old = json.loads(OUT.read_text("utf-8")) if OUT.exists() else {"notices": []}
     by = {n["url"]: n for n in old["notices"]}
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    new = upd = lookups = 0
+    new = upd = lookups = fixed = 0
     for it in items:
         cur, mod = by.get(it["url"]), it.get("modified")
+        real = it["cat"] or html_cat.get(it["url"])  # trusted category, or None
         if cur is None:
             date = it["date"]
             if not date and lookups < 40:
                 lookups += 1
                 date = article_date(rp, it["url"])
                 time.sleep(2)
-            title, org = split_title(it["title"], it["cat"])
-            by[it["url"]] = {"id": hashlib.sha1(it["url"].encode()).hexdigest()[:12], "cat": it["cat"],
+            title, org = split_title(it["title"], real or "u")
+            cat = real or guess_cat(title, org, it["url"]) or "u"
+            by[it["url"]] = {"id": hashlib.sha1(it["url"].encode()).hexdigest()[:12], "cat": cat,
                              "title": title, "org": org, "date": date or now[:10], "closing": None,
                              "url": it["url"], "firstSeen": now, "modified": mod}
             new += 1
         else:
+            want = real or (guess_cat(cur.get("title"), cur.get("org"), cur["url"]) if cur.get("cat") == "u" else None)
+            if want and want != cur.get("cat"):
+                cur["cat"] = want
+                fixed += 1
             if cur.get("modified") and mod and mod != cur["modified"]:
                 cur["updatedAt"] = now
                 upd += 1
@@ -137,7 +187,7 @@ def main():
                 cur["modified"] = mod
     rows = sorted(by.values(), key=lambda n: (n.get("date") or "", n.get("firstSeen") or ""), reverse=True)[:MAX_KEEP]
     OUT.write_text(json.dumps({"updated": now, "source": src, "notices": rows}, ensure_ascii=False, indent=1), "utf-8")
-    print(f"source={src} new={new} updated={upd} total={len(rows)}")
+    print(f"source={src} new={new} updated={upd} recategorised={fixed} total={len(rows)} uncategorised={sum(1 for r in rows if r['cat'] == 'u')}")
 
 
 if __name__ == "__main__":
