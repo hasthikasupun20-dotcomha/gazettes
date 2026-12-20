@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-20T07:04:42Z",
+ "updated": "2026-12-20T07:16:08Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "ac9ffa44d2d6",
+   "cat": "u",
+   "title": "Technical Officer (Biomedical)",
+   "org": "Ministry of Health & Mass Media",
+   "date": "2026-12-20",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/technical-officer-biomedical-ministry-of-health-mass-media-vacancies-2026.html",
+   "firstSeen": "2026-12-20T07:16:08Z",
+   "modified": "2026-12-20T12:38:41"
+  },
   {
    "id": "3d736e290716",
    "cat": "u",
@@ -423,7 +434,7 @@
    "url": "https://www.gazette.lk/2026/12/sri-lanka-government-gazette-2026-december-11-sinhala-tamil-english.html",
    "firstSeen": "2026-12-20T06:15:27Z",
    "modified": "2026-12-18T14:25:49",
-   "ctry": 3
+   "ctry": 4
   },
   {
    "id": "2bab48ceed5c",
@@ -673,7 +684,7 @@
    "title": "NDT Admission 2026/2027",
    "org": "University of Moratuwa (ITUM)",
    "date": "2026-09-19",
-   "closing": null,
+   "closing": "2026-10-19",
    "url": "https://www.gazette.lk/2026/09/ndt-admission-2026-2027-university-of-moratuwa-itum-applications-open.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": null
@@ -684,7 +695,7 @@
    "title": "Para Medical Service Training Courses Application 2026",
    "org": "Ministry of Health & Mass Media",
    "date": "2026-08-09",
-   "closing": null,
+   "closing": "2026-08-31",
    "url": "https://www.gazette.lk/2026/08/para-medical-service-training-courses-application-2026-ministry-of-health-mass-media.html",
    "firstSeen": "2026-12-20T00:00:00Z",
    "modified": null
