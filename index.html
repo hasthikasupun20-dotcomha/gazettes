@@ -31,6 +31,7 @@ h2{font-size:17px;margin:18px 0 10px}
 .cd{color:var(--crs);font-weight:600}.cd.soon{color:var(--danger)}.cd.over{color:var(--mut);font-weight:400}
 .bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--crs);border-radius:99px}.bar i.soon{background:var(--danger)}.bar i.over{background:var(--mut)}
 .sort{display:flex;gap:8px;margin:-4px 0 12px;flex-wrap:wrap}.sort button{border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:99px;padding:6px 12px;font-size:13px}.sort button[aria-pressed="true"]{background:var(--pri);color:#fff;border-color:var(--pri)}
+.btn:disabled{opacity:.6;cursor:default}
 .row{display:flex;gap:8px;margin-top:10px}
 button{font:inherit;cursor:pointer}
 .btn{background:var(--pri);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:600;text-decoration:none;display:inline-block}
@@ -89,15 +90,15 @@ let N=[
 ].map((r,i)=>({id:"n"+i,cat:r[0],title:r[1],org:r[2],date:r[3],url:r[4],closing:null}));
 
 const T={
-en:{home:"Home",g:"Government Jobs",c:"Courses",p:"Private Jobs",set:"Settings",search:"Search title or organization",latest:"Latest updates",saved:"Saved notices",none:"Nothing here yet.",nosaved:"Tap Save on a notice to keep it here.",nomatch:"No notices match your search.",nw:"New",view:"View details",save:"Save",unsave:"Saved",pub:"Published",close:"Closing date",closeNA:"Not listed – check the article",org:"Organization",src:"Gazette.lk article",open:"Open on Gazette.lk",share:"Share",lang:"Language",dark:"Dark mode",notif:"Notifications",nGov:"New government jobs",nCrs:"New courses",nPrv:"New private jobs",nDl:"Closing soon reminders",nnote:"Notification switches are saved on this phone. Push messages start working once Firebase is connected.",snap:"Last updated",unc:"Details such as qualifications and age limits will appear here once the extraction backend is connected.",copied:"Link copied",cdD:"{d}d {h}h left",cdH:"{h}h {m}m left",cdM:"{m}m left",cdX:"Closed",sNew:"Newest",sClose:"Closing soon",lng:"en-GB"},
-si:{home:"මුල් පිටුව",g:"රාජ්‍ය රැකියා",c:"පාඨමාලා",p:"පෞද්ගලික රැකියා",set:"සැකසුම්",search:"මාතෘකාව හෝ ආයතනය සොයන්න",latest:"නවතම යාවත්කාලීන",saved:"සුරැකි දැන්වීම්",none:"තවම කිසිවක් නැත.",nosaved:"දැන්වීමක Save ඔබා මෙතැන තබාගන්න.",nomatch:"ගැලපෙන දැන්වීම් නැත.",nw:"නව",view:"විස්තර බලන්න",save:"සුරකින්න",unsave:"සුරැකිණි",pub:"ප්‍රකාශිත දිනය",close:"අවසාන දිනය",closeNA:"සඳහන් නැත – ලිපිය බලන්න",org:"ආයතනය",src:"Gazette.lk ලිපිය",open:"Gazette.lk හි විවෘත කරන්න",share:"බෙදාගන්න",lang:"භාෂාව",dark:"අඳුරු තේමාව",notif:"දැනුම්දීම්",nGov:"නව රාජ්‍ය රැකියා",nCrs:"නව පාඨමාලා",nPrv:"නව පෞද්ගලික රැකියා",nDl:"අවසන් දිනය ළං වීමේ මතක්කිරීම්",nnote:"මෙම ස්විච් දුරකථනයේ සුරැකේ. Firebase සම්බන්ධ කළ පසු push පණිවිඩ ක්‍රියාත්මක වේ.",snap:"අවසන් යාවත්කාලීනය",unc:"සුදුසුකම්, වයස් සීමා වැනි විස්තර extraction backend එක සම්බන්ධ කළ පසු මෙතැන පෙනේ.",copied:"Link එක copy විය",cdD:"දින {d}ක් පැය {h}ක් ඉතිරියි",cdH:"පැය {h}ක් විනාඩි {m}ක් ඉතිරියි",cdM:"විනාඩි {m}ක් ඉතිරියි",cdX:"අවසන්",sNew:"අලුත්ම",sClose:"ළඟම අවසන් වන",lng:"si-LK"},
-ta:{home:"முகப்பு",g:"அரசு வேலைகள்",c:"பாடநெறிகள்",p:"தனியார் வேலைகள்",set:"அமைப்புகள்",search:"தலைப்பு அல்லது நிறுவனத்தைத் தேடுங்கள்",latest:"சமீபத்திய அறிவிப்புகள்",saved:"சேமித்தவை",none:"இன்னும் எதுவும் இல்லை.",nosaved:"அறிவிப்பில் சேமி என்பதைத் தொட்டால் இங்கே இருக்கும்.",nomatch:"பொருந்தும் அறிவிப்புகள் இல்லை.",nw:"புதியது",view:"விவரங்களைப் பார்",save:"சேமி",unsave:"சேமிக்கப்பட்டது",pub:"வெளியிடப்பட்டது",close:"இறுதி நாள்",closeNA:"குறிப்பிடப்படவில்லை – கட்டுரையைப் பாருங்கள்",org:"நிறுவனம்",src:"Gazette.lk கட்டுரை",open:"Gazette.lk இல் திற",share:"பகிர்",lang:"மொழி",dark:"இருண்ட பயன்முறை",notif:"அறிவிப்புகள்",nGov:"புதிய அரசு வேலைகள்",nCrs:"புதிய பாடநெறிகள்",nPrv:"புதிய தனியார் வேலைகள்",nDl:"இறுதி நாள் நினைவூட்டல்கள்",nnote:"இந்த மாற்றங்கள் இந்தத் தொலைபேசியில் சேமிக்கப்படும். Firebase இணைந்த பின் push செய்திகள் செயல்படும்.",snap:"கடைசியாகப் புதுப்பிக்கப்பட்டது",unc:"தகுதிகள், வயது வரம்பு போன்ற விவரங்கள் extraction backend இணைந்த பின் இங்கே தோன்றும்.",copied:"இணைப்பு நகலெடுக்கப்பட்டது",cdD:"{d} நாள் {h} மணி மீதம்",cdH:"{h} மணி {m} நிமிடம் மீதம்",cdM:"{m} நிமிடம் மீதம்",cdX:"முடிந்தது",sNew:"புதியது",sClose:"விரைவில் முடிவு",lng:"ta-LK"}
+en:{home:"Home",g:"Government Jobs",c:"Courses",p:"Private Jobs",set:"Settings",search:"Search title or organization",latest:"Latest updates",saved:"Saved notices",none:"Nothing here yet.",nosaved:"Tap Save on a notice to keep it here.",nomatch:"No notices match your search.",nw:"New",view:"View details",save:"Save",unsave:"Saved",pub:"Published",close:"Closing date",closeNA:"Not listed – check the article",org:"Organization",src:"Gazette.lk article",open:"Open on Gazette.lk",share:"Share",lang:"Language",dark:"Dark mode",notif:"Notifications",nGov:"New government jobs",nCrs:"New courses",nPrv:"New private jobs",nDl:"Closing soon reminders",nnote:"Choose which notices you want. A message arrives within about an hour of a new notice.",snap:"Last updated",unc:"Details such as qualifications and age limits will appear here once the extraction backend is connected.",copied:"Link copied",cdD:"{d}d {h}h left",cdH:"{h}h {m}m left",cdM:"{m}m left",cdX:"Closed",sNew:"Newest",sClose:"Closing soon",pushOn:"Turn on notifications on this phone",pushOk:"Notifications are on",pushBusy:"Please wait…",pushBlocked:"Notifications are blocked. Allow them in the browser's site settings.",pushNo:"This browser can't show notifications. Open the app in Chrome on Android, or add it to the home screen.",pushErr:"Could not turn on notifications. Try again later.",lng:"en-GB"},
+si:{home:"මුල් පිටුව",g:"රාජ්‍ය රැකියා",c:"පාඨමාලා",p:"පෞද්ගලික රැකියා",set:"සැකසුම්",search:"මාතෘකාව හෝ ආයතනය සොයන්න",latest:"නවතම යාවත්කාලීන",saved:"සුරැකි දැන්වීම්",none:"තවම කිසිවක් නැත.",nosaved:"දැන්වීමක Save ඔබා මෙතැන තබාගන්න.",nomatch:"ගැලපෙන දැන්වීම් නැත.",nw:"නව",view:"විස්තර බලන්න",save:"සුරකින්න",unsave:"සුරැකිණි",pub:"ප්‍රකාශිත දිනය",close:"අවසාන දිනය",closeNA:"සඳහන් නැත – ලිපිය බලන්න",org:"ආයතනය",src:"Gazette.lk ලිපිය",open:"Gazette.lk හි විවෘත කරන්න",share:"බෙදාගන්න",lang:"භාෂාව",dark:"අඳුරු තේමාව",notif:"දැනුම්දීම්",nGov:"නව රාජ්‍ය රැකියා",nCrs:"නව පාඨමාලා",nPrv:"නව පෞද්ගලික රැකියා",nDl:"අවසන් දිනය ළං වීමේ මතක්කිරීම්",nnote:"ඔබට ඕන දැන්වීම් වර්ග තෝරන්න. අලුත් දැන්වීමක් ආවාම පැයක් ඇතුළත පණිවිඩය ලැබේ.",snap:"අවසන් යාවත්කාලීනය",unc:"සුදුසුකම්, වයස් සීමා වැනි විස්තර extraction backend එක සම්බන්ධ කළ පසු මෙතැන පෙනේ.",copied:"Link එක copy විය",cdD:"දින {d}ක් පැය {h}ක් ඉතිරියි",cdH:"පැය {h}ක් විනාඩි {m}ක් ඉතිරියි",cdM:"විනාඩි {m}ක් ඉතිරියි",cdX:"අවසන්",sNew:"අලුත්ම",sClose:"ළඟම අවසන් වන",pushOn:"මේ දුරකථනයේ දැනුම්දීම් ක්‍රියාත්මක කරන්න",pushOk:"දැනුම්දීම් ක්‍රියාත්මකයි",pushBusy:"රැඳී සිටින්න…",pushBlocked:"දැනුම්දීම් අවහිර කර ඇත. Browser එකේ site settings වලින් ඉඩ දෙන්න.",pushNo:"මේ browser එකේ දැනුම්දීම් පෙන්වන්න බැහැ. Android Chrome එකෙන් විවෘත කරන්න, නැත්නම් home screen එකට එක් කරන්න.",pushErr:"දැනුම්දීම් ක්‍රියාත්මක කරන්න බැරි වුණා. පසුව නැවත උත්සාහ කරන්න.",lng:"si-LK"},
+ta:{home:"முகப்பு",g:"அரசு வேலைகள்",c:"பாடநெறிகள்",p:"தனியார் வேலைகள்",set:"அமைப்புகள்",search:"தலைப்பு அல்லது நிறுவனத்தைத் தேடுங்கள்",latest:"சமீபத்திய அறிவிப்புகள்",saved:"சேமித்தவை",none:"இன்னும் எதுவும் இல்லை.",nosaved:"அறிவிப்பில் சேமி என்பதைத் தொட்டால் இங்கே இருக்கும்.",nomatch:"பொருந்தும் அறிவிப்புகள் இல்லை.",nw:"புதியது",view:"விவரங்களைப் பார்",save:"சேமி",unsave:"சேமிக்கப்பட்டது",pub:"வெளியிடப்பட்டது",close:"இறுதி நாள்",closeNA:"குறிப்பிடப்படவில்லை – கட்டுரையைப் பாருங்கள்",org:"நிறுவனம்",src:"Gazette.lk கட்டுரை",open:"Gazette.lk இல் திற",share:"பகிர்",lang:"மொழி",dark:"இருண்ட பயன்முறை",notif:"அறிவிப்புகள்",nGov:"புதிய அரசு வேலைகள்",nCrs:"புதிய பாடநெறிகள்",nPrv:"புதிய தனியார் வேலைகள்",nDl:"இறுதி நாள் நினைவூட்டல்கள்",nnote:"நீங்கள் விரும்பும் அறிவிப்புகளைத் தேர்ந்தெடுங்கள். புதிய அறிவிப்பு வந்து ஒரு மணி நேரத்திற்குள் செய்தி வரும்.",snap:"கடைசியாகப் புதுப்பிக்கப்பட்டது",unc:"தகுதிகள், வயது வரம்பு போன்ற விவரங்கள் extraction backend இணைந்த பின் இங்கே தோன்றும்.",copied:"இணைப்பு நகலெடுக்கப்பட்டது",cdD:"{d} நாள் {h} மணி மீதம்",cdH:"{h} மணி {m} நிமிடம் மீதம்",cdM:"{m} நிமிடம் மீதம்",cdX:"முடிந்தது",sNew:"புதியது",sClose:"விரைவில் முடிவு",pushOn:"இந்த தொலைபேசியில் அறிவிப்புகளை இயக்கு",pushOk:"அறிவிப்புகள் இயக்கத்தில் உள்ளன",pushBusy:"காத்திருக்கவும்…",pushBlocked:"அறிவிப்புகள் தடுக்கப்பட்டுள்ளன. உலாவியின் தள அமைப்புகளில் அனுமதியுங்கள்.",pushNo:"இந்த உலாவியில் அறிவிப்புகளைக் காட்ட முடியாது. Android Chrome இல் திறக்கவும் அல்லது முகப்புத் திரையில் சேர்க்கவும்.",pushErr:"அறிவிப்புகளை இயக்க முடியவில்லை. பின்னர் முயற்சிக்கவும்.",lng:"ta-LK"}
 };
 const CAT={g:{k:"g",v:"var(--gov)"},c:{k:"c",v:"var(--crs)"},p:{k:"p",v:"var(--prv)"}};
 const ICON={home:'<path d="M3 11l9-8 9 8M5 10v10h14V10"/>',g:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2"/>',c:'<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/>',p:'<path d="M4 21V5a1 1 0 011-1h9a1 1 0 011 1v16M15 9h4a1 1 0 011 1v11M8 8h3M8 12h3M8 16h3"/>',set:'<circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 00-.1-1.2l2-1.5-2-3.4-2.3.9a7 7 0 00-2-1.2L14.2 3h-4l-.4 2.6a7 7 0 00-2 1.2l-2.3-.9-2 3.4 2 1.5a7 7 0 000 2.4l-2 1.5 2 3.4 2.3-.9a7 7 0 002 1.2l.4 2.6h4l.4-2.6a7 7 0 002-1.2l2.3.9 2-3.4-2-1.5c.1-.4.1-.8.1-1.2z"/>'};
 
 const store={get(k,d){try{const v=localStorage.getItem("gz_"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("gz_"+k,JSON.stringify(v))}catch(e){}}};
-const S={tab:"home",q:"",lang:store.get("lang","en"),theme:store.get("theme","auto"),saved:store.get("saved",[]),prefs:store.get("prefs",{g:true,c:true,p:true,d:true}),sort:store.get("sort","close")};
+const S={tab:"home",q:"",lang:store.get("lang","en"),theme:store.get("theme","auto"),saved:store.get("saved",[]),prefs:store.get("prefs",{g:true,c:true,p:true,d:true}),sort:store.get("sort","close"),pstat:null};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const t=k=>T[S.lang][k];
@@ -120,6 +121,29 @@ const byClose=(a,b)=>{const x=rk(a),y=rk(b);if(x!==y)return x-y;if(x===0)return 
 const MAX_CLOSED=10;
 const vis=arr=>{if(S.q)return arr;const by={},drop=new Set();arr.forEach(n=>{if(rk(n)===2&&!S.saved.includes(n.id))(by[n.cat]=by[n.cat]||[]).push(n)});
  Object.values(by).forEach(a=>a.sort((x,y)=>endOf(y)-endOf(x)).slice(MAX_CLOSED).forEach(n=>drop.add(n.id)));return arr.filter(n=>!drop.has(n.id))};
+const FB_CFG={apiKey:"AIzaSyDIF6emyQK1kXxY-Vdd0mjL-RZf8_ytaXY",authDomain:"gazettes-app.firebaseapp.com",projectId:"gazettes-app",storageBucket:"gazettes-app.firebasestorage.app",messagingSenderId:"36665521420",appId:"1:36665521420:web:48c9cb4076d89c340f8529"};
+const VAPID="BBp1TZM1lH5xFP5dsQOf546W7g-JPYYShe_ggZcoNWsabyx_i0vxAjMXyHl2m5cI26SWdx19eRI-RNptzgF8YW0";
+let fbp=null;
+function loadFB(){if(fbp)return fbp;const load=u=>new Promise((ok,no)=>{const e=document.createElement("script");e.src=u;e.onload=ok;e.onerror=no;document.head.appendChild(e)});
+ const b="https://www.gstatic.com/firebasejs/10.14.1/";
+ fbp=load(b+"firebase-app-compat.js").then(()=>Promise.all([load(b+"firebase-messaging-compat.js"),load(b+"firebase-firestore-compat.js")])).then(()=>{firebase.initializeApp(FB_CFG)}).catch(e=>{fbp=null;throw e});return fbp}
+async function pushSync(ask){
+ if(!("Notification" in window)||!("serviceWorker" in navigator)||!("PushManager" in window)){S.pstat="nosup";return false}
+ try{
+  if(ask&&Notification.permission==="default")await Notification.requestPermission();
+  if(Notification.permission==="denied"){S.pstat="blocked";return false}
+  if(Notification.permission!=="granted"){S.pstat=null;return false}
+  await loadFB();
+  const reg=await navigator.serviceWorker.register("firebase-messaging-sw.js");await navigator.serviceWorker.ready;
+  const tok=await firebase.messaging().getToken({vapidKey:VAPID,serviceWorkerRegistration:reg});
+  if(!tok)throw new Error("no token");
+  const P=S.prefs;
+  await firebase.firestore().collection("tokens").doc(tok).set({g:!!P.g,c:!!P.c,p:!!P.p,d:!!P.d,t:tok});
+  store.set("tok",tok);store.set("toksync",Date.now());S.pstat="on";return true
+ }catch(e){console.error(e);S.pstat="err";return false}
+}
+const pushBox=()=>{const k=S.pstat||(("Notification" in window)?null:"nosup");const on=k==="on";const m={blocked:"pushBlocked",nosup:"pushNo",err:"pushErr"}[k];
+ return `<div class="set" style="padding:12px 14px"><button class="btn" data-push ${on||k==="busy"?"disabled":""}>${t(k==="busy"?"pushBusy":on?"pushOk":"pushOn")}</button>${m?`<p class="note" style="margin:10px 0 0">${t(m)}</p>`:""}</div>`};
 const sortBar=()=>`<div class="sort">${[["close","sClose"],["new","sNew"]].map(a=>`<button data-sort="${a[0]}" aria-pressed="${S.sort===a[0]}">${t(a[1])}</button>`).join("")}</div>`;
 
 function card(n){
@@ -140,7 +164,7 @@ function render(){
  if(S.tab==="set"){
   h=`<h2>${t("lang")}</h2><div class="set"><label>${t("lang")}<select id="lang"><option value="en">English</option><option value="si">සිංහල</option><option value="ta">தமிழ்</option></select></label>
   <label>${t("dark")}<input type="checkbox" id="dark" ${th==="dark"||(th==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches)?"checked":""}></label></div>
-  <h2>${t("notif")}</h2><div class="set">${[["g","nGov"],["c","nCrs"],["p","nPrv"],["d","nDl"]].map(a=>`<label>${t(a[1])}<input type="checkbox" data-pref="${a[0]}" ${S.prefs[a[0]]?"checked":""}></label>`).join("")}</div><p class="note">${t("nnote")}</p>`;
+  <h2>${t("notif")}</h2><div class="set">${[["g","nGov"],["c","nCrs"],["p","nPrv"],["d","nDl"]].map(a=>`<label>${t(a[1])}<input type="checkbox" data-pref="${a[0]}" ${S.prefs[a[0]]?"checked":""}></label>`).join("")}</div>${pushBox()}<p class="note">${t("nnote")}</p>`;
  }else{
   h=`<input class="search" id="q" type="search" placeholder="${t("search")}" value="${esc(S.q)}" aria-label="${t("search")}">`;
   if(S.tab==="home"){
@@ -166,7 +190,7 @@ function toast(m){const e=$("#toast");e.textContent=m;e.style.display="block";se
 function toggleSave(id){const i=S.saved.indexOf(id);i<0?S.saved.push(id):S.saved.splice(i,1);store.set("saved",S.saved)}
 
 document.addEventListener("click",e=>{
- const b=e.target.closest("[data-tab],[data-open],[data-save],[data-share],[data-close],[data-sort]");
+ const b=e.target.closest("[data-tab],[data-open],[data-save],[data-share],[data-close],[data-sort],[data-push]");
  if(e.target.id==="sheet"){$("#sheet").classList.remove("on");return}
  if(!b)return;
  if(b.dataset.tab){S.tab=b.dataset.tab;S.q="";render();scrollTo(0,0)}
@@ -175,6 +199,7 @@ document.addEventListener("click",e=>{
  else if(b.dataset.share){const n=N.find(x=>x.id===b.dataset.share);
   if(navigator.share)navigator.share({title:n.title,url:n.url}).catch(()=>{});
   else if(navigator.clipboard)navigator.clipboard.writeText(n.url).then(()=>toast(t("copied")),()=>{});}
+ else if(b.dataset.push!==undefined){if(S.pstat!=="busy"){S.pstat="busy";render();pushSync(true).then(render)}}
  else if(b.dataset.sort){S.sort=b.dataset.sort;store.set("sort",S.sort);render()}
  else if(b.dataset.close!==undefined)$("#sheet").classList.remove("on");
 });
@@ -183,7 +208,7 @@ document.addEventListener("change",e=>{
  const el=e.target;
  if(el.id==="lang"){S.lang=el.value;store.set("lang",S.lang);render()}
  else if(el.id==="dark"){S.theme=el.checked?"dark":"light";store.set("theme",S.theme);render()}
- else if(el.dataset.pref){S.prefs[el.dataset.pref]=el.checked;store.set("prefs",S.prefs)}
+ else if(el.dataset.pref){S.prefs[el.dataset.pref]=el.checked;store.set("prefs",S.prefs);if(store.get("tok",null))pushSync(false).then(()=>{if(S.tab==="set")render()})}
 });
 setInterval(()=>document.querySelectorAll("[data-cd]").forEach(e=>{const i=cdInfo(e.dataset.cd);if(i){e.className=i.c;e.textContent="\u23f3 "+i.x}}),30000);
 setInterval(()=>document.querySelectorAll("[data-pg]").forEach(e=>{const a=e.dataset.pg.split("|"),g=pg(a[0],a[1]);e.className=g.c;e.style.width=g.p+"%"}),30000);
@@ -191,6 +216,7 @@ setInterval(()=>document.querySelectorAll("[data-pg]").forEach(e=>{const a=e.dat
  const c=store.get("cache",null);
  if(c&&c.notices){N=c.notices.filter(n=>CAT[n.cat]);UPDATED=c.updated}
  render();
+ if("Notification" in window&&Notification.permission==="granted"&&store.get("tok",null)){S.pstat="on";if(Date.now()-store.get("toksync",0)>864e5)pushSync(false).then(()=>{if(S.tab==="set")render()})}
  try{
   const r=await fetch("notices.json?"+Date.now(),{cache:"no-store"});
   if(!r.ok)throw 0;
