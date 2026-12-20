@@ -73,7 +73,7 @@ dd{font-size:15px}
 :root[data-theme="dark"]{--shd:0 12px 26px -8px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.04)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--shd:0 12px 26px -8px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.04)}}
 body{background:radial-gradient(900px 420px at 50% -140px,rgba(56,189,248,.22),transparent 70%),var(--bg);background-attachment:fixed}
-header{background:linear-gradient(180deg,#4F8FF7,#1D4ED8);border-radius:0 0 20px 20px;box-shadow:0 8px 20px rgba(29,78,216,.38),inset 0 1px 0 rgba(255,255,255,.3);text-shadow:0 2px 3px rgba(8,20,70,.35)}
+header{background:linear-gradient(180deg,#4F8FF7,#1D4ED8);border-radius:0;box-shadow:0 8px 20px rgba(29,78,216,.38),inset 0 1px 0 rgba(255,255,255,.3);text-shadow:0 2px 3px rgba(8,20,70,.35)}
 main{perspective:1000px}
 .search{box-shadow:inset 0 2px 5px rgba(15,23,42,.1);border-radius:14px}
 .card{border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.75),var(--shd);transition:transform .2s ease,box-shadow .2s ease;transform-style:preserve-3d}
@@ -208,7 +208,7 @@ function card(n){
  ${bar(n)}<div class="row"><button class="btn" data-open="${n.id}">${t("view")}</button><button class="save" data-save="${n.id}" aria-pressed="${sv}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button></div></article>`;
 }
 function list(arr,msg){return arr.length?arr.map(card).join(""):`<p class="empty">${msg||t("none")}</p>`}
-function match(n){const q=S.q.trim().toLowerCase();return !q||(n.title+" "+n.org).toLowerCase().includes(q)}
+function match(n){const q=S.q.trim().toLowerCase();return !q||(n.title+" "+(n.org||"")).toLowerCase().includes(q)}
 
 function render(){
  document.documentElement.lang=S.lang;
