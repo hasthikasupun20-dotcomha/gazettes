@@ -117,6 +117,9 @@ const byDate=(a,b)=>(b.date||"").localeCompare(a.date||"");
 const endOf=n=>new Date(String(n.closing).length<=10?n.closing+"T23:59:59":n.closing);
 const rk=n=>n.closing&&!isNaN(endOf(n))?(endOf(n)>=Date.now()?0:2):1;
 const byClose=(a,b)=>{const x=rk(a),y=rk(b);if(x!==y)return x-y;if(x===0)return endOf(a)-endOf(b);if(x===2)return endOf(b)-endOf(a);return byDate(a,b)};
+const MAX_CLOSED=10;
+const vis=arr=>{if(S.q)return arr;const by={},drop=new Set();arr.forEach(n=>{if(rk(n)===2&&!S.saved.includes(n.id))(by[n.cat]=by[n.cat]||[]).push(n)});
+ Object.values(by).forEach(a=>a.sort((x,y)=>endOf(y)-endOf(x)).slice(MAX_CLOSED).forEach(n=>drop.add(n.id)));return arr.filter(n=>!drop.has(n.id))};
 const sortBar=()=>`<div class="sort">${[["close","sClose"],["new","sNew"]].map(a=>`<button data-sort="${a[0]}" aria-pressed="${S.sort===a[0]}">${t(a[1])}</button>`).join("")}</div>`;
 
 function card(n){
@@ -141,10 +144,10 @@ function render(){
  }else{
   h=`<input class="search" id="q" type="search" placeholder="${t("search")}" value="${esc(S.q)}" aria-label="${t("search")}">`;
   if(S.tab==="home"){
-   const all=N.filter(match).sort(byDate);
+   const all=vis(N.filter(match)).sort(byDate);
    h+=`<h2>${t("latest")}</h2>`+list(all.slice(0,S.q?99:6),t("nomatch"));
    if(!S.q){const sv=N.filter(n=>S.saved.includes(n.id));h+=`<h2>${t("saved")}</h2>`+list(sv,t("nosaved"))}
-  }else h+=sortBar()+list(N.filter(n=>n.cat===S.tab&&match(n)).sort(S.sort==="new"?byDate:byClose),S.q?t("nomatch"):t("none"));
+  }else h+=sortBar()+list(vis(N.filter(n=>n.cat===S.tab&&match(n))).sort(S.sort==="new"?byDate:byClose),S.q?t("nomatch"):t("none"));
  }
  const y=window.scrollY;$("#main").innerHTML=h;
  const l=$("#lang");if(l)l.value=S.lang;
