@@ -79,7 +79,7 @@ main{perspective:1000px}
 .card{border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.75),var(--shd);transition:transform .2s ease,box-shadow .2s ease;transform-style:preserve-3d}
 :root[data-theme="dark"] .card{box-shadow:inset 0 1px 0 rgba(255,255,255,.07),var(--shd)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .card{box-shadow:inset 0 1px 0 rgba(255,255,255,.07),var(--shd)}}
-.card:hover{transform:translateY(-4px) rotateX(2deg)}
+@media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-4px) rotateX(2deg)}}
 .card:active{transform:translateY(-2px) scale(.992)}
 .badge{background:linear-gradient(180deg,#7DD3FC,#0EA5E9);box-shadow:0 2px 0 #0369A1,inset 0 1px 0 rgba(255,255,255,.6)}
 .bar{box-shadow:inset 0 1px 3px rgba(15,23,42,.28);height:8px}
@@ -194,8 +194,16 @@ async function pushSync(ask){
   if(!tok)throw new Error("no token");
   const P=S.prefs;
   await firebase.firestore().collection("tokens").doc(tok).set({g:!!P.g,c:!!P.c,p:!!P.p,d:!!P.d,t:tok});
-  store.set("tok",tok);store.set("toksync",Date.now());S.pstat="on";return true
+  store.set("tok",tok);store.set("toksync",Date.now());S.pstat="on";initFg();return true
  }catch(e){console.error(e);S.pstat="err";return false}
+}
+let fgDone=false;
+/* Foreground handler: while the app is open FCM does not show a notification by itself, so show it here. */
+async function initFg(){
+ if(fgDone||!("serviceWorker" in navigator))return;fgDone=true;
+ try{await loadFB();const reg=await navigator.serviceWorker.register("firebase-messaging-sw.js");await navigator.serviceWorker.ready;
+  firebase.messaging().onMessage(p=>{const n=p.notification||{};reg.showNotification(n.title||"Gazettes",{body:n.body||"",icon:"icon-192.png"})})
+ }catch(e){fgDone=false;console.error(e)}
 }
 const pushBox=()=>{const k=S.pstat||(("Notification" in window)?null:"nosup");const on=k==="on";const m={blocked:"pushBlocked",nosup:"pushNo",err:"pushErr"}[k];
  return `<div class="set" style="padding:12px 14px"><button class="btn" data-push ${on||k==="busy"?"disabled":""}>${t(k==="busy"?"pushBusy":on?"pushOk":"pushOn")}</button>${m?`<p class="note" style="margin:10px 0 0">${t(m)}</p>`:""}</div>`};
@@ -279,7 +287,7 @@ setInterval(()=>document.querySelectorAll("[data-pg]").forEach(e=>{const a=e.dat
  const c=store.get("cache",null);
  if(c&&c.notices){N=c.notices.filter(n=>CAT[n.cat]);UPDATED=c.updated}
  render();
- if("Notification" in window&&Notification.permission==="granted"&&store.get("tok",null)){S.pstat="on";if(Date.now()-store.get("toksync",0)>864e5)pushSync(false).then(()=>{if(S.tab==="set")render()})}
+ if("Notification" in window&&Notification.permission==="granted"&&store.get("tok",null)){S.pstat="on";initFg();if(Date.now()-store.get("toksync",0)>864e5)pushSync(false).then(()=>{if(S.tab==="set")render()})}
  try{
   const r=await fetch("notices.json?"+Date.now(),{cache:"no-store"});
   if(!r.ok)throw 0;
