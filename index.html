@@ -117,14 +117,20 @@ header{align-items:center}header small{max-width:44%}
 header h1{white-space:nowrap;flex:none}header small{margin-left:auto;margin-right:0;max-width:none;flex:0 1 auto}.fav{margin-left:12px;margin-right:0;flex:none}
 body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:calc(150px + env(safe-area-inset-bottom,0px));z-index:5;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--bg) 55%)}
 .upnote{margin:-4px 2px 4px;font-size:13px;color:var(--mut)}.upnote b{color:var(--acc)}
+#notifp{position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;align-items:flex-end;z-index:9}#notifp.on{display:flex}
+@media(max-width:400px){header small .sl{display:none}}
+.bell{font-size:18px}.fav.bell{color:inherit}
+.spane h4{font-size:12px;color:var(--mut);margin:16px 2px 0;text-transform:uppercase;letter-spacing:.05em}
+.srow.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),var(--shd)}
 </style>
 </head>
 <body>
-<header><h1>Gazettes</h1><small id="snap"></small><button class="fav" id="favbtn" data-fav aria-label="Saved">★<b id="favn"></b></button></header>
+<header><h1>Gazettes</h1><small id="snap"></small><button class="fav bell" id="bellbtn" data-bell aria-label="Notifications">🔔<b id="belln"></b></button><button class="fav" id="favbtn" data-fav aria-label="Saved">★<b id="favn"></b></button></header>
 <main id="main"></main>
 <nav id="nav"></nav>
 <div id="sheet"><div class="pane" id="pane"></div></div>
 <div id="savedp"><div class="spane" id="spane"></div></div>
+<div id="notifp"><div class="spane" id="npane"></div></div>
 <div class="toast" id="toast"></div>
 <script>
 "use strict";
@@ -146,9 +152,9 @@ let N=[
 ].map((r,i)=>({id:"n"+i,cat:r[0],title:r[1],org:r[2],date:r[3],url:r[4],closing:null}));
 
 const T={
-en:{home:"Home",g:"Government Jobs",c:"Courses",p:"Private Jobs",set:"Settings",search:"Search title or organization",latest:"Latest updates",saved:"Saved notices",none:"Nothing here yet.",nosaved:"Tap Save on a notice to keep it here.",nomatch:"No notices match your search.",nw:"New",view:"View details",save:"Save",unsave:"Saved",pub:"Published",close:"Closing date",closeNA:"Not listed – check the article",org:"Organization",src:"Gazette.lk article",open:"Open on Gazette.lk",share:"Share",lang:"Language",dark:"Dark mode",notif:"Notifications",nGov:"New government jobs",nCrs:"New courses",nPrv:"New private jobs",nDl:"Closing soon reminders",nnote:"Choose which notices you want. A message arrives within about an hour of a new notice.",snap:"Last updated",unc:"Details such as qualifications and age limits will appear here once the extraction backend is connected.",copied:"Link copied",cdD:"{d}d {h}h left",cdH:"{h}h {m}m left",cdM:"{m}m left",cdX:"Closed",sNew:"Newest",sClose:"Closing soon",pushOn:"Turn on notifications on this phone",pushOk:"Notifications are on",pushBusy:"Please wait…",pushBlocked:"Notifications are blocked. Allow them in the browser's site settings.",pushNo:"This browser can't show notifications. Open the app in Chrome on Android, or add it to the home screen.",pushErr:"Could not turn on notifications. Try again later.",lng:"en-GB",upNew:"{n} new in the last update",noUp:"No new notices in the last update"},
-si:{home:"මුල් පිටුව",g:"රාජ්‍ය රැකියා",c:"පාඨමාලා",p:"පෞද්ගලික රැකියා",set:"සැකසුම්",search:"මාතෘකාව හෝ ආයතනය සොයන්න",latest:"නවතම යාවත්කාලීන",saved:"සුරැකි දැන්වීම්",none:"තවම කිසිවක් නැත.",nosaved:"දැන්වීමක Save ඔබා මෙතැන තබාගන්න.",nomatch:"ගැලපෙන දැන්වීම් නැත.",nw:"නව",view:"විස්තර බලන්න",save:"සුරකින්න",unsave:"සුරැකිණි",pub:"ප්‍රකාශිත දිනය",close:"අවසාන දිනය",closeNA:"සඳහන් නැත – ලිපිය බලන්න",org:"ආයතනය",src:"Gazette.lk ලිපිය",open:"Gazette.lk හි විවෘත කරන්න",share:"බෙදාගන්න",lang:"භාෂාව",dark:"අඳුරු තේමාව",notif:"දැනුම්දීම්",nGov:"නව රාජ්‍ය රැකියා",nCrs:"නව පාඨමාලා",nPrv:"නව පෞද්ගලික රැකියා",nDl:"අවසන් දිනය ළං වීමේ මතක්කිරීම්",nnote:"ඔබට ඕන දැන්වීම් වර්ග තෝරන්න. අලුත් දැන්වීමක් ආවාම පැයක් ඇතුළත පණිවිඩය ලැබේ.",snap:"අවසන් යාවත්කාලීනය",unc:"සුදුසුකම්, වයස් සීමා වැනි විස්තර extraction backend එක සම්බන්ධ කළ පසු මෙතැන පෙනේ.",copied:"Link එක copy විය",cdD:"දින {d}ක් පැය {h}ක් ඉතිරියි",cdH:"පැය {h}ක් විනාඩි {m}ක් ඉතිරියි",cdM:"විනාඩි {m}ක් ඉතිරියි",cdX:"අවසන්",sNew:"අලුත්ම",sClose:"ළඟම අවසන් වන",pushOn:"මේ දුරකථනයේ දැනුම්දීම් ක්‍රියාත්මක කරන්න",pushOk:"දැනුම්දීම් ක්‍රියාත්මකයි",pushBusy:"රැඳී සිටින්න…",pushBlocked:"දැනුම්දීම් අවහිර කර ඇත. Browser එකේ site settings වලින් ඉඩ දෙන්න.",pushNo:"මේ browser එකේ දැනුම්දීම් පෙන්වන්න බැහැ. Android Chrome එකෙන් විවෘත කරන්න, නැත්නම් home screen එකට එක් කරන්න.",pushErr:"දැනුම්දීම් ක්‍රියාත්මක කරන්න බැරි වුණා. පසුව නැවත උත්සාහ කරන්න.",lng:"si-LK",upNew:"අන්තිම යාවත්කාලීනයේදී අලුත් දැන්වීම් {n}ක් එකතු විය",noUp:"අන්තිම යාවත්කාලීනයේදී අලුත් දැන්වීම් නැත"},
-ta:{home:"முகப்பு",g:"அரசு வேலைகள்",c:"பாடநெறிகள்",p:"தனியார் வேலைகள்",set:"அமைப்புகள்",search:"தலைப்பு அல்லது நிறுவனத்தைத் தேடுங்கள்",latest:"சமீபத்திய அறிவிப்புகள்",saved:"சேமித்தவை",none:"இன்னும் எதுவும் இல்லை.",nosaved:"அறிவிப்பில் சேமி என்பதைத் தொட்டால் இங்கே இருக்கும்.",nomatch:"பொருந்தும் அறிவிப்புகள் இல்லை.",nw:"புதியது",view:"விவரங்களைப் பார்",save:"சேமி",unsave:"சேமிக்கப்பட்டது",pub:"வெளியிடப்பட்டது",close:"இறுதி நாள்",closeNA:"குறிப்பிடப்படவில்லை – கட்டுரையைப் பாருங்கள்",org:"நிறுவனம்",src:"Gazette.lk கட்டுரை",open:"Gazette.lk இல் திற",share:"பகிர்",lang:"மொழி",dark:"இருண்ட பயன்முறை",notif:"அறிவிப்புகள்",nGov:"புதிய அரசு வேலைகள்",nCrs:"புதிய பாடநெறிகள்",nPrv:"புதிய தனியார் வேலைகள்",nDl:"இறுதி நாள் நினைவூட்டல்கள்",nnote:"நீங்கள் விரும்பும் அறிவிப்புகளைத் தேர்ந்தெடுங்கள். புதிய அறிவிப்பு வந்து ஒரு மணி நேரத்திற்குள் செய்தி வரும்.",snap:"கடைசியாகப் புதுப்பிக்கப்பட்டது",unc:"தகுதிகள், வயது வரம்பு போன்ற விவரங்கள் extraction backend இணைந்த பின் இங்கே தோன்றும்.",copied:"இணைப்பு நகலெடுக்கப்பட்டது",cdD:"{d} நாள் {h} மணி மீதம்",cdH:"{h} மணி {m} நிமிடம் மீதம்",cdM:"{m} நிமிடம் மீதம்",cdX:"முடிந்தது",sNew:"புதியது",sClose:"விரைவில் முடிவு",pushOn:"இந்த தொலைபேசியில் அறிவிப்புகளை இயக்கு",pushOk:"அறிவிப்புகள் இயக்கத்தில் உள்ளன",pushBusy:"காத்திருக்கவும்…",pushBlocked:"அறிவிப்புகள் தடுக்கப்பட்டுள்ளன. உலாவியின் தள அமைப்புகளில் அனுமதியுங்கள்.",pushNo:"இந்த உலாவியில் அறிவிப்புகளைக் காட்ட முடியாது. Android Chrome இல் திறக்கவும் அல்லது முகப்புத் திரையில் சேர்க்கவும்.",pushErr:"அறிவிப்புகளை இயக்க முடியவில்லை. பின்னர் முயற்சிக்கவும்.",lng:"ta-LK",upNew:"கடைசி புதுப்பிப்பில் {n} புதிய அறிவிப்புகள்",noUp:"கடைசி புதுப்பிப்பில் புதிய அறிவிப்புகள் இல்லை"}
+en:{home:"Home",g:"Government Jobs",c:"Courses",p:"Private Jobs",set:"Settings",search:"Search title or organization",latest:"Latest updates",saved:"Saved notices",none:"Nothing here yet.",nosaved:"Tap Save on a notice to keep it here.",nomatch:"No notices match your search.",nw:"New",view:"View details",save:"Save",unsave:"Saved",pub:"Published",close:"Closing date",closeNA:"Not listed – check the article",org:"Organization",src:"Gazette.lk article",open:"Open on Gazette.lk",share:"Share",lang:"Language",dark:"Dark mode",notif:"Notifications",nGov:"New government jobs",nCrs:"New courses",nPrv:"New private jobs",nDl:"Closing soon reminders",nnote:"Choose which notices you want. A message arrives within about an hour of a new notice.",snap:"Last updated",unc:"Details such as qualifications and age limits will appear here once the extraction backend is connected.",copied:"Link copied",cdD:"{d}d {h}h left",cdH:"{h}h {m}m left",cdM:"{m}m left",cdX:"Closed",sNew:"Newest",sClose:"Closing soon",pushOn:"Turn on notifications on this phone",pushOk:"Notifications are on",pushBusy:"Please wait…",pushBlocked:"Notifications are blocked. Allow them in the browser's site settings.",pushNo:"This view can't show notifications. Open the site in Chrome on your phone, choose ⋮ → Install app, and turn notifications on there.",pushOff:"Turn off notifications",pushOffErr:"Could not turn off notifications. Check your connection and try again.",pushErr:"Could not turn on notifications. Try again later.",lng:"en-GB",notifs:"Notifications",nonew:"No new notices since you last checked.",secNew:"New",secSoon:"Closing soon",secEarlier:"Earlier",upNew:"{n} new in the last update",noUp:"No new notices in the last update"},
+si:{home:"මුල් පිටුව",g:"රාජ්‍ය රැකියා",c:"පාඨමාලා",p:"පෞද්ගලික රැකියා",set:"සැකසුම්",search:"මාතෘකාව හෝ ආයතනය සොයන්න",latest:"නවතම යාවත්කාලීන",saved:"සුරැකි දැන්වීම්",none:"තවම කිසිවක් නැත.",nosaved:"දැන්වීමක Save ඔබා මෙතැන තබාගන්න.",nomatch:"ගැලපෙන දැන්වීම් නැත.",nw:"නව",view:"විස්තර බලන්න",save:"සුරකින්න",unsave:"සුරැකිණි",pub:"ප්‍රකාශිත දිනය",close:"අවසාන දිනය",closeNA:"සඳහන් නැත – ලිපිය බලන්න",org:"ආයතනය",src:"Gazette.lk ලිපිය",open:"Gazette.lk හි විවෘත කරන්න",share:"බෙදාගන්න",lang:"භාෂාව",dark:"අඳුරු තේමාව",notif:"දැනුම්දීම්",nGov:"නව රාජ්‍ය රැකියා",nCrs:"නව පාඨමාලා",nPrv:"නව පෞද්ගලික රැකියා",nDl:"අවසන් දිනය ළං වීමේ මතක්කිරීම්",nnote:"ඔබට ඕන දැන්වීම් වර්ග තෝරන්න. අලුත් දැන්වීමක් ආවාම පැයක් ඇතුළත පණිවිඩය ලැබේ.",snap:"අවසන් යාවත්කාලීනය",unc:"සුදුසුකම්, වයස් සීමා වැනි විස්තර extraction backend එක සම්බන්ධ කළ පසු මෙතැන පෙනේ.",copied:"Link එක copy විය",cdD:"දින {d}ක් පැය {h}ක් ඉතිරියි",cdH:"පැය {h}ක් විනාඩි {m}ක් ඉතිරියි",cdM:"විනාඩි {m}ක් ඉතිරියි",cdX:"අවසන්",sNew:"අලුත්ම",sClose:"ළඟම අවසන් වන",pushOn:"මේ දුරකථනයේ දැනුම්දීම් ක්‍රියාත්මක කරන්න",pushOk:"දැනුම්දීම් ක්‍රියාත්මකයි",pushBusy:"රැඳී සිටින්න…",pushBlocked:"දැනුම්දීම් අවහිර කර ඇත. Browser එකේ site settings වලින් ඉඩ දෙන්න.",pushNo:"මෙම කවුළුවෙන් දැනුම්දීම් පෙන්විය නොහැක. දුරකථනයේ Chrome හි වෙබ් අඩවිය විවෘත කර ⋮ → Install app තෝරා, එහිදී දැනුම්දීම් සක්‍රිය කරන්න.",pushOff:"දැනුම්දීම් අක්‍රිය කරන්න",pushOffErr:"දැනුම්දීම් අක්‍රිය කරන්න බැරි වුණා. සම්බන්ධතාව පරීක්ෂා කර නැවත උත්සාහ කරන්න.",pushErr:"දැනුම්දීම් ක්‍රියාත්මක කරන්න බැරි වුණා. පසුව නැවත උත්සාහ කරන්න.",lng:"si-LK",notifs:"දැනුම්දීම්",nonew:"අන්තිමට බැලූ දා සිට අලුත් දැන්වීම් නැත.",secNew:"අලුත්",secSoon:"ඉක්මනින් වසන",secEarlier:"කලින්",upNew:"අන්තිම යාවත්කාලීනයේදී අලුත් දැන්වීම් {n}ක් එකතු විය",noUp:"අන්තිම යාවත්කාලීනයේදී අලුත් දැන්වීම් නැත"},
+ta:{home:"முகப்பு",g:"அரசு வேலைகள்",c:"பாடநெறிகள்",p:"தனியார் வேலைகள்",set:"அமைப்புகள்",search:"தலைப்பு அல்லது நிறுவனத்தைத் தேடுங்கள்",latest:"சமீபத்திய அறிவிப்புகள்",saved:"சேமித்தவை",none:"இன்னும் எதுவும் இல்லை.",nosaved:"அறிவிப்பில் சேமி என்பதைத் தொட்டால் இங்கே இருக்கும்.",nomatch:"பொருந்தும் அறிவிப்புகள் இல்லை.",nw:"புதியது",view:"விவரங்களைப் பார்",save:"சேமி",unsave:"சேமிக்கப்பட்டது",pub:"வெளியிடப்பட்டது",close:"இறுதி நாள்",closeNA:"குறிப்பிடப்படவில்லை – கட்டுரையைப் பாருங்கள்",org:"நிறுவனம்",src:"Gazette.lk கட்டுரை",open:"Gazette.lk இல் திற",share:"பகிர்",lang:"மொழி",dark:"இருண்ட பயன்முறை",notif:"அறிவிப்புகள்",nGov:"புதிய அரசு வேலைகள்",nCrs:"புதிய பாடநெறிகள்",nPrv:"புதிய தனியார் வேலைகள்",nDl:"இறுதி நாள் நினைவூட்டல்கள்",nnote:"நீங்கள் விரும்பும் அறிவிப்புகளைத் தேர்ந்தெடுங்கள். புதிய அறிவிப்பு வந்து ஒரு மணி நேரத்திற்குள் செய்தி வரும்.",snap:"கடைசியாகப் புதுப்பிக்கப்பட்டது",unc:"தகுதிகள், வயது வரம்பு போன்ற விவரங்கள் extraction backend இணைந்த பின் இங்கே தோன்றும்.",copied:"இணைப்பு நகலெடுக்கப்பட்டது",cdD:"{d} நாள் {h} மணி மீதம்",cdH:"{h} மணி {m} நிமிடம் மீதம்",cdM:"{m} நிமிடம் மீதம்",cdX:"முடிந்தது",sNew:"புதியது",sClose:"விரைவில் முடிவு",pushOn:"இந்த தொலைபேசியில் அறிவிப்புகளை இயக்கு",pushOk:"அறிவிப்புகள் இயக்கத்தில் உள்ளன",pushBusy:"காத்திருக்கவும்…",pushBlocked:"அறிவிப்புகள் தடுக்கப்பட்டுள்ளன. உலாவியின் தள அமைப்புகளில் அனுமதியுங்கள்.",pushNo:"இந்தத் திரையில் அறிவிப்புகளைக் காட்ட முடியாது. தொலைபேசியில் Chrome இல் தளத்தைத் திறந்து ⋮ → Install app தேர்ந்தெடுத்து, அங்கு அறிவிப்புகளை இயக்கவும்.",pushOff:"அறிவிப்புகளை அணை",pushOffErr:"அறிவிப்புகளை நிறுத்த முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.",pushErr:"அறிவிப்புகளை இயக்க முடியவில்லை. பின்னர் முயற்சிக்கவும்.",lng:"ta-LK",notifs:"அறிவிப்புகள்",nonew:"கடைசியாகப் பார்த்ததிலிருந்து புதிய அறிவிப்புகள் இல்லை.",secNew:"புதியவை",secSoon:"விரைவில் முடிவடையும்",secEarlier:"முந்தையவை",upNew:"கடைசி புதுப்பிப்பில் {n} புதிய அறிவிப்புகள்",noUp:"கடைசி புதுப்பிப்பில் புதிய அறிவிப்புகள் இல்லை"}
 };
 const CAT={g:{k:"g",v:"var(--gov)"},c:{k:"c",v:"var(--crs)"},p:{k:"p",v:"var(--prv)"}};
 const ICON={home:'<path d="M3 11l9-8 9 8M5 10v10h14V10"/>',g:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2"/>',c:'<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/>',p:'<path d="M4 21V5a1 1 0 011-1h9a1 1 0 011 1v16M15 9h4a1 1 0 011 1v11M8 8h3M8 12h3M8 16h3"/>',set:'<circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 00-.1-1.2l2-1.5-2-3.4-2.3.9a7 7 0 00-2-1.2L14.2 3h-4l-.4 2.6a7 7 0 00-2 1.2l-2.3-.9-2 3.4 2 1.5a7 7 0 000 2.4l-2 1.5 2 3.4 2.3-.9a7 7 0 002 1.2l.4 2.6h4l.4-2.6a7 7 0 002-1.2l2.3.9 2-3.4-2-1.5c.1-.4.1-.8.1-1.2z"/>'};
@@ -198,6 +204,16 @@ async function pushSync(ask){
   store.set("tok",tok);store.set("toksync",Date.now());S.pstat="on";initFg();return true
  }catch(e){console.error(e);S.pstat="err";return false}
 }
+/* Turn notifications off: tell the server first (all categories off), then drop this device's token. */
+async function pushOff(){
+ const tok=store.get("tok",null);
+ try{
+  await loadFB();
+  if(tok)await firebase.firestore().collection("tokens").doc(tok).set({g:false,c:false,p:false,d:false,t:tok});
+  try{await firebase.messaging().deleteToken()}catch(e){console.error(e)}
+  store.set("tok",null);store.set("toksync",0);S.pstat=null;return true
+ }catch(e){console.error(e);S.pstat="offerr";return false}
+}
 let fgDone=false;
 /* Foreground handler: while the app is open FCM does not show a notification by itself, so show it here. */
 async function initFg(){
@@ -206,8 +222,8 @@ async function initFg(){
   firebase.messaging().onMessage(p=>{const n=p.notification||{};reg.showNotification(n.title||"Gazettes",{body:n.body||"",icon:"icon-192.png"})})
  }catch(e){fgDone=false;console.error(e)}
 }
-const pushBox=()=>{const k=S.pstat||(("Notification" in window)?null:"nosup");const on=k==="on";const m={blocked:"pushBlocked",nosup:"pushNo",err:"pushErr"}[k];
- return `<div class="set" style="padding:12px 14px"><button class="btn" data-push ${on||k==="busy"?"disabled":""}>${t(k==="busy"?"pushBusy":on?"pushOk":"pushOn")}</button>${m?`<p class="note" style="margin:10px 0 0">${t(m)}</p>`:""}</div>`};
+const pushBox=()=>{const k=S.pstat||(("Notification" in window)?null:"nosup");const on=k==="on"||k==="offerr";const m={blocked:"pushBlocked",nosup:"pushNo",err:"pushErr",offerr:"pushOffErr"}[k];
+ return `<div class="set" style="padding:12px 14px"><button class="btn" data-push style="display:block;width:100%" ${on||k==="busy"?"disabled":""}>${t(k==="busy"?"pushBusy":on?"pushOk":"pushOn")}</button>${on?`<button class="btn" data-pushoff style="display:block;width:100%;margin-top:12px;background:var(--card);color:var(--txt);border:1px solid var(--line);box-shadow:none">${t("pushOff")}</button>`:""}${m?`<p class="note" style="margin:10px 0 0">${t(m)}</p>`:""}</div>`};
 const sortBar=()=>`<div class="sort">${[["close","sClose"],["new","sNew"]].map(a=>`<button data-sort="${a[0]}" aria-pressed="${S.sort===a[0]}">${t(a[1])}</button>`).join("")}</div>`;
 
 function card(n){
@@ -227,7 +243,7 @@ function upNote(){
 function render(){
  document.documentElement.lang=S.lang;
  const th=S.theme;th==="auto"?document.documentElement.removeAttribute("data-theme"):document.documentElement.setAttribute("data-theme",th);
- $("#snap").textContent=t("snap")+": "+fmtUpd(UPDATED);favCount();
+ $("#snap").innerHTML=`<span class="sl">${t("snap")}: </span>`+fmtUpd(UPDATED);favCount();bellCount();
  $("#nav").innerHTML=["home","g","c","p","set"].map(k=>`<button data-tab="${k}" ${S.tab===k?'aria-current="page"':""}><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>${t(k)}</button>`).join("");
  let h="";
  if(S.tab==="set"){
@@ -259,13 +275,27 @@ function toast(m){const e=$("#toast");e.textContent=m;e.style.display="block";se
 function toggleSave(id){const i=S.saved.indexOf(id);i<0?S.saved.push(id):S.saved.splice(i,1);store.set("saved",S.saved);favCount();if($("#savedp").classList.contains("on"))renderSaved()}
 const savedList=()=>{const a=N.filter(x=>S.saved.includes(x.id));const drop=new Set(a.filter(n=>rk(n)===2).sort((x,y)=>endOf(y)-endOf(x)).slice(MAX_CLOSED).map(n=>n.id));return a.filter(n=>!drop.has(n.id))};
 function favCount(){const n=savedList().length;const e=$("#favn");if(e)e.textContent=n?String(n):""}
+/* In-app notifications: notices first seen after the last time the bell was opened (works without push, also inside a WebView). */
+const fsTs=n=>Date.parse(n.firstSeen||"")||0;
+const prefOk=n=>S.prefs[n.cat]!==false;
+function ensureSeen(){if(store.get("seen",null)===null){const m=N.reduce((a,n)=>Math.max(a,fsTs(n)),0);if(m>0)store.set("seen",m)}}
+function unreadList(){const s=store.get("seen",null);if(s===null)return[];return N.filter(n=>fsTs(n)>s&&prefOk(n)).sort((a,b)=>fsTs(b)-fsTs(a))}
+function bellCount(){ensureSeen();const n=unreadList().length;const e=$("#belln");if(e)e.textContent=n?(n>99?"99+":String(n)):""}
+function markSeen(){const m=N.reduce((a,n)=>Math.max(a,fsTs(n)),0);if(m>0)store.set("seen",m);bellCount()}
+function renderBell(){
+ const U=unreadList();
+ const row=(n,hot)=>`<div class="srow${hot?" hot":""}" style="--c:${CAT[n.cat].v}" data-open="${n.id}"><div class="tx"><div class="t">${esc(n.title)}</div><div class="o">${esc(n.org||"")}</div>${n.closing?`<div>${cdTag(n)}</div>`:""}</div></div>`;
+ const sec=(k,arr,hot)=>arr.length?`<h4>${t(k)}</h4>`+arr.map(n=>row(n,hot)).join(""):"";
+ $("#npane").innerHTML=`<button class="close" data-nclose aria-label="Close">\u00d7</button><h3>\uD83D\uDD14 ${t("notifs")}</h3>`+(U.length?"":`<p class="empty">${t("nonew")}</p>`)+sec("secNew",U.slice(0,30),true)
+}
 function renderSaved(){const L=savedList().sort(byClose);
  $("#spane").innerHTML=`<button class="close" data-fclose aria-label="Close">\u00d7</button><h3>\u2605 ${t("saved")}</h3>`+(L.length?L.map(n=>`<div class="srow${rk(n)===2?" done":""}" style="--c:${CAT[n.cat].v}" data-open="${n.id}"><div class="tx"><div class="t">${esc(n.title)}</div><div class="o">${esc(n.org||"")}</div>${n.closing?`<div>${cdTag(n)}</div>`:""}</div><button class="unsave" data-unsave="${n.id}" aria-label="${t("unsave")}">\u2605</button></div>`).join(""):`<p class="empty">${t("nosaved")}</p>`)}
 
 document.addEventListener("click",e=>{
- const b=e.target.closest("[data-tab],[data-open],[data-save],[data-share],[data-close],[data-sort],[data-push],[data-fav],[data-fclose],[data-unsave]");
+ const b=e.target.closest("[data-tab],[data-open],[data-save],[data-share],[data-close],[data-sort],[data-push],[data-pushoff],[data-fav],[data-fclose],[data-bell],[data-nclose],[data-unsave]");
  if(e.target.id==="sheet"){$("#sheet").classList.remove("on");return}
  if(e.target.id==="savedp"){$("#savedp").classList.remove("on");return}
+  if(e.target.id==="notifp"){$("#notifp").classList.remove("on");return}
  if(!b)return;
  if(b.dataset.tab){S.tab=b.dataset.tab;S.q="";render();scrollTo(0,0)}
  else if(b.dataset.open)sheet(b.dataset.open);
@@ -275,8 +305,11 @@ document.addEventListener("click",e=>{
   else if(navigator.clipboard)navigator.clipboard.writeText(n.url).then(()=>toast(t("copied")),()=>{});}
  else if(b.dataset.fav!==undefined){renderSaved();$("#savedp").classList.add("on")}
  else if(b.dataset.fclose!==undefined)$("#savedp").classList.remove("on");
+  else if(b.dataset.bell!==undefined){renderBell();$("#notifp").classList.add("on");markSeen()}
+  else if(b.dataset.nclose!==undefined)$("#notifp").classList.remove("on");
  else if(b.dataset.unsave){toggleSave(b.dataset.unsave);render()}
- else if(b.dataset.push!==undefined){if(S.pstat!=="busy"){S.pstat="busy";render();pushSync(true).then(render)}}
+ else if(b.dataset.pushoff!==undefined){if(S.pstat!=="busy"){S.pstat="busy";render();pushOff().then(render)}}
+  else if(b.dataset.push!==undefined){if(S.pstat!=="busy"){S.pstat="busy";render();pushSync(true).then(render)}}
  else if(b.dataset.sort){S.sort=b.dataset.sort;store.set("sort",S.sort);render()}
  else if(b.dataset.close!==undefined)$("#sheet").classList.remove("on");
 });
