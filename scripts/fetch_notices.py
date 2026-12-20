@@ -96,7 +96,7 @@ def all_categories(cu):
 
 def via_rest(rp):
     cu = BASE + "/wp-json/wp/v2/categories?per_page=100&_fields=id,slug,parent"
-    pu = BASE + "/wp-json/wp/v2/posts?per_page=50&_fields=id,link,title,date,modified,categories"
+    pu = BASE + "/wp-json/wp/v2/posts?per_page=100&_fields=id,link,title,date,modified,categories"
     if not (rp.can_fetch(UA, cu) and rp.can_fetch(UA, pu)):
         raise PermissionError("robots.txt disallows wp-json")
     cats = all_categories(cu)
@@ -191,6 +191,12 @@ def main():
                 upd += 1
             if mod:
                 cur["modified"] = mod
+    for cur in by.values():  # older notices that are no longer in the latest posts
+        if cur.get("cat") == "u":
+            want = guess_cat(cur.get("title"), cur.get("org"), cur.get("url", ""))
+            if want:
+                cur["cat"] = want
+                fixed += 1
     rows = sorted(by.values(), key=lambda n: (n.get("date") or "", n.get("firstSeen") or ""), reverse=True)[:MAX_KEEP]
     OUT.write_text(json.dumps({"updated": now, "source": src, "notices": rows}, ensure_ascii=False, indent=1), "utf-8")
     print(f"source={src} new={new} updated={upd} recategorised={fixed} total={len(rows)} uncategorised={sum(1 for r in rows if r['cat'] == 'u')}")
