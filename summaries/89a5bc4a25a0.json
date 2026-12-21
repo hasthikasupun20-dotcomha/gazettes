@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-14T21:00:33",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Temporary-Demonstrator-Department-of-Indigenous-Social-Sciences-GWUIM.pdf",
+ "summary": {
+  "about": "Gampaha Wickramarachchi University of Indigenous Medicine invites applications for the Temporary Demonstrator post in the Department of Indigenous Social Sciences.",
+  "posts": [
+   {
+    "title": "Temporary Demonstrator",
+    "qualifications": "Bachelor of Arts Special Degree / Honours Degree in the relevant field or Bachelor of Science Honours in Social Studies in Indigenous Knowledge (First-or Second-Class Upper Division is preferred) and experience in the areas of Traditional Knowledge, Qualitative Research and Quantitative Research.",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Email the duly filled application with copies of certificates to hodiss@gwu.ac.lk on or before 21st of December 2026.",
+  "notes": "Only short-listed applicants will be called for interviews. Incomplete, illegible, or late applications will not be considered."
+ }
+}

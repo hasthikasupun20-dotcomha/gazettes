@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-14T20:33:15",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Temporary-Demonstrator-Faculty-of-Medicine-KDU.pdf",
+ "summary": {
+  "about": "General Sir John Kotelawala Defence University හි Faculty of Medicine හි Temporary Demonstrator තනතුරු සඳහා අයදුම්පත් කැඳවා ඇත.",
+  "posts": [
+   {
+    "title": "Temporary Demonstrator",
+    "qualifications": "MBBS හෝ Equivalent Registrable Basic Medical Degree හෝ BSc in Human Biology/ Degree related to Physiotherapy, Nursing, Pharmacy හෝ වෙනත් අදාළ උපාධියක්.",
+    "age": "",
+    "salary": "U-AC 1 Rs. 68,145/= p.m. (fixed) (Cost of Living Rs. 17,800 සමඟ)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "සම්පූර්ණ කරන ලද අයදුම්පත් සහ අදාළ සහතිකවල පිටපත් ලියාපදිංචි තැපෑලෙන් 'The Registrar, General Sir John Kotelawala Defence University, Ratmalana 10390' යන ලිපිනයට 21.12.2026 දිනට හෝ එදිනට පෙර එවිය යුතුය. කවරයේ වම්පස ඉහළ කෙළවරේ අදාළ තනතුර ලිවිය යුතුය.",
+  "notes": "විශ්වවිද්‍යාලය සම්මුඛ පරීක්ෂණ සඳහා අපේක්ෂකයින් කෙටි ලැයිස්තුගත කිරීමේ අයිතිය රඳවා තබා ගනී. අපේක්ෂකයින්ට ප්‍රතිඵල අපේක්ෂාවෙන් ද අයදුම් කළ හැක. බඳවා ගැනීමෙන් පසු අවම වශයෙන් මාස හයක් (06) සේවය කළ යුතුය."
+ }
+}

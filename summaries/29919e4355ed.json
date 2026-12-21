@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-14T21:20:40",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Marshal-SEUSL.pdf",
+ "summary": {
+  "about": "South Eastern University of Sri Lanka invites applications for the Post of Marshal, Grade II from qualified and confirmed internal female employees holding permanent posts at the UGC or Higher Educational Institutions/Institutes.",
+  "posts": [
+   {
+    "title": "Post of Marshal, Grade II",
+    "qualifications": "A graduate of a recognized University/Higher Educational Institutions OR a person who has experience in a post not below the rank of Major in the Armed Forces in Sri Lanka or not below the equivalent rank in Sri Lanka Police.",
+    "age": "Between 30 - 45 years",
+    "salary": "U-MN 3 (II) - Rs. 71,365 - 18x1,190 – 92,785 p.m.",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications should be submitted on the prescribed application form downloaded from the University website and sent through the Secretary/Registrar/Rector/Director of the Institute concerned, and forwarded under registered cover with certified copies of all relevant certificates to the Registrar, South Eastern University of Sri Lanka, University Park, Oluvil, # 32360 on or before 31.12.2026. State the name of the post on the top left hand corner of the envelope.",
+  "notes": "Internal applicants only. Closing date is 31.12.2026."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-20T14:04:29",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Manager-Talent-Management-CBSL.pdf",
+ "summary": {
+  "about": "Central Bank of Sri Lanka (CBSL) invites applications for the position of Manager - Talent Management on a contract basis.",
+  "posts": [
+   {
+    "title": "Manager - Talent Management",
+    "qualifications": "A Bachelor's degree (minimum 03 years) in Human Resources, Business Administration, Management, Psychology, or a related discipline recognized by UGC Sri Lanka, with CQHRM (CIPM Sri Lanka) or CIPD Level 5 or above (UK). Postgraduate degree and internationally recognized professional certifications are preferred.",
+    "age": "Not more than forty-five (45) years as at 03.01.2027",
+    "salary": "Negotiable with contributions to EPF, ETF and medical benefits",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Submit applications only through https://www.cbsl.gov.lk/en/careers on or before 03.01.2027.",
+  "notes": "On contract basis for a period not more than 03 years. Officers will not be absorbed into the permanent cadre."
+ }
+}

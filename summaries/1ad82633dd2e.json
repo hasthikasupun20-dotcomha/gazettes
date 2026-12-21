@@ -1,0 +1,93 @@
+{
+ "v": 2,
+ "modified": "2026-12-14T21:12:59",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Lecturer-Senior-Lecturer-Temporary-Lecturer-Professor-Demonstrator-NSBM.pdf",
+ "summary": {
+  "about": "NSBM Green University is looking for qualified full-time academics for various faculties including Business, Engineering, Computing, Design Studies, and Science.",
+  "posts": [
+   {
+    "title": "PROFESSOR",
+    "qualifications": "An earned Doctorate and a Master's Degree in an appropriate field of specialization from a recognized university or higher educational institute. Fifteen or more years of a proven record in teaching, service, and research commensurate with the rank of an Associate Professor / Senior Lecturer.",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "SENIOR LECTURER",
+    "qualifications": "A Bachelor's Degree and a Master's Degree in an appropriate field of specialization from a recognized university. An earned Doctorate will be an added advantage. At least five years of teaching experience at the undergraduate/graduate level in a recognized university or higher educational institute.",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "LECTURER",
+    "qualifications": "A Bachelor's Degree in an appropriate field of specialization with a First Class from a recognized university. A Master's Degree and lecturing experience will be added advantages.",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   },
+   {
+    "title": "TEMPORARY LECTURER",
+    "qualifications": "Fresh graduates who have a Bachelor's Degree in an appropriate field of specialization with a First Class from a recognized university.",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   },
+   {
+    "title": "TEACHING ASSISTANT/DEMONSTRATOR",
+    "qualifications": "Fresh graduates who have a Bachelor's Degree in an appropriate field of specialization with a First Class or Second Upper.",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "Email your CV to careers@nsbm.ac.lk with the position applied for stated in the subject line. Or send your detailed CV with a cover letter by postal mail. Or complete the online application form and upload your CV via the NSBM Careers web page: https://www.nsbm.ac.lk/careers/",
+  "notes": "Deadline: 25th December 2026"
+ }
+}
