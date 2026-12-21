@@ -1,0 +1,69 @@
+{
+ "vacancies": [
+  "Manager (Investigation)"
+ ],
+ "rows": [
+  {
+   "label": "Organization",
+   "text": "Ceylon Petroleum Corporation",
+   "links": []
+  },
+  {
+   "label": "English Advertisement Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Manager-Investigation-CEYPETCO.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Online Application",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://rec.ceypetco.gov.lk/"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "Official Website (2026.12.14)",
+   "links": []
+  },
+  {
+   "label": "Age Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/age-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Salary Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/salary-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Interview Preparation Tools",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/interview-preparation-tools"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-14T15:53:41"
+}

@@ -1,0 +1,42 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Examination",
+   "text": "G.C.E. Advanced Level Examination",
+   "links": []
+  },
+  {
+   "label": "Year",
+   "text": "2026",
+   "links": []
+  },
+  {
+   "label": "Conducted By",
+   "text": "Department of Examinations",
+   "links": []
+  },
+  {
+   "label": "Expected Release",
+   "text": "May be released before the end of 2026",
+   "links": []
+  },
+  {
+   "label": "Official Release Date",
+   "text": "Not Yet Announced",
+   "links": []
+  },
+  {
+   "label": "Official Website",
+   "text": "",
+   "links": [
+    {
+     "text": "doenets.lk",
+     "url": "https://www.doenets.lk/"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-20T10:30:36"
+}

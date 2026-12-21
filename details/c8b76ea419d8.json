@@ -1,0 +1,79 @@
+{
+ "vacancies": [
+  "Registrar"
+ ],
+ "rows": [
+  {
+   "label": "Organization",
+   "text": "University of Peradeniya",
+   "links": []
+  },
+  {
+   "label": "Sinhala Advertisement Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Registrar-UOP.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Application Instructions Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Registrar-Application-Instructions-UOP.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Online Application",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://script.google.com/macros/s/AKfycbyaqUc1Jv8MU7po78vZA-rkSshxb04v9BBfZOcLQgioPRr3kzKYtUFaVfSrjSsO8xlIAA/exec"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "pdn.ac.lk (2026.12.03)",
+   "links": []
+  },
+  {
+   "label": "Age Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/age-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Salary Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/salary-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Interview Preparation Tools",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/interview-preparation-tools"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-13T17:27:27"
+}

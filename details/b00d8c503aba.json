@@ -1,0 +1,122 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Examination authority",
+   "text": "Department of Examinations, Sri Lanka",
+   "links": []
+  },
+  {
+   "label": "Examination",
+   "text": "G.C.E. Advanced Level Examination 2026",
+   "links": []
+  },
+  {
+   "label": "Examination period",
+   "text": "10 August – 5 September 2026",
+   "links": []
+  },
+  {
+   "label": "Total eligible candidates",
+   "text": "372,310",
+   "links": []
+  },
+  {
+   "label": "School candidates",
+   "text": "264,496",
+   "links": []
+  },
+  {
+   "label": "Private candidates",
+   "text": "107,814",
+   "links": []
+  },
+  {
+   "label": "Examination centres",
+   "text": "2,532",
+   "links": []
+  },
+  {
+   "label": "Expected results release",
+   "text": "Before the end of December 2026",
+   "links": []
+  },
+  {
+   "label": "Official release date and time",
+   "text": "Not yet announced",
+   "links": []
+  },
+  {
+   "label": "Results status",
+   "text": "Pending",
+   "links": []
+  },
+  {
+   "label": "Official website 1",
+   "text": "",
+   "links": [
+    {
+     "text": "www.doenets.lk",
+     "url": "https://www.doenets.lk/examresults"
+    }
+   ]
+  },
+  {
+   "label": "Official website 2",
+   "text": "",
+   "links": [
+    {
+     "text": "results.exams.gov.lk",
+     "url": "https://www.results.exams.gov.lk/home.htm"
+    }
+   ]
+  },
+  {
+   "label": "Result sheet by NIC (when enabled)",
+   "text": "",
+   "links": [
+    {
+     "text": "onlineexams.gov.lk/eic",
+     "url": "https://onlineexams.gov.lk/eic"
+    }
+   ]
+  },
+  {
+   "label": "Grade",
+   "text": "Marks Description",
+   "links": []
+  },
+  {
+   "label": "A",
+   "text": "75–100 Distinction Pass",
+   "links": []
+  },
+  {
+   "label": "B",
+   "text": "65–74 Very Good Pass",
+   "links": []
+  },
+  {
+   "label": "C",
+   "text": "50–64 Credit Pass",
+   "links": []
+  },
+  {
+   "label": "S",
+   "text": "35–49 Ordinary Pass",
+   "links": []
+  },
+  {
+   "label": "F",
+   "text": "0–34 Fail",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "text": "most recently published admission rules",
+   "url": "https://www.ugc.ac.lk/downloads/admissions/paperAdvertisement/year2026/EnglishAd-2.pdf"
+  }
+ ],
+ "modified": "2026-12-20T10:30:21"
+}
