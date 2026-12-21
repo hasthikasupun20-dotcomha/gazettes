@@ -270,10 +270,20 @@ function sheet(id){
  const n=N.find(x=>x.id===id);if(!n)return;markRead(id);const sv=S.saved.includes(id);
  $("#pane").innerHTML=`<button class="close" data-close aria-label="Close">×</button><h3>${esc(n.title)}</h3>
  <dl><dt>${t("org")}</dt><dd>${n.org?esc(n.org):"–"}</dd><dt>${t("pub")}</dt><dd>${fmt(n.date)}</dd><dt>${t("close")}</dt><dd>${n.closing?fmt(n.closing)+" "+cdTag(n)+bar(n):t("closeNA")}</dd><dt>${t("src")}</dt><dd>${esc(n.url.replace("https://",""))}</dd></dl>
- <div id="det" data-id="${n.id}"></div>
+ <div id="sum" data-id="${n.id}"></div><div id="det" data-id="${n.id}"></div>
  <div class="stack"><a class="btn" href="${esc(n.url)}" target="_blank" rel="noopener">${t("open")}</a>
  <button class="btn alt" data-save="${n.id}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button><button class="btn alt" data-share="${n.id}">${t("share")}</button></div>`;
- $("#sheet").classList.add("on");$("#pane").scrollTop=0;loadDet(n);
+ $("#sheet").classList.add("on");$("#pane").scrollTop=0;loadDet(n);loadSum(n);
+}
+/* Sinhala summary written by scripts/add_summary.py (AI, so it can be wrong) */
+async function loadSum(n){
+ let h="";
+ try{const r=await fetch("summaries/"+n.id+".json?v="+encodeURIComponent(n.modified||""));if(!r.ok)throw 0;const s=(await r.json()).summary||{};
+  const row=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:"";
+  const posts=(Array.isArray(s.posts)?s.posts:[]).map(p=>`<div class="set" style="padding:2px 14px 10px"><dl style="margin:0">${row("තනතුර",p.title)}${row("සුදුසුකම්",p.qualifications)}${row("වයස",p.age)}${row("වැටුප",p.salary)}</dl></div>`).join("");
+  h=`<h2>සිංහල සාරාංශය</h2><p class="note">⚠️ AI මගින් හැදූ සාරාංශයක්. වැරදි තිබිය හැක. අයදුම් කරන්න කලින් PDF එක බලන්න.</p>${s.about?`<p style="margin-bottom:10px">${esc(s.about)}</p>`:""}${posts}<dl>${row("අයදුම් කරන විදිය",s.how_to_apply)}${row("වෙනත් කරුණු",s.notes)}</dl>`;
+ }catch(e){}
+ const box=$("#sum");if(box&&box.dataset.id===n.id)box.innerHTML=h;
 }
 /* Key facts and download links saved by scripts/add_details.py */
 const DT={en:{wait:"Loading details…",none:"Details are not available yet. Open the article on Gazette.lk.",vac:"Vacancies",info:"Details and downloads"},
