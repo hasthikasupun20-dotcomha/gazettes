@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-13T17:27:27",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Registrar-UOP.pdf",
+ "summary": {
+  "about": "University of Peradeniya invites applications for the Post of Registrar.",
+  "posts": [
+   {
+    "title": "POST OF REGISTRAR",
+    "qualifications": "Degree with First or Second Class and Postgraduate Degree/Ph.D/Master's/Postgraduate Diploma/Attorney-at-Law with required administrative experience, or as a holder of the post of Deputy Secretary/Deputy Registrar.",
+    "age": "",
+    "salary": "U-EX 3 (I) – Rs. 181,730-3x3,900;11x4,850 -246,780 p.m. (In addition, the Government approved allowances are payable)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications should be submitted by filling out the Google Form under the website (https://www.pdn.ac.lk/Vacancies). A printed copy of the generated PDF application must be duly signed and submitted in hard copy, under registered cover, to the Deputy Registrar, Non-Academic Establishments Division, University of Peradeniya, Peradeniya, Sri Lanka, together with certified copies of the relevant certificates, on or before 28th December 2026.",
+  "notes": "Closing date for applications is 28th December 2026."
+ }
+}

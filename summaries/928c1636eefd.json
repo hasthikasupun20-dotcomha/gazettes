@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-13T16:18:21",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Technician-Auto-Electrical-AASL-E.pdf",
+ "summary": {
+  "about": "Airport & Aviation Services (Sri Lanka) (Private) Limited (AASL) has advertised for the Post of Technician (Auto Electrical) Grade II at Mattala Rajapaksa International Airport (MRIA).",
+  "posts": [
+   {
+    "title": "Technician (Auto Electrical) Grade II",
+    "qualifications": "NAB/NAITA Certificate or Trade Certificate from a Technical College (full time course not less than 2 years in Auto Electrical) OR NVQ Level 04 in Auto Electrical, AND 4 years experience in the relevant field inclusive of Apprenticeship/Training period and Course period. (If T.V.E.C. issues NVQ level 3 as maximum, NVQ level 3 with 6 years experience is required).",
+    "age": "Below 35 years on the closing date for applications.",
+    "salary": "Attractive remuneration package and fringe benefits.",
+    "req": {
+     "level": "none",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Send your resume prepared according to the specimen application given in the website (http://www.airport.lk>Corporate>Careers) with copies of relevant certificates and two passport size coloured photographs to the address 'Chairman, Airport & Aviation Services (Sri Lanka) (Private) Limited, Bandaranaike International Airport, Katunayake' on or before January 04, 2027 only by Registered Post. Indicate the post applied for on the Top Left Hand Corner of the Envelope.",
+  "notes": "Accommodation and transport facilities will not be provided. Selected candidates must perform duties at any Airport/location belonging to AASL."
+ }
+}

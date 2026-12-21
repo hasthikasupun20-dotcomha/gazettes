@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-13T17:08:28",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Driver-GMC-E.pdf",
+ "summary": {
+  "about": "Municipal Council, Gampaha invites applications for the post of Driver, Grade III.",
+  "posts": [
+   {
+    "title": "Driver, Grade III",
+    "qualifications": "Passed in six (06) subjects including Sinhala or Tamil language with at least two (02) 'Credit' passes at no more than two (02) attempts at the G.C.E. O/L Examination. Valid driving licence for private hire vehicles and station wagons (C and C1 classes, or B class obtained at least 3 years prior). Experience of at least 3 years.",
+    "age": "Not less than 18 years and not exceeding 45 years",
+    "salary": "",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 2,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Your CV, along with supporting documents, should be submitted by registered post to Municipal Commissioner, Municipal Council, Gampaha on or before 28.12.2026. The envelope should be marked with the words 'Recruitment for the post of Driver to the Municipal Council, Gampaha' on the top left corner.",
+  "notes": "For more information - 0334942282, 0334942289."
+ }
+}

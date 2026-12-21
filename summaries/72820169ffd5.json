@@ -1,0 +1,61 @@
+{
+ "v": 2,
+ "modified": "2026-12-16T12:39:56",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Computer-Programme-Assistant-Driver-Social-Security-Officer-SSB-E.pdf",
+ "summary": {
+  "about": "Sri Lanka Social Security Board invites applications for permanent posts from citizens who have fulfilled basic qualifications.",
+  "posts": [
+   {
+    "title": "Social Security Officer (Information Technology)",
+    "qualifications": "A degree in Information Technology from a recognized university OR Intermediate Examination of a reputed Chartered Professional Institute OR N.V.Q. Level Seven, Six, or Five with relevant experience.",
+    "age": "Not less than 22 years and not more than 45 years",
+    "salary": "JM 1-1 - Rs. 72,650 - 10 x 1,360 - 18 x 2,040 - 122,970",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Computer Programme Assistant",
+    "qualifications": "N.V.Q. Level Five (05) issued by a Technical / Vocational Training Institute recognized by the Tertiary and Vocational Education Commission regarding Computer Programming.",
+    "age": "Not less than 18 years and not more than 45 years",
+    "salary": "MA 2-1 - Rs. 50,540 - 10 x 540 - 7 x 630 - 4 x 890 - 20 x 1,190 - 87,710",
+    "req": {
+     "level": "none",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Driver",
+    "qualifications": "Passed in six (06) subjects with at least two (02) credit passes at the G.C.E. (O/L) Examination. Heavy Vehicle Driving License and 03 years experience.",
+    "age": "Not less than 18 years and not more than 45 years",
+    "salary": "PL 3 - Rs. 43,280 - 10 x 490 - 10 x 540 - 10 x 590 - 12 x 630- Rs. 67,040.00",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 2,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications may be sent by registered post addressed to \"Chairman, Sri Lanka Social Security Board, No. 18, Rajagiriya Road, Rajagiriya\" or hand delivered to the Administration Division.",
+  "notes": "Applications must be received before 28.12.2026."
+ }
+}
