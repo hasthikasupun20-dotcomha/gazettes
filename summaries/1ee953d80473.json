@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "modified": "2026-12-06T14:52:50",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Administrative-Officer%E2%80%93Project-Manager-USJ.pdf",
+ "summary": {
+  "about": "University of Sri Jayewardenepura invites applications for Project Manager and Administrative Officer (Bond Recovery Unit) positions.",
+  "posts": [
+   {
+    "title": "PROJECT MANAGER – CONSTRUCTION WORKS",
+    "qualifications": "B.Sc. Engineering Degree specializing in Civil Engineering or Quantity Surveying, or equivalent professional qualifications recognized by IESL; AND Corporate membership from a recognized Engineering Institute or Institute of Quantity Survey; AND a minimum of 10 years relevant experience in construction projects, handling contracts as well as managing direct labour.",
+    "age": "",
+    "salary": "Rs.113,690-8x2400;8x2,940-156410 p.m. (Approximate Gross Salary as at 01.01.2027: Rs.172,088/-)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "ADMINISTRATIVE OFFICER (BOND RECOVERY UNIT)",
+    "qualifications": "A person who has held the post of Deputy Registrar/ Deputy Bursar/ Deputy Internal Auditor/ Senior Assistant Registrar/Senior Assistant Bursar/Senior Assistant Internal Auditor in a State University OR a person who has held a middle-level or senior-level administrative position in the Public Sector with at least five (05) years of experience in such a position.",
+    "age": "Not more than 65 years",
+    "salary": "Total value of assignment for the one-year period is Rs. 1,800,000.00 (approximate all-inclusive monthly payment of Rs. 150,000.00)",
+    "req": {
+     "level": "unknown",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications must be submitted online only through https://www.sjp.ac.lk/vacancies/ or https://hrms.sjp.ac.lk on or before 21.12.2026.",
+  "notes": "The assignment for Administrative Officer is on an assignment basis initially for a period of one (01) year."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-06T14:05:22",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Instructor-in-English-UCB.pdf",
+ "summary": {
+  "about": "University College of Batangala හි Instructor - English ධුරය සඳහා ශ්‍රී ලංකා පුරවැසියන්ගෙන් අයැදුම්පත් කැඳවනු ලැබේ.",
+  "posts": [
+   {
+    "title": "Instructor - English",
+    "qualifications": "A degree in English Language or English Language as a subject",
+    "age": "Age should be not less than 22 years and not more than 45 years",
+    "salary": "U – AS -1 -2025 Rs. 68,145 – 10*1,190 – 20*1,240 – 104,845 p.m.",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "Dully filled applications along with photocopies of academic and professional qualifications should be sent to the below mentioned address by registered post on or before 21st December 2026.",
+  "notes": "Practical experience in Industry and Teaching experience in relevant subject will be treated as additional qualifications."
+ }
+}

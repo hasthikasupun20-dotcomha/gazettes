@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-06T15:17:06",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Vice-Chancellor-UOV-E.pdf",
+ "summary": {
+  "about": "University of Vavuniya invites applications for the post of Vice-Chancellor.",
+  "posts": [
+   {
+    "title": "Vice - Chancellor",
+    "qualifications": "High academic caliber and integrity with a record of outstanding achievements including a strong research profile, proven leadership qualities, interpersonal skills, and a clear understanding of policy issues.",
+    "age": "Less than 63 years of age by the closing date of application.",
+    "salary": "Highest academic salary scale in the University system and an entertainment allowance of 15% of the salary.",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications should be in a sealed cover addressed to the Secretary to the Council, Office of the Registrar, University of Vavuniya, Mannar Road, Pampaimadu and either hand delivered or sent under registered cover to reach before 3.00 p.m on 11.01.2027, with the envelope marked 'Post of Vice - Chancellor'. In addition, a soft copy in PDF format should be submitted to registrar@vau.ac.lk before 3.00 p.m on 11.01.2027.",
+  "notes": "Applicants should be citizens of Sri Lanka. The successful applicant will hold office for three years or until completing the 65th year, whichever occurs earlier."
+ }
+}
