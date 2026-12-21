@@ -496,14 +496,27 @@ loadQI();
  if(c&&c.notices){N=c.notices.filter(n=>CAT[n.cat]);UPDATED=c.updated}
  render();
  if("Notification" in window&&Notification.permission==="granted"&&store.get("tok",null)){S.pstat="on";initFg();if(Date.now()-store.get("toksync",0)>864e5)pushSync(false).then(()=>{if(S.tab==="set")render()})}
+ await refresh();
+})();
+/* Keep the list fresh while the app stays open: every 5 minutes, and when the user comes back to it */
+var lastLoad=0;
+async function refresh(){
+ lastLoad=Date.now();
  try{
   const r=await fetch("notices.json?"+Date.now(),{cache:"no-store"});
   if(!r.ok)throw 0;
   const j=await r.json();
-  N=j.notices.filter(n=>CAT[n.cat]);UPDATED=j.updated;const lm=r.headers.get("Last-Modified");if(String(UPDATED).length<=10&&lm){const d=new Date(lm);if(!isNaN(d))UPDATED=d.toISOString()}
-  store.set("cache",{updated:UPDATED,notices:j.notices});render();
+  let u=j.updated;const lm=r.headers.get("Last-Modified");if(String(u).length<=10&&lm){const d=new Date(lm);if(!isNaN(d))u=d.toISOString()}
+  if(u===UPDATED&&j.notices.length===N.length)return;
+  N=j.notices.filter(n=>CAT[n.cat]);UPDATED=u;
+  store.set("cache",{updated:UPDATED,notices:j.notices});
+  loadQI();
+  if(!/^(INPUT|SELECT|TEXTAREA)$/.test((document.activeElement||{}).tagName))render();
  }catch(e){}
-})();
+}
+const stale=ms=>{if(!document.hidden&&Date.now()-lastLoad>ms)refresh()};
+setInterval(()=>stale(290000),60000);
+document.addEventListener("visibilitychange",()=>stale(60000));
 </script>
 </body>
 </html>
