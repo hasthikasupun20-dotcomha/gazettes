@@ -1,0 +1,61 @@
+{
+ "v": 2,
+ "modified": "2026-12-08T11:05:24",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Tourism-Promotion-Officer-Project-Assistant-Managing-Director-RTB.pdf",
+ "summary": {
+  "about": "Southern Provincial Council Ruhunu Tourist Bureau under contract basis for 1 year applications invited.",
+  "posts": [
+   {
+    "title": "Managing Director (MM 1-1)",
+    "qualifications": "Possession of a recognized degree by the University Grants Commission, including in the field of Tourism and Management. At least five years of experience in the tourism field after obtaining a degree. Good command of English and communication skills.",
+    "age": "22 - 65",
+    "salary": "Rs. 91,690 - 10x2,480 - 15x3,450 - 168,240/=",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Tourism Promotion Officer (JM 1 - 1)",
+    "qualifications": "Must have a recognized degree by the University Grants Commission in a tourism subject area, able to work in English and knowledge of other languages. Having acquired at least three years of experience in the relevant field.",
+    "age": "22 - 45",
+    "salary": "Rs. 72,650 - 10x1360 - 18x2040 - 122,970/=",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Project Assistant (MA 1 - 1)",
+    "qualifications": "O/L passed 6 subjects simultaneously with credit passes in 4 subjects including Sinhala/Tamil and Mathematics. Must have passed at least 3 subjects in G.C.E. (Advanced Level) Examination.",
+    "age": "22 - 45",
+    "salary": "Rs. 46,220 - 10x540 - 7x630 - 4x890 - 20x1190 - Rs. 83,390/=",
+    "req": {
+     "level": "al",
+     "ol_passes": 6,
+     "ol_credits": 4,
+     "maths": "C",
+     "english": "",
+     "al_passes": 3,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "Duly completed applications should be sent to the Chairman, Ruhunu Tourist Bureau, 153B, S.H. Dahanayake Mawatha, Galle by registered post on or before 4.00 p.m. on 22.12.2026.",
+  "notes": "Every applicant must be a permanent resident of Southern Province for the preceding three years."
+ }
+}

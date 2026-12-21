@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-09T11:12:41",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Hydrogeologist-WRB.pdf",
+ "summary": {
+  "about": "Water Resources Board under the Ministry of Environment is seeking applications for Hydro-Geologist positions on a permanent or contract basis.",
+  "posts": [
+   {
+    "title": "Hydro-Geologist (MM 1-1)",
+    "qualifications": "Bachelor’s degree in Science (Geology) recognized by the U.G.C. and a minimum of one-year post qualifying experience in the relevant field after obtaining the first degree.",
+    "age": "Not less than 22 years and not more than 45 years (Upper age limit does not apply to internal candidates)",
+    "salary": "Rs. 81,710.00 (Basic Salary) + Rs 17,800.00 + Cost of Living Allowance + Rs 25,000.00 (Professional Allowance) = Rs. 124,510.00 + Communication Allowance (Gross salary per month)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications giving Bio-Data with copies of certificates and the names and address of two non-related references should be forwarded to the Chairman, Water Resources Board, 488/A, Nawala Road, Koswatta Rajagiriya to reach on or before 28th of December 2026. Please mention the post (contract or permanent staff) at the left hand corner of the envelope.",
+  "notes": "06 posts are permanent and 05 posts are contract. Applications from employees in the Public Sector should be forwarded through the Head of the Department."
+ }
+}

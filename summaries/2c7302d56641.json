@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-13T16:29:25",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Technician-Welding-AASL-E.pdf",
+ "summary": {
+  "about": "Airport & Aviation Services (Sri Lanka) (Private) Limited (AASL) invites applications for the Post of Technician (Welding) Grade II.",
+  "posts": [
+   {
+    "title": "Post of Technician (Welding) Grade II",
+    "qualifications": "Should Possess NAB/NAITA Certificate or a Trade Certificate issued by a Technical College having successfully followed a full time course of not less than two (02) year duration in Welding field OR NVQ Level 04 Qualification in Welding field AND four (04) Years' experience in the relevant field inclusive of Apprenticeship/ Training period and Course period.",
+    "age": "Should be below 35 years on the closing date for applications.",
+    "salary": "The remuneration package offered will be attractive. In addition, the selectees will receive attractive fringe benefits.",
+    "req": {
+     "level": "none",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Send your resume prepared according to the specimen application given in the website (http://www.airport.lk>Corporate>Careers) with copies of relevant certificates and two (02) passport size coloured photographs to the address 'Chairman, Airport & Aviation Services (Sri Lanka) (Private) Limited, Bandaranaike International Airport, Katunayake' on or before January 04, 2027 only by Registered Post. Please indicate the post applied for on the Top Left Hand Corner of the Envelope.",
+  "notes": "Accommodation and transport facilities will not be provided by the company for the selected candidates. Selected candidates will have to perform duties at any Airport/location belongs to AASL in any part of the Island."
+ }
+}

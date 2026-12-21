@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:24:45Z",
+ "updated": "2026-12-21T17:21:41Z",
  "source": "wp-json",
  "notices": [
   {
@@ -159,27 +159,29 @@
   },
   {
    "id": "6f2562432f05",
-   "cat": "u",
+   "cat": "g",
    "title": "2026 A/L Results Release Date – GCE Advanced Level Results",
    "org": null,
    "date": "2026-12-20",
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/2026-a-l-results-release-date-gce-advanced-level-results.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-20T10:30:36",
-   "ctry": 4
+   "modified": "2026-12-21T21:36:33",
+   "ctry": 4,
+   "updatedAt": "2026-12-21T17:21:41Z"
   },
   {
    "id": "b00d8c503aba",
-   "cat": "u",
+   "cat": "g",
    "title": "GCE A/L Results 2026",
    "org": "Doenets.lk, Department of Education, Sri Lanka",
    "date": "2026-12-20",
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/gce-a-l-results-2026-doenets-lk-department-of-education-sri-lanka.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-20T10:30:21",
-   "ctry": 4
+   "modified": "2026-12-21T21:41:44",
+   "ctry": 4,
+   "updatedAt": "2026-12-21T17:21:41Z"
   },
   {
    "id": "8488e30d8dc3",

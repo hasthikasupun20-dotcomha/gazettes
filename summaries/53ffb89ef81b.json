@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-10T13:35:47",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Internship-Commercial-Bank.pdf",
+ "summary": {
+  "about": "Commercial Bank invites applications for internships after A/Ls.",
+  "posts": [
+   {
+    "title": "Intern",
+    "qualifications": "Sat for G.C.E. (A/L), Edexcel, or Cambridge (A/L) Examination and/or awaiting results along with G.C.E. O/L passed six subjects in a single sitting with four \"C\" passes including Mathematics, and an \"A\" or \"B\" pass for English OR Edexcel / Cambridge O/L passed six subjects in a single sitting with three \"B\" passes including English and Mathematics and three \"C\" passes.",
+    "age": "Below 21 years of age.",
+    "salary": "",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 4,
+     "maths": "C",
+     "english": "A",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "Apply through our corporate website: www.combank.lk > Careers > Open Positions > Internship",
+  "notes": ""
+ }
+}

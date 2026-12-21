@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-10T13:18:24",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Head-of-Digital-Peoples-Bank.pdf",
+ "summary": {
+  "about": "People’s Bank හි Head of Digital ධුරය සඳහා සුදුසුකම් ලත් අයදුම්කරුවන් කැඳවනු ලැබේ.",
+  "posts": [
+   {
+    "title": "Head of Digital",
+    "qualifications": "Information Technology / Computer Science / Banking / Business Administration / Finance / Marketing / Digitalization හෝ අදාළ ක්ෂේත්‍රයක උපාධියක් හෝ පශ්චාත් උපාධියක් සහ ඩිජිටල් බැංකුකරණය ඇතුළු අදාළ ක්ෂේත්‍රවල අවම වශයෙන් වසර 05 ක පළපුරුද්දක් තිබිය යුතුය.",
+    "age": "අයදුම්පත් භාරගන්නා අවසන් දිනය වන විට වයස අවුරුදු 55 ට අඩු වීම මනාය.",
+    "salary": "සුදුසුකම් හා පළපුරුද්ද මත සාකච්ඡා කරගත හැක.",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "People's Bank වෙබ් අඩවියේ (www.peoplesbank.lk) Career පිටුව හරහා අයදුම්පත්‍රය පුරවා 2026.12.21 දිනට පෙර හෝ එදිනට කලින් ඉදිරිපත් කරන්න.",
+  "notes": "මෙම පත්වීම ගිවිසුම් පදනම මත (Contract basis) සිදු කෙරේ."
+ }
+}

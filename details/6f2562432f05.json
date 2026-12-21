@@ -7,36 +7,56 @@
    "links": []
   },
   {
-   "label": "Year",
+   "label": "Examination Year",
    "text": "2026",
    "links": []
   },
   {
    "label": "Conducted By",
-   "text": "Department of Examinations",
-   "links": []
-  },
-  {
-   "label": "Expected Release",
-   "text": "May be released before the end of 2026",
+   "text": "Department of Examinations, Sri Lanka",
    "links": []
   },
   {
    "label": "Official Release Date",
-   "text": "Not Yet Announced",
+   "text": "21 December 2026",
    "links": []
+  },
+  {
+   "label": "Results Status",
+   "text": "Released",
+   "links": []
+  },
+  {
+   "label": "Check Results – Link 1",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.doenets.lk/examresults"
+    }
+   ]
+  },
+  {
+   "label": "Check Results – Link 2",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.results.exams.gov.lk/"
+    }
+   ]
   },
   {
    "label": "Official Website",
    "text": "",
    "links": [
     {
-     "text": "doenets.lk",
+     "text": "www.doenets.lk",
      "url": "https://www.doenets.lk/"
     }
    ]
   }
  ],
  "links": [],
- "modified": "2026-12-20T10:30:36"
+ "modified": "2026-12-21T21:36:33"
 }
