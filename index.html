@@ -250,24 +250,36 @@ function match(n){const q=S.q.trim().toLowerCase();return !q||(n.title+" "+(n.or
 
 /* ---- Qualification filter (Home). Data: summaries/index.json; the person's results stay on this device ---- */
 let QI=null;
-const qual=()=>store.get("qual",null);
+const qual=()=>{const q=store.get("qual",null);return q&&q.level==="ol"?null:q};
 const RANK={A:3,B:3,C:3,S:2};
+const AL_SUBS={
+ "Physical Science":["Combined Mathematics","Physics","Chemistry","Higher Mathematics","ICT"],
+ "Biological Science":["Biology","Chemistry","Physics","Agricultural Science"],
+ "Commerce":["Business Studies","Accounting","Economics","Business Statistics","ICT"],
+ "Arts":["Sinhala","Tamil","English","Political Science","Logic and Scientific Method","Geography","History","Economics","Media Studies","ICT","Home Economics","Agricultural Science","Buddhism","Hinduism","Christianity","Islam","Buddhist Civilization","Hindu Civilization","Islam Civilization","Christian Civilization","Greek and Roman Civilization","Art","Dancing","Music","Drama and Theatre","Pali","Sanskrit","Arabic","French","German","Japanese","Chinese","Hindi","Russian","Korean"],
+ "Technology":["Engineering Technology","Bio-systems Technology","Science for Technology","ICT","Economics","Geography","Accounting","Business Studies","English","Agricultural Science","Art","Home Economics","Mathematics","Communication and Media Studies"]
+};
+const STREAM_NAME={"Physical Science":"Maths (Physical Science)"};
+const subList=(stream,g)=>{if(!stream)return"";const full=Object.keys(g).length>=3;return`<p class="org" style="margin-top:12px">Choose your results (up to 3 subjects)</p>`+AL_SUBS[stream].map(x=>`<label class="frow">${x}<select data-sub="${x}"${full&&!g[x]?" disabled":""}>${["","A","B","C","S"].map(v=>`<option value="${v}"${(g[x]||"")===v?" selected":""}>${v||"-"}</option>`).join("")}</select></label>`).join("")};
 function fits(r,q){
  if(q.level==="degree")return r.level==="degree";
  if(!(r.level==="none"||r.level==="ol"||(r.level==="al"&&q.level==="al")))return false;
- if((r.ol_passes||0)>q.passes||(r.ol_credits||0)>q.credits)return false;
- const need=(g,have)=>!g||(RANK[have]||0)>=(g==="C"?3:2);
- if(!need(r.maths,q.maths)||!need(r.english,q.english))return false;
+ if(q.level==="ol"){
+  if((r.ol_passes||0)>q.passes||(r.ol_credits||0)>q.credits)return false;
+  const need=(g,have)=>!g||(RANK[have]||0)>=(g==="C"?3:2);
+  if(!need(r.maths,q.maths)||!need(r.english,q.english))return false;
+ }
  return r.level!=="al"||(r.al_passes||1)<=q.al;
 }
 function judge(n,q){
  const m=(QI[n.id]||[]).filter(r=>fits(r,q));if(!m.length)return null;
- const stream=r=>q.level!=="al"||!r.al_stream||/any/i.test(r.al_stream)||r.al_stream.toLowerCase().includes(q.stream.toLowerCase());
+ const stream=r=>q.level!=="al"||!r.al_stream||/any/i.test(r.al_stream)||r.al_stream.toLowerCase().includes(q.stream.toLowerCase())||(q.stream==="Physical Science"&&/math/i.test(r.al_stream));
  const sure=m.filter(r=>!r.other&&stream(r));
- return{ok:sure.length>0,posts:(sure.length?sure:m).map(r=>r.t).filter(Boolean)};
+ const ol=q.level==="al"&&(sure.length?sure:m).some(r=>r.ol_passes||r.ol_credits||r.maths||r.english);
+ return{ok:sure.length>0,ol,posts:(sure.length?sure:m).map(r=>r.t).filter(Boolean)};
 }
 function matchCard(n,j){
- const note=`<p style="margin:8px 0 0;font-size:13px;font-weight:600;color:var(${j.ok?"--crs":"--prv"})">${j.ok?"✓ Matches":"? Other requirements apply"}</p>${j.posts.length?`<div class="org" style="font-size:13px">${esc(j.posts.slice(0,3).join(", "))}</div>`:""}`;
+ const note=`<p style="margin:8px 0 0;font-size:13px;font-weight:600;color:var(${j.ok?"--crs":"--prv"})">${j.ok?"✓ Matches":"? Other requirements apply"}</p>${j.ol?`<div class="org" style="font-size:13px">O/L results are also required. Check the PDF.</div>`:""}${j.posts.length?`<div class="org" style="font-size:13px">${esc(j.posts.slice(0,3).join(", "))}</div>`:""}`;
  return card(n).replace('<div class="row">',note+'<div class="row">');
 }
 function homeList(){
@@ -289,14 +301,14 @@ async function loadQI(){
  if(S.tab==="home")render();
 }
 function filterPanel(level){
- const q=qual()||{};level=level||q.level||"ol";
+ const q=qual()||{};level=level||q.level||"al";
  const sel=(id,l,opts,v)=>`<label class="frow">${l}<select id="${id}">${opts.map(o=>`<option value="${o[0]}"${String(v)===String(o[0])?" selected":""}>${o[1]}</option>`).join("")}</select></label>`;
  const num=(a,b)=>Array.from({length:b-a+1},(_,i)=>[a+i,a+i]);
  const grade=[["","Not passed"],["S","S"],["C","C or above"]];
- let h=`<button class="close" data-fx aria-label="Close">×</button><h3>My qualifications</h3><div style="display:flex;gap:8px;margin-top:10px">${[["ol","O/L"],["al","A/L"],["degree","Degree"]].map(a=>`<button class="fbtn${a[0]===level?" sel":""}" data-lv="${a[0]}">${a[1]}</button>`).join("")}</div>`;
- if(level!=="degree"){
-  h+=`<p class="org" style="margin-top:12px">O/L results</p>`+sel("qp","Subjects passed",num(0,10),q.passes??0)+sel("qc","Of those, C or above",num(0,10),q.credits??0)+sel("qm","Maths",grade,q.maths||"")+sel("qe","English",grade,q.english||"");
-  if(level==="al")h+=`<p class="org" style="margin-top:12px">A/L results</p>`+sel("qs","Stream",["Physical Science","Biological Science","Commerce","Arts","Technology"].map(x=>[x,x]),q.stream||"Arts")+sel("qa","Subjects passed",num(0,3),q.al??0);
+ let h=`<button class="close" data-fx aria-label="Close">×</button><h3>My qualifications</h3><div style="display:flex;gap:8px;margin-top:10px">${[["al","A/L"],["degree","Degree"]].map(a=>`<button class="fbtn${a[0]===level?" sel":""}" data-lv="${a[0]}">${a[1]}</button>`).join("")}</div>`;
+ if(level==="al"){
+  const st=AL_SUBS[q.stream]?q.stream:"";
+  h+=`<div style="margin-top:12px">`+sel("qs","Stream",[["","Select stream"],...Object.keys(AL_SUBS).map(x=>[x,STREAM_NAME[x]||x])],st)+`</div><div id="qsubs">${subList(st,q.grades||{})}</div>`;
  }
  h+=`<p id="qerr" style="color:var(--danger);font-size:13px;margin-top:8px"></p><div class="stack"><button class="btn" data-apply="${level}">Show matches</button>${q.level?`<button class="btn alt" data-clear>Delete my results</button>`:""}</div>`;
  $("#fpane").innerHTML=h;$("#filtp").classList.add("on");
@@ -315,12 +327,23 @@ document.addEventListener("click",e=>{
   const v=id=>{const x=$("#"+id);return x?x.value:""},level=d.apply;
   const q={...qual(),level,on:true};
   if(level!=="degree"){
-   Object.assign(q,{passes:+v("qp"),credits:+v("qc"),maths:v("qm"),english:v("qe")});
-   if(level==="al")Object.assign(q,{stream:v("qs"),al:+v("qa")});
-   if(!q.passes){$("#qerr").textContent="Select the number of O/L subjects passed.";return}
-   if(q.credits>q.passes){$("#qerr").textContent="C or above cannot be more than subjects passed.";return}
+  }
+  if(level==="al"){
+   const grades=Object.fromEntries([...document.querySelectorAll("#qsubs [data-sub]")].filter(x=>x.value).map(x=>[x.dataset.sub,x.value]));
+   const subjects=Object.keys(grades);
+   Object.assign(q,{stream:v("qs"),subjects,grades,al:subjects.length});
+   if(!q.stream){$("#qerr").textContent="Select your A/L stream.";return}
+   if(!q.al){$("#qerr").textContent="Choose a result for at least one subject.";return}
   }
   store.set("qual",q);close();S.q="";render();scrollTo(0,0);loadQI();
+ }
+});
+
+document.addEventListener("change",e=>{
+ if(e.target.id==="qs"){$("#qsubs").innerHTML=subList(e.target.value,{});$("#qerr").textContent=""}
+ else if(e.target.matches("[data-sub]")){
+  const all=[...document.querySelectorAll("#qsubs [data-sub]")],full=all.filter(x=>x.value).length>=3;
+  all.forEach(x=>x.disabled=full&&!x.value);
  }
 });
 
