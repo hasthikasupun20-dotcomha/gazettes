@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-14T15:53:41",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Manager-Investigation-CEYPETCO.pdf",
+ "summary": {
+  "about": "Ceylon Petroleum Corporation invites applications for the post of Manager (Investigation) from qualified citizens of Sri Lanka.",
+  "posts": [
+   {
+    "title": "Manager (Investigation)",
+    "qualifications": "A Bachelor's degree in Management, Business Administration, Law, Criminology or any other field relevant to the post, recognized by the U.G.C. AND A Postgraduate degree (Master's) in Management, Business Administration, Law or any other field relevant to the post.",
+    "age": "Must be not less than 35 years and not more than 45 years.",
+    "salary": "Rs. 235,595 - 294,995 (5x3420:10 x 4230)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications using the prescribed form should be forwarded with names and addresses and contact details of two non-related referees. Certified copies of all Educational certificates should be enclosed along with the application. Applicants must fill the online form in the website with scan copies of the certificates. Hard copies of downloaded application with certified certificates must be sent to the address: Ceylon Petroleum Corporation, No. 609, Dr. Danister De Silva Mawatha, Colombo 09 on or before 28.12.2026.",
+  "notes": "A very high level of discipline must be maintained, and the applicant must not be a person who has been penalized for fraudulent activities by a court of law or through a disciplinary inquiry conducted by a corporation."
+ }
+}

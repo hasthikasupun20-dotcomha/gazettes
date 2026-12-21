@@ -1,0 +1,109 @@
+{
+ "v": 2,
+ "modified": "2026-12-16T13:02:10",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Quantity-Surveyor-Technical-Officer-Driver-Human-Resources-and-Administration-Officer-Project-Secretary-MOPCA-E.pdf",
+ "summary": {
+  "about": "Ministry of Ports & Civil Aviation - Project Management Unit Bandaranaike International Airport Development Project Phase II Stage 2 invites applications for several posts on contract basis.",
+  "posts": [
+   {
+    "title": "CHIEF QUANTITY SURVEYOR - 01 POST",
+    "qualifications": "A Bachelor's Degree in relevant field with Associate Membership/ Corporate Membership/ Class I officer of government All-Island Services with required experience.",
+    "age": "Should not be above 64 years on the closing date of applications.",
+    "salary": "Salary Category -C - Rs. 305,000/- plus Government Approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "SENIOR QUANTITY SURVEYOR - 01 POST",
+    "qualifications": "A Bachelor's Degree / qualification recognized by the UGC with Associate Membership/ Class II/III or above officer of Government All-Island Services with required experience.",
+    "age": "Should not be above 64 years on the closing date of applications.",
+    "salary": "Salary Category D - Rs. 260,000/- plus Government Approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "HUMAN RESOURCE AND ADMINISTRATION OFFICER - 01 POST",
+    "qualifications": "A Bachelor's Degree / professional qualification recognized by the UGC with NVQ level 7 or at least 03 years of experience in the required area of specialization.",
+    "age": "Should not be above 64 years on the closing date of applications.",
+    "salary": "Salary Category -F - Rs. 160,000/- plus Government Approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "TECHNICAL OFFICER - 01 POST",
+    "qualifications": "A Bachelor's Degree / qualification recognized by the UGC or Certificate of proficiency not below than the NVQ level 7 issued by a Technical/Vocational Training Institute with required experience.",
+    "age": "Should not be above 64 years on the closing date of applications.",
+    "salary": "Salary Category -F - Rs. 160,000/- plus Government Approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "PROJECT SECRETARY - 01 POST",
+    "qualifications": "Passed the G.C.E. (O/L) examination in six (6) subjects with four (4) credit passes including English and Sinhala/Tamil language, and passed three (3) subjects (other than the General Paper) at the G.C.E. (A/L) Examination and secretarial course from a recognized institution with required experience.",
+    "age": "Should not be above 64 years on the closing date of applications.",
+    "salary": "Salary Category -F - Rs. 160,000/- plus Government Approved allowances",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 4,
+     "maths": "",
+     "english": "C",
+     "al_passes": 3,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "DRIVER - 03 POSTS",
+    "qualifications": "Passed the General Certificate of Education (Ordinary Level) examination in six subjects in not more than two (02) sittings with at least two credit passes, including Sinhala/ Tamil language. Valid driving license and required experience.",
+    "age": "Should not be above 64 years on the closing date of applications for the posts 01, 02, 03, 04 & 05 should not be above 45 years on the closing date of applications for the post 6.",
+    "salary": "Positions No. 01 to 05 entitled remuneration and allowances approved by the Government in accordance with the provisions of Management Services Department (MSD) Circular No. 02/2026",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 2,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications giving Curriculum Vitae together with educational, professional qualifications and experience with contact details of two non-related referees should be sent under registered post to Secretary, Ministry of Ports And Civil Aviation (Civil Aviation Division), Level 25, West Tower, World Trade Center, Colombo 01, on or before 29th December 2026 indicating the post applied for on the top left-hand corner of the envelope.",
+  "notes": "Project Staff shall be recruited on Contract basis for a period of one year and renewable annually subject to satisfactory performance and project requirements."
+ }
+}

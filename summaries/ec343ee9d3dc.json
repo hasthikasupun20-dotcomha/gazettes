@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-14T20:29:29",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Rowing-Coach-KDU.pdf",
+ "summary": {
+  "about": "General Sir John Kotelawala Defence University is looking for a Rowing Coach.",
+  "posts": [
+   {
+    "title": "Rowing Coach",
+    "qualifications": "Education qualification in Sport Science, strength and conditioning or an equivalent. Recognized Rowing coaching qualification in World Rowing or Sri Lanka Rowing Association (SLRA) or relevant recognized National Rowing Federation. Minimum 2 years of Practical Experience as Rowing coach or instructor in recognized University, School, Sport Organization, Armed Forces, Police or National Team",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applicants to send the CV and qualification certificates to Dean, Faculty of Defence and Strategic Studies, General Sir John Kotelawala Defence University, Ratmalana, Sri Lanka. Send your CV to sportssection@kdu.ac.lk",
+  "notes": "Closing Date: 31st December 2026. For more details: 0774 179 970"
+ }
+}

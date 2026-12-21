@@ -1,0 +1,77 @@
+{
+ "v": 2,
+ "modified": "2026-12-20T12:01:57",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Legal-Officer-Manager-General-Manager-CFHC-E.pdf",
+ "summary": {
+  "about": "Ceylon Fishery Harbours Corporation is inviting applications from qualified Sri Lankan citizens for several positions on a contract basis.",
+  "posts": [
+   {
+    "title": "GENERAL MANAGER",
+    "qualifications": "Having a first degree in Science / Agriculture / Business Administration or other relevant subject area recognized by the University Grants Commission with a postgraduate degree or associate membership in a recognized professional body in management and at least twenty (20) years of experience at managerial level, OR having a first degree in Science / Agriculture / Business Administration or other relevant subject area recognized by the University Grants Commission with a PhD and experience with at least five (5) years at senior management level.",
+    "age": "Should not be less than 35 years not more than 55 years.",
+    "salary": "Rs.161,140 + Rs.17,800",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "DEPUTY GENERAL MANAGER (CORPORATE MANAGEMENT)",
+    "qualifications": "Having a degree in Human Resources Management/ Accounting/Commerce/Business Administration recognized by the University Grants Commission with a Master's degree in a relevant field / Associate membership of a recognized chartered professional body and at least fifteen (15) years of experience in the relevant field.",
+    "age": "Should be not less than 35 years and not more than 55 years.",
+    "salary": "Rs.152,500 + Rs.17,800",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "MANAGER - HUMAN RESOURCES",
+    "qualifications": "Having a degree in the field of Human Resources Management, Business Administration, Public Administration, Personnel Management recognized by the University Grants Commission with a Master's degree or Associate membership and at least fifteen (15) years of experience, OR full membership of a recognized professional body with at least fifteen (15) years of experience.",
+    "age": "Should be not less than 35 years and not more than 55 years.",
+    "salary": "Rs.140,640 + Rs. 17,800",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "LEGAL OFFICER",
+    "qualifications": "Having a degree in Attorney-at Law recognized by the University Grants Commission and an Attorney's License from the Sri Lanka Law College and at least one (01) year of experience.",
+    "age": "Should be not less than 22 years and not more than 45 years.",
+    "salary": "Rs. 91,690 + Rs.17,800",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Completed applications, mentioning names and addresses of two non-relatives, should be sent by registered post to the address \"The Chairman, Ceylon Fisheries Harbours Corporation, No. 15, Rock house Lane, Colombo - 15\" within 14 days of publication. The post applied for should be written on the top left corner of the envelope.",
+  "notes": "All the above positions are recruited for a one-year contract period. If the applicant is employed in a government department, public corporation or statutory body, applications should be forwarded through the Head of Institutions."
+ }
+}
