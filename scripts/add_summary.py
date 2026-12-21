@@ -19,10 +19,20 @@ PROMPT = """The attached PDF is a job or course advertisement from Sri Lanka. Tr
 Summarise it in simple Sinhala. Keep job titles, institute names and technical words in English.
 Return only JSON with this shape:
 {"about": "one or two sentences",
- "posts": [{"title": "", "qualifications": "", "age": "", "salary": ""}],
+ "posts": [{"title": "", "qualifications": "", "age": "", "salary": "",
+   "req": {"level": "", "ol_passes": 0, "ol_credits": 0, "maths": "", "english": "",
+           "al_passes": 0, "al_stream": "", "other": false}}],
  "how_to_apply": "", "notes": ""}
 Use only what the PDF says. Leave a field as "" if the PDF does not say. Never guess numbers or dates.
-List at most 10 posts."""
+List at most 10 posts.
+"req" is the lowest education route that qualifies for that post:
+level: "none" (below O/L), "ol", "al", "degree", or "unknown" if the PDF does not say.
+ol_passes and ol_credits: number of G.C.E. O/L subjects that must be passed, and passed with C or better (0 if not said).
+maths and english: the O/L grade needed, "S" for a pass or "C" for a credit, else "".
+al_passes: number of G.C.E. A/L subjects that must be passed (0 if not said). al_stream: required stream in English, else "".
+other: true if that route also needs experience, a professional or NVQ qualification, a licence or a physical standard."""
+
+VERSION = 2
 
 
 class Stop(Exception):
@@ -93,7 +103,14 @@ def main():
     out.mkdir(exist_ok=True)
     today = (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).date().isoformat()
     tried = saved = 0
-    for n in notices:  # newest first
+    def current(n):
+        path = out / f"{n.get('id')}.json"
+        if not path.exists():
+            return 0  # no summary yet: do these first
+        old = json.loads(path.read_text("utf-8"))
+        return 2 if old.get("v") == VERSION and old.get("modified") == n.get("modified") else 1
+
+    for n in sorted(notices, key=current):  # newest first within each group
         nid = str(n.get("id", ""))
         if tried >= MAX_PER_RUN:
             break
@@ -102,7 +119,7 @@ def main():
         path, det = out / f"{nid}.json", ROOT / "details" / f"{nid}.json"
         if not det.exists():
             continue
-        if path.exists() and json.loads(path.read_text("utf-8")).get("modified") == n.get("modified"):
+        if current(n) == 2:
             continue
         url = pick_pdf(json.loads(det.read_text("utf-8")))
         if not url or not rp.can_fetch(UA, url):
@@ -120,14 +137,24 @@ def main():
         except Exception as e:
             print("summary: failed:", url, e)
             continue
-        path.write_text(json.dumps({"modified": n.get("modified"), "model": model, "pdf": url,
+        path.write_text(json.dumps({"v": VERSION, "modified": n.get("modified"), "model": model, "pdf": url,
                                     "summary": data}, ensure_ascii=False, indent=1), "utf-8")
         saved += 1
         time.sleep(DELAY)
     keep = {f"{n.get('id')}.json" for n in notices}
+    index = {}
     for old in out.glob("*.json"):
+        if old.name == "index.json":
+            continue
         if old.name not in keep:
             old.unlink()
+            continue
+        d = json.loads(old.read_text("utf-8"))
+        if d.get("v") == VERSION:
+            posts = d.get("summary", {}).get("posts") or []
+            index[old.stem] = [{"t": p.get("title", ""), **p["req"]} for p in posts
+                               if isinstance(p, dict) and isinstance(p.get("req"), dict)]
+    (out / "index.json").write_text(json.dumps(index, ensure_ascii=False), "utf-8")
     print(f"summary: tried={tried} saved={saved}")
 
 
