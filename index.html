@@ -386,6 +386,24 @@ async function loadSum(n){
  }catch(e){}
  const box=$("#sum");if(box&&box.dataset.id===n.id)box.innerHTML=h;
 }
+/* Share text: title, organization, closing date, Sinhala summary (if any), link */
+async function shareText(n){
+ let sum="";
+ try{const c=new AbortController();setTimeout(()=>c.abort(),2000);
+  const r=await fetch("summaries/"+n.id+".json?v="+encodeURIComponent(n.modified||""),{signal:c.signal});
+  if(r.ok){const x=(await r.json()).summary||{};
+   const a=Array.from(x.about||(Array.isArray(x.posts)?x.posts.map(p=>p.title).filter(Boolean).join(", "):""));
+   sum=a.slice(0,300).join("")+(a.length>300?"…":"");}
+ }catch(e){}
+ return["📢 *"+n.title+"*",n.org?"🏢 "+n.org:"","⏳ අවසන් දිනය: "+(n.closing?fmt(n.closing):"PDF එක බලන්න"),
+  sum?"\n📝 "+sum+"\n⚠️ AI සාරාංශයක්. නිල PDF එකෙන් තහවුරු කරගන්න.":"","\n🔗 "+n.url].filter(Boolean).join("\n");
+}
+async function shareNotice(n){
+ const text=await shareText(n);
+ if(navigator.share){try{await navigator.share({title:n.title,text});return}catch(e){if(e.name==="AbortError")return}}
+ const u="https://wa.me/?text="+encodeURIComponent(text);
+ if(!window.open(u,"_blank"))location.href=u;
+}
 /* Key facts and download links saved by scripts/add_details.py */
 const DT={en:{wait:"Loading details…",none:"Details are not available yet. Open the article on Gazette.lk.",vac:"Vacancies",info:"Details and downloads"},
 si:{wait:"විස්තර ලැබෙමින්…",none:"විස්තර තවම නැත. Gazette.lk හි ලිපිය බලන්න.",vac:"පුරප්පාඩු",info:"විස්තර සහ downloads"},
@@ -440,9 +458,7 @@ document.addEventListener("click",e=>{
  if(b.dataset.tab){S.tab=b.dataset.tab;S.q="";render();scrollTo(0,0)}
  else if(b.dataset.open)sheet(b.dataset.open);
  else if(b.dataset.save){const open=$("#sheet").classList.contains("on");toggleSave(b.dataset.save);render();if(open)sheet(b.dataset.save)}
- else if(b.dataset.share){const n=N.find(x=>x.id===b.dataset.share);
-  if(navigator.share)navigator.share({title:n.title,url:n.url}).catch(()=>{});
-  else if(navigator.clipboard)navigator.clipboard.writeText(n.url).then(()=>toast(t("copied")),()=>{});}
+ else if(b.dataset.share){const n=N.find(x=>x.id===b.dataset.share);if(n)shareNotice(n);}
  else if(b.dataset.fav!==undefined){renderSaved();$("#savedp").classList.add("on")}
  else if(b.dataset.fclose!==undefined)$("#savedp").classList.remove("on");
   else if(b.dataset.bell!==undefined){renderBell();$("#notifp").classList.add("on")}
