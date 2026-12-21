@@ -187,8 +187,11 @@ const endOf=n=>new Date(String(n.closing).length<=10?n.closing+"T23:59:59":n.clo
 const rk=n=>n.closing&&!isNaN(endOf(n))?(endOf(n)>=Date.now()?0:2):1;
 const byClose=(a,b)=>{const x=rk(a),y=rk(b);if(x!==y)return x-y;if(x===0)return endOf(a)-endOf(b);if(x===2)return endOf(b)-endOf(a);return byDate(a,b)};
 const MAX_CLOSED=10;
+/* "Other" notices (results, gazettes...) are only worth showing for a week after they were published. */
+const OTHER_DAYS=7;
+function oldU(n){return n.cat==="u"&&(Date.now()-Date.parse((n.date||"")+"T00:00:00"))>OTHER_DAYS*864e5}
 const vis=arr=>{if(S.q)return arr;const by={},drop=new Set();arr.forEach(n=>{if(rk(n)===2)(by[n.cat]=by[n.cat]||[]).push(n)});
- Object.values(by).forEach(a=>a.sort((x,y)=>endOf(y)-endOf(x)).slice(MAX_CLOSED).forEach(n=>drop.add(n.id)));return arr.filter(n=>!drop.has(n.id))};
+ Object.values(by).forEach(a=>a.sort((x,y)=>endOf(y)-endOf(x)).slice(MAX_CLOSED).forEach(n=>drop.add(n.id)));return arr.filter(n=>!drop.has(n.id)&&!oldU(n))};
 const FB_CFG={apiKey:"AIzaSyDIF6emyQK1kXxY-Vdd0mjL-RZf8_ytaXY",authDomain:"gazettes-app.firebaseapp.com",projectId:"gazettes-app",storageBucket:"gazettes-app.firebasestorage.app",messagingSenderId:"36665521420",appId:"1:36665521420:web:48c9cb4076d89c340f8529"};
 const VAPID="BBp1TZM1lH5xFP5dsQOf546W7g-JPYYShe_ggZcoNWsabyx_i0vxAjMXyHl2m5cI26SWdx19eRI-RNptzgF8YW0";
 let fbp=null;
@@ -281,7 +284,7 @@ const fsTs=n=>Date.parse(n.firstSeen||"")||0;
 const prefOk=n=>S.prefs[n.cat]!==false;
 function ensureSeen(){const m=N.reduce((a,n)=>Math.max(a,fsTs(n)),0);if(m>0){if(store.get("seen",null)===null)store.set("seen",m);if(store.get("seenU",null)===null)store.set("seenU",m)}}
 /* "Other" tab: count of notices first seen since the Other tab was last opened. */
-const otherNew=()=>{const s=store.get("seenU",null);return s===null?0:N.filter(n=>n.cat==="u"&&fsTs(n)>s).length};
+const otherNew=()=>{const s=store.get("seenU",null);return s===null?0:N.filter(n=>n.cat==="u"&&!oldU(n)&&fsTs(n)>s).length};
 const markSeenU=()=>{const m=N.reduce((a,n)=>Math.max(a,fsTs(n)),0);if(m>0)store.set("seenU",m)};
 function renderNav(){const c=S.tab==="u"?0:otherNew();
  $("#nav").innerHTML=["home","g","c","p","u","set"].map(k=>`<button data-tab="${k}" ${S.tab===k?'aria-current="page"':""}><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>${t(k)}${k==="u"&&c?`<b class="nbadge">${c>99?"99+":c}</b>`:""}</button>`).join("")}
