@@ -28,6 +28,11 @@ jobs:
       - name: Add notice details
         continue-on-error: true
         run: python scripts/add_details.py
+      - name: Add Sinhala summaries
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/add_summary.py
       - name: Send push notifications
         continue-on-error: true
         env:
@@ -43,4 +48,5 @@ jobs:
           git add notices.json
           git add pushed.json 2>/dev/null || true
           git add details 2>/dev/null || true
+          git add summaries 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Update notices" && git push)
