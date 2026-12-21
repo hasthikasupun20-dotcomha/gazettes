@@ -364,6 +364,15 @@ document.addEventListener("change",e=>{
 });
 setInterval(()=>document.querySelectorAll("[data-cd]").forEach(e=>{const i=cdInfo(e.dataset.cd);if(i){e.className=i.c;e.textContent="\u23f3 "+i.x}}),30000);
 setInterval(()=>document.querySelectorAll("[data-pg]").forEach(e=>{const a=e.dataset.pg.split("|"),g=pg(a[0],a[1]);e.className=g.c;e.style.width=g.p+"%"}),30000);
+/* Phone back button closes the open panel instead of leaving the app */
+(function(){
+ const P=["#sheet","#savedp","#notifp"].map($);let going=false;
+ const open=()=>P.some(p=>p.classList.contains("on")),mine=()=>!!(history.state&&history.state.ov);
+ const sync=()=>{if(going)return;if(open()){if(!mine())history.pushState({ov:1},"")}else if(mine()){going=true;history.back()}};
+ if(mine())history.replaceState(null,"");
+ new MutationObserver(sync).observe(document.body,{subtree:true,attributes:true,attributeFilter:["class"]});
+ addEventListener("popstate",()=>{if(going){going=false;sync()}else P.forEach(p=>p.classList.remove("on"))});
+})();
 (async function(){
  const c=store.get("cache",null);
  if(c&&c.notices){N=c.notices.filter(n=>CAT[n.cat]);UPDATED=c.updated}
