@@ -9,6 +9,15 @@ BASE = "https://www.gazette.lk"
 UA = "GazettesBot/1.0 (personal job-alert app; hourly, polite)"
 OUT = Path(__file__).resolve().parent.parent / "notices.json"
 MAX_KEEP = 300
+# Exam results and time tables are news, not jobs, even when Gazette.lk files them under a job category.
+EXAM_RX = re.compile(r"(\bexam(ination)?s?\b|\b[ao]/l\b|\bscholarship exam).*\b(results?|time ?table)\b", re.I)
+
+
+def is_exam_news(title, url):
+    slug = url.rsplit("/", 1)[-1].lower()
+    return bool(EXAM_RX.search(title or "")) and "vacanc" not in slug and not re.search(r"\bcourses?\b", title, re.I)
+
+
 SLUG_CAT = {"government-jobs": "g", "private-jobs": "p", "courses": "c"}
 PAGES = {"/government-jobs": "g", "/private-jobs": "p", "/courses": "c"}
 LINK = re.compile(r'<h[1-4][^>]*>\s*<a[^>]+href="(https://www\.gazette\.lk/\d{4}/\d{2}/[^"]+\.html)"[^>]*>(.*?)</a>', re.S)
@@ -197,6 +206,9 @@ def main():
             if want:
                 cur["cat"] = want
                 fixed += 1
+    for cur in by.values():
+        if is_exam_news(cur.get("title"), cur.get("url", "")):
+            cur["cat"] = "u"
     rows = sorted(by.values(), key=lambda n: (n.get("date") or "", n.get("firstSeen") or ""), reverse=True)[:MAX_KEEP]
     OUT.write_text(json.dumps({"updated": now, "source": src, "notices": rows}, ensure_ascii=False, indent=1), "utf-8")
     print(f"source={src} new={new} updated={upd} recategorised={fixed} total={len(rows)} uncategorised={sum(1 for r in rows if r['cat'] == 'u')}")
