@@ -1,24 +1,173 @@
 {
+ "v": 2,
  "modified": "2026-12-20T16:14:22",
  "model": "gemini-flash-lite-latest",
  "pdf": "https://www.gazette.lk/dl/2026/12/IT-Technician-Technical-Assistant-Electrician-Store-Keeper-Welder-and-More-Vacancies-SNSCA-S.pdf",
  "summary": {
-  "about": "තරුණ කටයුතු සහ ක්‍රීඩා අමාත්‍යාංශයේ සුගතදාස ජාතික ක්‍රීඩා සංකීර්ණ අධිකාරියේ තනතුරු සඳහා අයදුම්පත් කැඳවා ඇත.",
+  "about": "Youth Affairs and Sports Ministry, National Youth Services Council recruitment advertisement for various positions.",
   "posts": [
    {
-    "title": "අභ්‍යන්තර අන්කෂක / නියෝජ්‍ය අධ්‍යක්ෂ (භාලන) MM 1-3 (පුරප්පාඩු - 01)",
-    "qualifications": "විද්‍යාවාල ප්‍රමුඛතා මට්ටමකින් (ශාස්ත්‍රවේදී මට්ටම හෝ සම මට්ටමේ තත්ත්වයක්/ හෝ රජයේ ප්‍රමුඛතා / ව්‍යාපාර කළමනාකරණය / වාණිජ්‍ය පරිපාලනය / මහජන සම්බන්ධතා ප්‍රමුඛතා හෝ ඩිප්ලෝමා තත්ත්වය හෝ ඉහත සඳහන් දෙවන උපාධියට වඩා උස් උපාධිය.",
-    "age": "අවුරුදු 18 ට නොඅඩු සහ අවුරුදු 45 ට නොවැඩි විය යුතුය. (අභ්‍යන්තර අයදුම්කරුවන්ට වයස් සීමාව අදාළ නොවේ).",
-    "salary": "MM 1-3 : 2006 - Rs. (66,650 - 10 x 2,480 - 15 x 3,450 - 173,200)"
+    "title": "Assistant Director / Internal Auditor (MM 1-3) - (01)",
+    "qualifications": "Degree from a recognized university and post-graduate degree or relevant professional qualification, along with experience.",
+    "age": "Under 45 years. (Maximum age limit does not apply to permanent public/provincial public servants).",
+    "salary": "MM 1-3 - 2006 : Rs. 26,650 - 10 x 660 - 15 x 1,350 - 33,250 (Approximate initial gross salary: Rs. 66,650)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    },
    {
-    "title": "ප්‍රධාන කළමනාකරණ සේවා MA 1-2 (පුරප්පාඩු - 01)",
-    "qualifications": "(අ) අධ්‍යයන පොදු සහතික පත්‍ර (සාමාන්‍ය පෙළ) විභාගයෙන් / සිංහල / දෙමළ හෝ ඉංග්‍රීසි භාෂාව ඇතුළුව විෂයයන් හනකට (06) නොඅඩු සංඛ්‍යාවක් එකම වාරයකදී සමත් වීම.\n(ආ) අධ්‍යයන පොදු සහතික පත්‍ර (උසස් පෙළ) විභාගයෙන් එක් වාරයකදී විෂයයන් තුනක් (03) හෝ (04) අදාළ මට්ටමෙන් සමත් වීම.",
-    "age": "අවුරුදු 18 ට නොඅඩු සහ අවුරුදු 45 ට නොවැඩි විය යුතුය.",
-    "salary": "MA 1-2 : 2006 - Rs. (46,220 - 10 x 490 - 10 x 540 - 10 x 720 - 13 x 1,330 - 84,350)"
+    "title": "Administrative Officer / Information Technology Officer (JM 1-1) - (02)",
+    "qualifications": "Degree from a recognized university or relevant professional qualification.",
+    "age": "Under 45 years.",
+    "salary": "JM 1-1 - 2006 : Rs. 17,250 - 10 x 300 - 7 x 350 - 4 x 600 - 21,350 (Approximate initial gross salary: Rs. 47,850)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Cultural Officer (Vocal/Dancing) (MA 2-1) - (01)",
+    "qualifications": "Degree in the relevant subject field from a recognized university or National Certificate in Performing Arts.",
+    "age": "Under 45 years.",
+    "salary": "MA 2-1 - 2006 : Rs. 11,735 - 10 x 180 - 7 x 250 - 4 x 270 - 15,285 (Approximate initial gross salary: Rs. 35,465)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Gramodaya Mandalaka Coordinator (MA 2-1) - (02)",
+    "qualifications": "Degree from a recognized university.",
+    "age": "Under 45 years.",
+    "salary": "MA 2-1 - 2006 : Rs. 11,735 - 10 x 180 - 7 x 250 - 4 x 270 - 15,285 (Approximate initial gross salary: Rs. 35,465)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   },
+   {
+    "title": "Sports Instructor (MA 2-1) - (01)",
+    "qualifications": "Degree in Sports Science/Physical Education or Diploma in Sports from a recognized university/institute.",
+    "age": "Under 45 years.",
+    "salary": "MA 2-1 - 2006 : Rs. 11,735 - 10 x 180 - 7 x 250 - 4 x 270 - 15,285 (Approximate initial gross salary: Rs. 35,465)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Central Stores Assistant (MA 1-2) - (01)",
+    "qualifications": "G.C.E. (O/L) with passes in 6 subjects including Sinhala/Tamil/English and Mathematics, and G.C.E. (A/L) in 3 subjects. NVQ Level 4 or higher qualification is required.",
+    "age": "Under 45 years.",
+    "salary": "MA 1-2 - 2006 : Rs. 10,855 - 10 x 140 - 7 x 170 - 4 x 240 - 13,845 (Approximate initial gross salary: Rs. 33,655)",
+    "req": {
+     "level": "al",
+     "ol_passes": 6,
+     "ol_credits": 0,
+     "maths": "S",
+     "english": "S",
+     "al_passes": 3,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Principal Instructor / Instructor (MA 3) - (03)",
+    "qualifications": "G.C.E. (O/L) or G.C.E. (A/L) qualifications with NVQ Level 4 or 5/6, or National Trade Test certificate in the relevant field.",
+    "age": "Under 45 years.",
+    "salary": "MA 3 - 2006 : Rs. 9,790 - 10 x 110 - 7 x 130 - 4 x 150 - 12,180 (Approximate initial gross salary: Rs. 31,430)",
+    "req": {
+     "level": "ol",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Youth Services Officer (PL 3) - (03)",
+    "qualifications": "G.C.E. (O/L) in 6 subjects with 2 credits. Must be a registered youth club member with active participation.",
+    "age": "Between 18 and 30 years.",
+    "salary": "PL 3 - 2006 : Rs. 9,625 - 10 x 90 - 7 x 110 - 4 x 130 - 11,765 (Approximate initial gross salary: Rs. 30,555)",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 2,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Plant Operator PL 2 (Generator) - (02)",
+    "qualifications": "G.C.E. (O/L) passed in 6 subjects, NVQ Level 3/4 or Trade Test qualification in relevant field, and experience.",
+    "age": "Under 45 years.",
+    "salary": "PL 2 - 2006 : Rs. 9,460 - 10 x 80 - 7 x 90 - 4 x 110 - 11,430 (Approximate initial gross salary: Rs. 29,910)",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Electrician Assistant / Welder Assistant PL 2 - (04)",
+    "qualifications": "G.C.E. (O/L) passed in 6 subjects, NVQ Level 3/4 or Trade Test qualification, and experience.",
+    "age": "Under 45 years.",
+    "salary": "PL 2 - 2006 : Rs. 9,460 - 10 x 80 - 7 x 90 - 4 x 110 - 11,430 (Approximate initial gross salary: Rs. 29,910)",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    }
   ],
-  "how_to_apply": "අයදුම්පත නිවැරදිව පුරවා 'සාමාන්‍යාධිකාරී, සුගතදාස ජාතික ක්‍රීඩා සංකීර්ණ අධිකාරිය, අංක 221, ඇන්ඩ් රූ වීදිය, කොළඹ 13' යන ලිපිනයට ලියාපදිංචි තැපෑලෙන් එවිය යුතුය.",
-  "notes": "වැඩිදුර විස්තර සඳහා www.snsqa.gov.lk වෙබ් අඩවියට පිවිසෙන්න."
+  "how_to_apply": "Applications prepared in accordance with the specimen application form should be sent under registered cover to reach 'Chairman, National Youth Services Council, No. 411, Bauddhaloka Mawatha, Colombo 07' on or before 2024.01.04. The post applied for should be stated on the top left corner of the envelope.",
+  "notes": "Applications can be downloaded from www.nysco.gov.lk. Incomplete or late applications will be rejected."
  }
 }

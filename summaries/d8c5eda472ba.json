@@ -1,48 +1,109 @@
 {
+ "v": 2,
  "modified": "2026-12-20T16:50:24",
  "model": "gemini-flash-lite-latest",
  "pdf": "https://www.gazette.lk/dl/2026/12/Technical-Officer-Driver-Assistant-Project-Director-MODE.pdf",
  "summary": {
-  "about": "Ministry of Digital Economy හි Digitalization of Terrestrial Television Broadcasting (DTTB) Project සඳහා JICA අනුග්‍රහයෙන් ව්‍යාපෘති කාර්ය මණ්ඩලය බඳවා ගැනීමට අයදුම්පත් කැඳවයි.",
+  "about": "Ministry of Digital Economy හි Digitalization of Terrestrial Television Broadcasting (DTTB) Project සඳහා contract පදනම මත project staff රැකියා අවස්ථා සඳහා අයදුම්පත් කැඳවයි. මෙම ව්‍යාපෘතිය JICA ආධාර යටතේ ක්‍රියාත්මක වේ.",
   "posts": [
    {
     "title": "Assistant Project Director (Engineering) - Electronics & Telecommunications",
-    "qualifications": "Category I: අදාළ ක්ෂේත්‍රයේ උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් සහ වෘත්තීය ආයතනයක Associate Membership / සමාන වෘත්තීය සුදුසුකමක් සමඟ අවම වශයෙන් වසර 06ක පළපුරුද්ද (විකාශන කටයුතු පිළිබඳ පළපුරුද්ද විශේෂ වාසියකි). හෝ රජයේ All-Island Services හි Class II/III හෝ ඉහළ නිලධාරියෙකු වී අදාළ තනතුරේ හෝ සමාන තත්ත්වයේ අවම වශයෙන් වසර 06ක පළපුරුද්ද.\nCategory II: උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් සහ Associate Membership / සමාන වෘත්තීය සුදුසුකමක් සමඟ අවම වශයෙන් වසර 03ක පළපුරුද්ද. හෝ රජයේ All-Island Services හි Class II/III හෝ ඉහළ නිලධාරියෙකු වී අදාළ තනතුරේ හෝ සමාන තත්ත්වයේ අවම වශයෙන් වසර 04ක පළපුරුද්ද.\nCategory III: උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් සහ Associate Membership / සමාන වෘත්තීය සුදුසුකමක්.",
+    "qualifications": "Electronics & Telecommunications අංශයෙන් Bachelor's Degree හෝ ඊට සමාන සුදුසුකමක් සහ Associate Membership එකක් සමඟ අවම වශයෙන් වසර 06ක පළපුරුද්ද, හෝ රජයේ All-Island Services හි Class II/III හෝ ඊට වැඩි නිලධාරියෙකු වී අදාළ තත්ත්වයේ අවම වශයෙන් වසර 06ක පළපුරුද්ද (Category I). (Category II සහ Category III සඳහා ද විවිධ සුදුසුකම් දක්වා ඇත).",
     "age": "",
-    "salary": ""
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    },
    {
     "title": "Assistant Project Director (Engineering) - Civil",
-    "qualifications": "Category I: Civil Engineering ක්ෂේත්‍රයේ උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් සහ Associate Membership / සමාන වෘත්තීය සුදුසුකමක් සමඟ අවම වශයෙන් වසර 06ක පළපුරුද්ද. හෝ රජයේ All-Island Services හි Class II/III හෝ ඉහළ නිලධාරියෙකු වී අදාළ තනතුරේ හෝ සමාන තත්ත්වයේ අවම වශයෙන් වසර 06ක පළපුරුද්ද.\nCategory II: Civil Engineering ක්ෂේත්‍රයේ උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් සහ Associate Membership / සමාන වෘත්තීය සුදුසුකමක් සමඟ අවම වශයෙන් වසර 03ක පළපුරුද්ද. හෝ රජයේ All-Island Services හි Class II/III හෝ ඉහළ නිලධාරියෙකු වී අදාළ තනතුරේ හෝ සමාන තත්ත්වයේ අවම වශයෙන් වසර 04ක පළපුරුද්ද.\nCategory III: Civil Engineering ක්ෂේත්‍රයේ උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් සහ Associate Membership / සමාන වෘත්තීය සුදුසුකමක්.",
+    "qualifications": "Civil Engineering අංශයෙන් Bachelor's Degree හෝ ඊට සමාන සුදුසුකමක් සහ Associate Membership එකක් සමඟ අවම වශයෙන් වසර 06ක පළපුරුද්ද, හෝ රජයේ All-Island Services හි Class II/III හෝ ඊට වැඩි නිලධාරියෙකු වී අදාළ තත්ත්වයේ අවම වශයෙන් වසර 06ක පළපුරුද්ද (Category I). (Category II සහ Category III සඳහා ද විවිධ සුදුසුකම් දක්වා ඇත).",
     "age": "",
-    "salary": ""
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    },
    {
     "title": "Assistant Project Director (Procurement)",
-    "qualifications": "Category I: අදාළ ක්ෂේත්‍රයේ උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් සහ Associate Membership / සමාන වෘත්තීය සුදුසුකමක් සමඟ අවම වශයෙන් වසර 06ක පළපුරුද්ද. හෝ රජයේ All-Island Services හි Class II/III හෝ ඉහළ නිලධාරියෙකු වී අදාළ තනතුරේ හෝ සමාන තත්ත්වයේ අවම වශයෙන් වසර 06ක පළපුරුද්ද.\nCategory II: අදාළ ක්ෂේත්‍රයේ උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් සහ Associate Membership / සමාන වෘත්තීය සුදුසුකමක් සමඟ අවම වශයෙන් වසර 03ක පළපුරුද්ද. හෝ රජයේ All-Island Services හි Class II/III හෝ ඉහළ නිලධාරියෙකු වී අදාළ තනතුරේ හෝ සමාන තත්ත්වයේ අවම වශයෙන් වසර 04ක පළපුරුද්ද.\nCategory III: අදාළ ක්ෂේත්‍රයේ උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් සහ Associate Membership / සමාන වෘත්තීය සුදුසුකමක්.",
+    "qualifications": "අදාළ අංශයෙන් Bachelor's Degree හෝ ඊට සමාන සුදුසුකමක් සහ Associate Membership එකක් සමඟ අවම වශයෙන් වසර 06ක පළපුරුද්ද, හෝ රජයේ All-Island Services හි Class II/III හෝ ඊට වැඩි නිලධාරියෙකු වී අදාළ තත්ත්වයේ අවම වශයෙන් වසර 06ක පළපුරුද්ද (Category I). (Category II සහ Category III සඳහා ද විවිධ සුදුසුකම් දක්වා ඇත).",
     "age": "",
-    "salary": ""
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    },
    {
     "title": "Technical Officer (Electronics and Telecommunications)",
-    "qualifications": "1. උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් හෝ NVQ Level 7 සහතිකයක් සමඟ අවම වශයෙන් වසර 02ක පළපුරුද්ද.\n2. NVQ Level 6 සහතිකයක් සමඟ අවම වශයෙන් වසර 05ක පළපුරුද්ද.\n3. NVQ Level 5 සහතිකයක් සමඟ අවම වශයෙන් වසර 08ක පළපුරුද්ද.",
+    "qualifications": "අදාළ අංශයෙන් Bachelor's Degree එකක් හෝ NVQ Level 7 හෝ ඊට වැඩි සහතිකයක් සමඟ අවම වශයෙන් වසර 02ක පළපුරුද්ද, හෝ NVQ Level 6 සහතිකයක් සමඟ වසර 05ක පළපුරුද්ද, හෝ NVQ Level 5 සහතිකයක් සමඟ වසර 08ක පළපුරුද්ද.",
     "age": "",
-    "salary": ""
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    },
    {
     "title": "Technical Officer (Civil)",
-    "qualifications": "1. උපාධියක් හෝ UGC පිළිගත් සමාන සුදුසුකමක් හෝ NVQ Level 7 සහතිකයක් සමඟ අවම වශයෙන් වසර 02ක පළපුරුද්ද.\n2. NVQ Level 6 සහතිකයක් සමඟ අවම වශයෙන් වසර 05ක පළපුරුද්ද.\n3. NVQ Level 5 සහතිකයක් සමඟ අවම වශයෙන් වසර 08ක පළපුරුද්ද.",
+    "qualifications": "අදාළ අංශයෙන් Bachelor's Degree එකක් හෝ NVQ Level 7 හෝ ඊට වැඩි සහතිකයක් සමඟ අවම වශයෙන් වසර 02ක පළපුරුද්ද, හෝ NVQ Level 6 සහතිකයක් සමඟ වසර 05ක පළපුරුද්ද, හෝ NVQ Level 5 සහතිකයක් සමඟ වසර 08ක පළපුරුද්ද.",
     "age": "",
-    "salary": ""
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    },
    {
     "title": "Driver",
-    "qualifications": "G.C.E. (O/L) විභාගයෙන් සිංහල/දෙමළ ඇතුළු විෂයයන් 6ක් සඳහා සම්මාන සාමාර්ථ (Credit passes) දෙකක් සමඟ වාර දෙකකට නොවැඩි සංඛ්‍යාවකදී සමත්ව තිබීම, වලංගු රියදුරු බලපත්‍රයක් තිබීම සහ අවම වශයෙන් වසර 03ක රිය පැදවීමේ පළපුරුද්ද.",
+    "qualifications": "G.C.E. (O/L) විභාගයෙන් සිංහල/දෙමළ ඇතුළු විෂයයන් 6ක් සම්පූර්ණ කර (C සාමාර්ථ 2ක් සහිතව), වලංගු රියදුරු බලපත්‍රයක් සහ අවම වශයෙන් වසර 03ක රිය පැදවීමේ පළපුරුද්ද.",
     "age": "අයදුම්පත් භාරගන්නා අවසාන දිනට වයස අවුරුදු 64ට අඩු විය යුතුය.",
-    "salary": "Management Services Circular No. 02/2026 අනුව."
+    "salary": "Management Services Circular No. 02/2026 ට අනුව.",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 2,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    }
   ],
-  "how_to_apply": "අයදුම්කරුවන් තම සීවී (CV) වාර්තාව ආවරණ ලිපියක් සහ සුදුසුකම් තහවුරු කරන ලියකියවිලි සමඟ 'Project Director, Digitalization of Terrestrial Television (DTTB) Broadcasting Project, Project Management Unit, No.315 – A, Bauddhaloka Mawatha, Colombo 07' යන ලිපිනයට ලියාපදිංචි තැපෑලෙන් 2027 ජනවාරි 05 වන දිනට හෝ එදිනට පෙර ලැබෙන සේ එවිය යුතුය. මෘදු පිටපතක් (Soft copy) info@dttb.gov.lk වෙතද විද්‍යුත් තැපෑලෙන් එවිය යුතුය.",
-  "notes": "රජයේ හෝ අර්ධ රජයේ සේවයේ නියුතු අයදුම්කරුවන් තම ආයතන ප්‍රධානියා හරහා, සේවයෙන් මුදාගැනීමේ කැමැත්ත සහිතව අයදුම්පත් එවිය යුතුය. අදාළ තනතුර කවරේද යන්න කවරයේ ඉහළ වම් කෙළවරේ හෝ විද්‍යුත් තැපැල් මාතෘකාවේ පැහැදිලිව සඳහන් කළ යුතුය."
+  "how_to_apply": "අයදුම්කරුවන් තම CV එක ආවරණ ලිපියක් සහ සුදුසුකම් තහවුරු කරන ලියකියවිලි සමඟ 05th January 2027 දිනට හෝ පෙර ලැබෙන සේ 'Project Director, Digitalization of Terrestrial Television (DTTB) Broadcasting Project, Project Management Unit, No.315 – A, Bauddhaloka Mawatha, Colombo 07' ලිපිනයට Registered Post මඟින් එවිය යුතුය. මෘදු පිටපතක් info@dttb.gov.lk වෙතද විද්‍යුත් තැපැල් කළ යුතුය.",
+  "notes": "රජයේ/අර්ධ රාජ්‍ය සේවයේ නියුතු අයදුම්කරුවන් තම ආයතන ප්‍රධානියා හරහා, වර්තමාන තනතුරෙන් මුදා හැරීමේ කැමැත්ත ඇතිව අයදුම්පත් එවිය යුතුය. අයදුම්පත්‍රය අඩංගු කවරයේ ඉහළ වම් කෙළවරේ අදාළ තනතුර පැහැදිලිව සඳහන් කළ යුතුය."
  }
 }

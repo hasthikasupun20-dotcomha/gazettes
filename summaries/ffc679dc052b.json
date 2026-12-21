@@ -1,24 +1,45 @@
 {
+ "v": 2,
  "modified": "2026-12-20T14:44:16",
  "model": "gemini-flash-lite-latest",
  "pdf": "https://www.gazette.lk/dl/2026/12/Emergency-Medical-Technician-Emergency-Medical-Dispatcher-1990-E.pdf",
  "summary": {
-  "about": "1990 Suwa Seriya Foundation ආයතනය මඟින් Emergency Medical Technician (EMT) සහ Emergency Medical Dispatcher (EMD) යන ධුරයන් සඳහා සුදුසුකම් ලත් අයදුම්කරුවන් කැඳවනු ලබයි.",
+  "about": "1990 Suwa Seriya Foundation is Sri Lanka's pioneering Emergency and Pre-Hospital Care Ambulance Service operating under the Ministry of Health & Mass Media.",
   "posts": [
    {
-    "title": "Emergency Medical Technician (EMT)",
-    "qualifications": "G.C.E. Advanced Level (A/L) with three (03) passes in Biology, Agriculture, Bio-Systems Technology (BST), Science for Technology (SFT), or Mathematics OR G.C.E. Advanced Level (A/L) with three (03) passes in any stream, along with relevant health-related qualification at NVQ Level 3 or 4, obtained through a recognized course. A minimum of an \"S\" pass in English in G.C.E. O/L.",
-    "age": "Below 35 years",
-    "salary": ""
+    "title": "Emergency Medical Technician (EMT) - Male & Female",
+    "qualifications": "Age below 35 years. G.C.E. Advanced Level (A/L) with three (03) passes in Biology, Agriculture, Bio-Systems Technology (BST), Science for Technology (SFT), or Mathematics. Or G.C.E. Advanced Level (A/L) with three (03) passes in any stream, along with relevant health-related qualification at NVQ Level 3 or 4, including Nursing or Paramedical qualifications, obtained through a course recognized by the Tertiary and Vocational Education Commission (TVEC). A minimum of an \"S\" pass in English in G.C.E. Ordinary Level (O/L). Basic IT knowledge and proficiency in any additional language will be considered an added advantage. Previous experience in Emergency Medical Services (EMS) will be an added advantage. Minimum height: Male - 5 feet 4 inches, Female - 5 feet 2 inches. Body Mass Index (BMI): between 18.5 and 27. Visual acuity: between 20/20 and 20/30.",
+    "age": "below 35 years",
+    "salary": "",
+    "req": {
+     "level": "al",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "S",
+     "al_passes": 3,
+     "al_stream": "Biology, Agriculture, Bio-Systems Technology (BST), Science for Technology (SFT), or Mathematics (or any stream with NVQ Level 3/4 health-related qualification)",
+     "other": true
+    }
    },
    {
-    "title": "Emergency Medical Dispatcher (EMD)",
-    "qualifications": "G.C.E. A/L with three (3) passes in any stream. Good communication skills in Sinhala and Tamil language. English language and IT literacy will be an added advantage.",
-    "age": "Below 35 years",
-    "salary": ""
+    "title": "Emergency Medical Dispatcher (EMD) - Male & Female",
+    "qualifications": "Age below 35 years. G.C.E. A/L with three (3) passes in any stream. Good communication skills in Sinhala and Tamil language. English language and IT literacy will be an added advantage.",
+    "age": "below 35 years",
+    "salary": "",
+    "req": {
+     "level": "al",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 3,
+     "al_stream": "any stream",
+     "other": false
+    }
    }
   ],
-  "how_to_apply": "Interested candidates may forward their application to careers@1990.lk or Application should be addressed to 1990 Suwa Seriya Foundation, No.43, Horton Place, Colombo - 07, by registered post, clearly mentioning the position applied for in the subject line of the email, or at the top center of the envelop if sent by post, on or before 04.01.2027",
-  "notes": "Head of Human Resources & Admin, 1990 Suwa Seriya Foundation, No.43, Horton Place, Colombo - 07"
+  "how_to_apply": "Interested candidates may forward their application to careers@1990.lk or Application should be addressed to 1990 Suwa Seriya Foundation, No.43, Horton Place, Colombo - 07, by registered post, clearly mentioning the position applied for in the subject line of the email, or at the top center of the envelop if sent by post, on or before 04.01.2027.",
+  "notes": "All candidates must successfully pass a fitness test / Aptitude test. Selected candidates will be required to follow a Diploma Course conducted by the 1990 Suwa Seriya Foundation in collaboration with a university. Candidates who successfully complete the course are required to serve the organization for a minimum period of three (03) years. Head of Human Resources & Admin, 1990 Suwa Seriya Foundation, No.43, Horton Place, Colombo - 07."
  }
 }

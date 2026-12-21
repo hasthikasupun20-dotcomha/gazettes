@@ -1,18 +1,29 @@
 {
+ "v": 2,
  "modified": "2026-12-20T22:44:46",
  "model": "gemini-flash-lite-latest",
  "pdf": "https://www.gazette.lk/dl/2026/12/Court-Clerk-Lake-House-E.pdf",
  "summary": {
-  "about": "Lake House (The Associated Newspapers of Ceylon Limited) හි Court Clerk තනතුර සඳහා සුදුසුකම් ලත් අයදුම්කරුවන් කැඳවනු ලැබේ.",
+  "about": "Lake House (The Associated Newspapers of Ceylon Limited) invites applications for the Court Clerk vacancy.",
   "posts": [
    {
     "title": "Court Clerk",
-    "qualifications": "G.C.E. Advanced Level Examination සමත්ව තිබීම සහ අදාළ ක්ෂේත්‍රයේ අවම වශයෙන් වසර තුනක (03) සේවා පළපුරුද්ද තිබීම. අධිකරණයක, නීති සමාගමක හෝ නීතිමය පරිසරයක සේවා පළපුරුද්දට ප්‍රමුඛත්වය දෙනු ලැබේ.",
-    "age": "අයදුම්පත් භාරගන්නා අවසන් දිනය වන විට වයස අවුරුදු 35 ට අඩු විය යුතුය.",
-    "salary": ""
+    "qualifications": "Passed G.C.E. Advanced Level Examination and possess a minimum of three (3) years of relevant work experience in a similar capacity.",
+    "age": "Less than 35 years at the date of closing application.",
+    "salary": "",
+    "req": {
+     "level": "al",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    }
   ],
-  "how_to_apply": "මෙම දැන්වීම පළ වී දින 07ක් ඇතුළත ඔබගේ විස්තරාත්මක ජීව දත්ත සටහන (resume) careers@lakehouse.lk වෙත යොමු කරන්න.",
-  "notes": "අයදුම්පත් යැවිය යුතු ලිපිනය: The Human Resources Department, The Associated Newspapers of Ceylon Ltd., No. 35, D.R. Wijewardene Mawatha, Colombo 10."
+  "how_to_apply": "Those interested please apply with detailed resume within 07 days of this advertisement to careers@lakehouse.lk",
+  "notes": ""
  }
 }

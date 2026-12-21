@@ -1,18 +1,29 @@
 {
+ "v": 2,
  "modified": "2026-12-20T22:49:19",
  "model": "gemini-flash-lite-latest",
  "pdf": "https://www.gazette.lk/dl/2026/12/Estimator-Lake-House.pdf",
  "summary": {
-  "about": "Lake House ආයතනය Estimator (Senior Executive Level) ධුරය සඳහා සුදුසුකම් ලත් අයදුම්කරුවන්ගෙන් අයදුම්පත් කැඳවයි.",
+  "about": "Lake House (The Associated Newspapers of Ceylon Limited) invites applications for the position of Estimator (Senior Executive Level).",
   "posts": [
    {
-    "title": "Estimator (Senior Executive Level)",
-    "qualifications": "Accounting, Management, Commerce හෝ それに 类似 න්‍යායාත්මක ක්ෂේත්‍රයක උපාධියක් සමඟ Management Accounting, Costing හෝ සමාන ක්ෂේත්‍රයක අවම වසර 02ක පළපුරුද්ද; හෝ CA/CIMA/CMA/ACCA හෝ AAT පාර්ට්-කොලිෆයිඩ් වී Management Accounting, Costing හෝ සමාන තනතුරක අවම වසර 03ක පළපුරුද්ද.",
-    "age": "අයදුම්පත් භාරගන්නා අවසාන දිනය වන විට වයස අවුරුදු 35ට අඩු විය යුතුය.",
-    "salary": ""
+    "title": "Estimator [Senior Executive Level]",
+    "qualifications": "A Bachelor's Degree in Accounting/ Management/Commerce or a related field from a recognized University, with a minimum of Two (02) years' relevant experience in Management Accounting, Costing, or a similar field OR Part-qualified in CA/CIMA/CMA/ACCA or AAT qualified, with a minimum of three (03) years' relevant experience in Management Accounting, Costing, or a similar position. Certificate in Costing & Estimating from a recognized printing institute is considered an additional advantage.",
+    "age": "Less than 35 years at the date of closing application",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    }
   ],
-  "how_to_apply": "මෙම දැන්වීම පළ වී දින 07ක් ඇතුළත ඔබගේ විස්තරාත්මක ජීව දත්ත සටහන (resume) careers@lakehouse.lk වෙත යොමු කරන්න.",
-  "notes": "අයදුම්පත් යැවිය යුතු ලිපිනය: The Human Resources Department, The Associated Newspapers of Ceylon Ltd., No. 35, D.R. Wijewardena Mawatha, Colombo 10."
+  "how_to_apply": "Those interested please apply with detailed resume within 07 days of this advertisement to careers@lakehouse.lk or THE HUMAN RESOURCES DEPARTMENT, THE ASSOCIATED NEWSPAPERS OF CEYLON LTD., NO. 35, D.R. WIJEWARDENE MAWATHA, COLOMBO 10.",
+  "notes": ""
  }
 }

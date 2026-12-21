@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "modified": "2026-12-10T12:58:13",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Works-Engineer-Project-Manager-WUSL.pdf",
+ "summary": {
+  "about": "Wayamba University of Sri Lanka is calling applications for qualified persons for the vacant positions of Works Engineer (Civil) Grade III/II and Project Manager - Construction Works.",
+  "posts": [
+   {
+    "title": "Works Engineer (Civil) Grade III/II",
+    "qualifications": "B.Sc. Engineering Degree specializing in Civil Engineering / Bachelor of Engineering Technology (BET) Degree specializing in Civil Engineering or Construction Technology / National Diploma in Technology specializing in Civil Engineering or equivalent with required experience.",
+    "age": "",
+    "salary": "UEX 1 (II) - 2025: Rs. 85,305 - 3x2,020 - 91,365 (EB) 93,765; 12x2,400 - 122,565 p.m. / UEX 2 (II) - 2025: Rs. 113,690 - 8x2,400; 8x2,940 - 156,410 p.m.",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Project Manager - Construction Works",
+    "qualifications": "B.Sc. Engineering degree in Civil Engineering or Quantity Surveying, or equivalent professional qualifications, with Corporate membership from a recognized Engineering Institute or Institute of Quantity Surveying and a minimum of 10 years' relevant experience.",
+    "age": "",
+    "salary": "UEX 2 (II) - 2025: Rs. 113,690 - 8x2,400; 8x2,940 - 156,410 p.m.",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications should be made in the prescribed form obtainable from the University Website (www.wyb.ac.lk) or Academic Establishments Division and forwarded under registered cover to the Registrar, Wayamba University of Sri Lanka, Kuliyapitiya on or before 30.12.2026. Indicate the post on the top left - hand corner of the envelope.",
+  "notes": "Applicants from the University System/Government Departments/Corporations and Statutory Boards should channel their applications through the Heads of respective Institutions. Incomplete, illegible or late applications will be rejected."
+ }
+}

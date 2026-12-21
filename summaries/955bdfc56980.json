@@ -1,18 +1,29 @@
 {
+ "v": 2,
  "modified": "2026-12-20T15:06:54",
  "model": "gemini-flash-lite-latest",
  "pdf": "https://www.gazette.lk/dl/2026/12/Management-Assistant-AASL-E.pdf",
  "summary": {
-  "about": "Airport & Aviation Services (Sri Lanka) (Private) Limited (AASL) ආයතනය විසින් Management Assistant Gr II තනතුර සඳහා අයදුම්පත් කැඳවා ඇත.",
+  "about": "Airport & Aviation Services (Sri Lanka) (Private) Limited (AASL) හී Management Assistant Gr II තනතුරක් සඳහා අයදුම්පත් කැඳවා ඇත.",
   "posts": [
    {
-    "title": "POST OF MANAGEMENT ASSISTANT GR II",
-    "qualifications": "1. G.C.E.(A/L) විභාගයෙන් හෝ සමාන විභාගයකින් ප්‍රධාන විෂයයන් 03ක් එකවර සමත් වීම.\n2. G.C.E.(O/L) විභාගයෙන් හෝ සමාන විභාගයකින් ඉංග්‍රීසි සහ ගණිතය සඳහා සාර්ථක සාමාර්ථ (credit passes) ලබා තිබීම.\n3. පිළිගත් ආයතනයක Management Assistant හෝ ඊට සමාන ශ්‍රේණියක අවම වශයෙන් වසර දෙකක සේවා පළපුරුද්ද.\n4. T.V.E.C. ආයතනයක පිළිගත් පරිගණක රියදුරු බලපත්‍රයක් හෝ මාස 03ක අවම කාලයක පරිගණක පාඨමාලාවක් හැදෑරීම (O/L හෝ A/L සඳහා ICT විෂය කර ඇත්නම් අනිවාර්ය නොවේ).\n5. ඉංග්‍රීසි/සිංහල ටයිප් කිරීමේ හැකියාව (ඉංග්‍රීසි විනාඩියට වචන 30යි, සිංහල විනාඩියට වචන 25යි).",
-    "age": "අයදුම්පත් භාරගන්නා අවසාන දිනය වන විට වයස අවුරුදු 35ට අඩු විය යුතුය.",
-    "salary": "ආකර්ෂණීය වැටුප් හා වරප්‍රසාද හිමිවේ."
+    "title": "MANAGEMENT ASSISTANT GR II",
+    "qualifications": "G.C.E.(A/L) විභාගයෙන් ප්‍රධාන විෂයයන් 03ක් එකවර සමත් වීම, G.C.E.(O/L) විභාගයෙන් ඉංග්‍රීසි සහ ගණිතය සඳහා සාර්ථක සාමාර්ථ (credit passes) ලබා තිබීම, Management Assistant හෝ ޢලියාඩ් ශ්‍රේණියක වසර දෙකක පළපුරුද්ද, T.V.E.C. ආයතනයක පරිගණක රියදුරු බලපත්‍රයක් හෝ මාස 3ක පරිගණක පාඨමාලාවක් සහ ඉංග්‍රීසි/සිංහල ටයිප් කිරීමේ හැකියාව.",
+    "age": "අයදුම්පත් භාරගන්නා අවසාන දිනය වන විට අවුරුදු 35ට අඩු",
+    "salary": "ආකර්ෂණීය වැටුප් හා දීමනා",
+    "req": {
+     "level": "al",
+     "ol_passes": 0,
+     "ol_credits": 2,
+     "maths": "C",
+     "english": "C",
+     "al_passes": 3,
+     "al_stream": "",
+     "other": true
+    }
    }
   ],
-  "how_to_apply": "වෙබ් අඩවියෙන් (http://www.airport.lk>Corporate>Careers) ලබාගත හැකි ආකෘතියට අනුව සකස් කළ අයදුම්පත, අදාළ සහතිකවල පිටපත් සහ පාස්පෝට් ප්‍රමාණයේ වර්ණ ඡායාරූප (02) සමඟ 'Chairman, Airport & Aviation Services (Sri Lanka) (Private) Limited, Bandaranaike International Airport, Katunayake' යන ලිපිනයට 2027 ජනවාරි 11 දිනට හෝ එදිනට පෙර ලියාපදිංචි තැපෑලෙන් පමණක් එවිය යුතුය. කවරයේ ඉහළ වම් කෙළවරේ අදාළ තනතුර සඳھන් කළ යුතුය.",
-  "notes": "තෝරාගන්නා අපේක්ෂකයන්ට නවාතැන් සහ ප්‍රවාහන පහසුකම් සපයනු නොලැබේ. අයදුම්පත් භාරගන්නා අවසාන දිනය: 2027/01/11."
+  "how_to_apply": "වෙබ් අඩවියෙන් (http://www.airport.lk>Corporate>Careers) ලබාගත හැකි ආකෘතියට අනුව සකස් කළ අයදුම්පත, අදාළ සහතිකවල පිටපත් සහ පාස්ප්‍රෝට් ප්‍රමාණයේ වර්ණ ඡායාරූප දෙකක් සමඟ \"Chairman, Airport & Aviation Services (Sri Lanka) (Private) Limited, Bandaranaike International Airport, Katunayake\" යන ලිපිනයට 2027 ජනවාරි 11 වන දින හෝ එදිනට පෙර ලැබෙන සේ ලියාපදිංචි තැපෑලෙන් එවිය යුතුය. කවරයේ ඉහළ වම් කෙළවරේ අදාළ තනතුර සඳහන් කළ යුතුය.",
+  "notes": "ස්ථාවර සහ කොන්ත්‍රාත් පදනම මත කළ සේවය පමණක් වැඩ කළ පළපුරුද්ද ලෙස සලකනු ලැබේ. පුහුණු කාල සීමාවන් සලකා බැලෙන්නේ නැත."
  }
 }
