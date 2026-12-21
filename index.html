@@ -19,6 +19,9 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box;margin:0}
 html{height:100%}
 body{min-height:100%;background:var(--bg);color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Noto Sans Sinhala","Noto Sans Tamil","Segoe UI",Roboto,sans-serif;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+#filtp{position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;align-items:flex-end;z-index:9}#filtp.on{display:flex}
+.lh{display:flex;justify-content:space-between;align-items:center;gap:10px}.fbtn{border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600}.fbtn.sel{background:var(--pri);border-color:var(--pri);color:#fff}
+.frow{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;font-size:14px}.frow select{max-width:60%}
 header{position:sticky;top:0;z-index:5;background:var(--pri);color:#fff;padding:14px 16px 12px;display:flex;align-items:baseline;justify-content:space-between}
 header h1{font-size:22px;font-weight:700;letter-spacing:-.2px}
 header small{opacity:.9;font-size:12px;text-align:right;margin-left:12px}
@@ -137,6 +140,7 @@ nav button{position:relative}
 <div id="sheet"><div class="pane" id="pane"></div></div>
 <div id="savedp"><div class="spane" id="spane"></div></div>
 <div id="notifp"><div class="spane" id="npane"></div></div>
+<div id="filtp"><div class="spane" id="fpane"></div></div>
 <div class="toast" id="toast"></div>
 <script>
 "use strict";
@@ -244,6 +248,82 @@ function card(n){
 function list(arr,msg){return arr.length?arr.map(card).join(""):`<p class="empty">${msg||t("none")}</p>`}
 function match(n){const q=S.q.trim().toLowerCase();return !q||(n.title+" "+(n.org||"")).toLowerCase().includes(q)}
 
+/* ---- Qualification filter (Home). Data: summaries/index.json; the person's results stay on this device ---- */
+let QI=null;
+const qual=()=>store.get("qual",null);
+const RANK={A:3,B:3,C:3,S:2};
+function fits(r,q){
+ if(q.level==="degree")return r.level==="degree";
+ if(!(r.level==="none"||r.level==="ol"||(r.level==="al"&&q.level==="al")))return false;
+ if((r.ol_passes||0)>q.passes||(r.ol_credits||0)>q.credits)return false;
+ const need=(g,have)=>!g||(RANK[have]||0)>=(g==="C"?3:2);
+ if(!need(r.maths,q.maths)||!need(r.english,q.english))return false;
+ return r.level!=="al"||(r.al_passes||1)<=q.al;
+}
+function judge(n,q){
+ const m=(QI[n.id]||[]).filter(r=>fits(r,q));if(!m.length)return null;
+ const stream=r=>q.level!=="al"||!r.al_stream||/any/i.test(r.al_stream)||r.al_stream.toLowerCase().includes(q.stream.toLowerCase());
+ const sure=m.filter(r=>!r.other&&stream(r));
+ return{ok:sure.length>0,posts:(sure.length?sure:m).map(r=>r.t).filter(Boolean)};
+}
+function matchCard(n,j){
+ const note=`<p style="margin:8px 0 0;font-size:13px;font-weight:600;color:var(${j.ok?"--crs":"--prv"})">${j.ok?"✓ Matches":"? Other requirements apply"}</p>${j.posts.length?`<div class="org" style="font-size:13px">${esc(j.posts.slice(0,3).join(", "))}</div>`:""}`;
+ return card(n).replace('<div class="row">',note+'<div class="row">');
+}
+function homeList(){
+ const q=qual(),on=q&&q.on;
+ const head=title=>`<h2 class="lh">${title}<button class="fbtn${on?" sel":""}" data-filter>☰ Filter</button></h2>`;
+ if(!on)return head(t("latest"))+list(vis(N.filter(n=>n.cat!=="u"&&match(n))).sort(byDate).slice(0,S.q?99:6),t("nomatch"));
+ let h=head("Matching results")+`<p class="note">${q.level==="ol"?"O/L":q.level==="al"?"A/L":"Degree"} filter. Checked by AI and may be wrong, so read the PDF. <button class="mini" data-filteroff>Remove filter</button></p>`;
+ if(!QI)return h+`<p class="empty">Loading…</p>`;
+ const open=N.filter(n=>n.cat!=="u"&&rk(n)!==2&&match(n));
+ for(const c of ["g","c","p"]){
+  const L=open.filter(n=>n.cat===c).map(n=>[n,judge(n,q)]).filter(x=>x[1]).sort((a,b)=>(b[1].ok-a[1].ok)||byClose(a[0],b[0]));
+  h+=`<h2>${t(c)} (${L.length})</h2>`+(L.length?L.map(x=>matchCard(x[0],x[1])).join(""):`<p class="empty">No matches.</p>`);
+ }
+ const miss=open.filter(n=>!(QI[n.id]||[]).length).length;
+ return h+(miss?`<p class="note">${miss} notices are not shown here because their qualification details are not available yet.</p>`:"");
+}
+async function loadQI(){
+ try{const r=await fetch("summaries/index.json?"+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;QI=await r.json()}catch(e){QI=QI||{}}
+ if(S.tab==="home")render();
+}
+function filterPanel(level){
+ const q=qual()||{};level=level||q.level||"ol";
+ const sel=(id,l,opts,v)=>`<label class="frow">${l}<select id="${id}">${opts.map(o=>`<option value="${o[0]}"${String(v)===String(o[0])?" selected":""}>${o[1]}</option>`).join("")}</select></label>`;
+ const num=(a,b)=>Array.from({length:b-a+1},(_,i)=>[a+i,a+i]);
+ const grade=[["","Not passed"],["S","S"],["C","C or above"]];
+ let h=`<button class="close" data-fx aria-label="Close">×</button><h3>My qualifications</h3><div style="display:flex;gap:8px;margin-top:10px">${[["ol","O/L"],["al","A/L"],["degree","Degree"]].map(a=>`<button class="fbtn${a[0]===level?" sel":""}" data-lv="${a[0]}">${a[1]}</button>`).join("")}</div>`;
+ if(level!=="degree"){
+  h+=`<p class="org" style="margin-top:12px">O/L results</p>`+sel("qp","Subjects passed",num(0,10),q.passes??0)+sel("qc","Of those, C or above",num(0,10),q.credits??0)+sel("qm","Maths",grade,q.maths||"")+sel("qe","English",grade,q.english||"");
+  if(level==="al")h+=`<p class="org" style="margin-top:12px">A/L results</p>`+sel("qs","Stream",["Physical Science","Biological Science","Commerce","Arts","Technology"].map(x=>[x,x]),q.stream||"Arts")+sel("qa","Subjects passed",num(0,3),q.al??0);
+ }
+ h+=`<p id="qerr" style="color:var(--danger);font-size:13px;margin-top:8px"></p><div class="stack"><button class="btn" data-apply="${level}">Show matches</button>${q.level?`<button class="btn alt" data-clear>Delete my results</button>`:""}</div>`;
+ $("#fpane").innerHTML=h;$("#filtp").classList.add("on");
+}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("[data-filter],[data-filteroff],[data-lv],[data-apply],[data-clear],[data-fx]");
+ const close=()=>$("#filtp").classList.remove("on");
+ if(!b){if(e.target.id==="filtp")close();return}
+ const d=b.dataset;
+ if("filter" in d)filterPanel();
+ else if("lv" in d)filterPanel(d.lv);
+ else if("fx" in d)close();
+ else if("filteroff" in d){store.set("qual",{...qual(),on:false});render()}
+ else if("clear" in d){store.set("qual",null);close();render()}
+ else{
+  const v=id=>{const x=$("#"+id);return x?x.value:""},level=d.apply;
+  const q={...qual(),level,on:true};
+  if(level!=="degree"){
+   Object.assign(q,{passes:+v("qp"),credits:+v("qc"),maths:v("qm"),english:v("qe")});
+   if(level==="al")Object.assign(q,{stream:v("qs"),al:+v("qa")});
+   if(!q.passes){$("#qerr").textContent="Select the number of O/L subjects passed.";return}
+   if(q.credits>q.passes){$("#qerr").textContent="C or above cannot be more than subjects passed.";return}
+  }
+  store.set("qual",q);close();S.q="";render();scrollTo(0,0);loadQI();
+ }
+});
+
 function render(){
  document.documentElement.lang=S.lang;
  const th=S.theme;th==="auto"?document.documentElement.removeAttribute("data-theme"):document.documentElement.setAttribute("data-theme",th);
@@ -257,9 +337,7 @@ function render(){
  }else{
   h=`<input class="search" id="q" type="search" placeholder="${t("search")}" value="${esc(S.q)}" aria-label="${t("search")}">`;
   if(S.tab==="home"){
-   const all=vis(N.filter(n=>n.cat!=="u"&&match(n))).sort(byDate);
-   h+=`<h2>${t("latest")}</h2>`+list(all.slice(0,S.q?99:6),t("nomatch"));
-   
+   h+=homeList();
   }else h+=sortBar()+list(vis(N.filter(n=>n.cat===S.tab&&match(n))).sort(S.sort==="new"?byDate:byClose),S.q?t("nomatch"):t("none"));
  }
  const y=window.scrollY;$("#main").innerHTML=h;
@@ -366,13 +444,14 @@ setInterval(()=>document.querySelectorAll("[data-cd]").forEach(e=>{const i=cdInf
 setInterval(()=>document.querySelectorAll("[data-pg]").forEach(e=>{const a=e.dataset.pg.split("|"),g=pg(a[0],a[1]);e.className=g.c;e.style.width=g.p+"%"}),30000);
 /* Phone back button closes the open panel instead of leaving the app */
 (function(){
- const P=["#sheet","#savedp","#notifp"].map($);let going=false;
+ const P=["#sheet","#savedp","#notifp","#filtp"].map($);let going=false;
  const open=()=>P.some(p=>p.classList.contains("on")),mine=()=>!!(history.state&&history.state.ov);
  const sync=()=>{if(going)return;if(open()){if(!mine())history.pushState({ov:1},"")}else if(mine()){going=true;history.back()}};
  if(mine())history.replaceState(null,"");
  new MutationObserver(sync).observe(document.body,{subtree:true,attributes:true,attributeFilter:["class"]});
  addEventListener("popstate",()=>{if(going){going=false;sync()}else P.forEach(p=>p.classList.remove("on"))});
 })();
+loadQI();
 (async function(){
  const c=store.get("cache",null);
  if(c&&c.notices){N=c.notices.filter(n=>CAT[n.cat]);UPDATED=c.updated}
