@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; GazettesApp/1.0; personal use)"
 MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-flash-lite-latest",
                       "gemini-3.1-flash-lite", "gemini-3.5-flash") if m]
-MAX_PER_RUN = 8
+MAX_PER_RUN = 15
 MAX_PDF = 10 * 1024 * 1024
 DELAY = 8
 
