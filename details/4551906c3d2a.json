@@ -1,0 +1,81 @@
+{
+ "vacancies": [
+  "Driver"
+ ],
+ "rows": [
+  {
+   "label": "Organization",
+   "text": "Ministry of Finance, Planning and Economic Development",
+   "links": []
+  },
+  {
+   "label": "Advertisement Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Driver-TNSWSP-Si.pdf"
+    },
+    {
+     "text": "Download English PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Driver-TNSWSP-En.pdf"
+    },
+    {
+     "text": "Download Tamil PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Driver-TNSWSP-Ta.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Application Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Driver-Application-TNSWSP-S.pdf"
+    },
+    {
+     "text": "Download English PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Driver-Application-TNSWSP-E.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "Official Website (2026.12.08)",
+   "links": []
+  },
+  {
+   "label": "Age Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/age-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Salary Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/salary-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Interview Preparation Tools",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/interview-preparation-tools"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-08T14:57:18"
+}

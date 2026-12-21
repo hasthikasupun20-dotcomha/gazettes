@@ -1,0 +1,77 @@
+{
+ "vacancies": [
+  "Garden Labour"
+ ],
+ "rows": [
+  {
+   "label": "Organization",
+   "text": "Telecommunications Regulatory Commission",
+   "links": []
+  },
+  {
+   "label": "Advertisement Download",
+   "text": "",
+   "links": [
+    {
+     "text": "External PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Garden-Labour-External-TRCSL.pdf"
+    },
+    {
+     "text": "Internal PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Garden-Labour-Internal-TRCSL.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Application Download",
+   "text": "",
+   "links": [
+    {
+     "text": "External PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Garden-Labour-External-Application-TRCSL.pdf"
+    },
+    {
+     "text": "Internal PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Garden-Labour-Internal-Application-TRCSL.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "Official Website (2026.12.08)",
+   "links": []
+  },
+  {
+   "label": "Age Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/age-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Salary Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/salary-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Interview Preparation Tools",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/interview-preparation-tools"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-09T11:28:16"
+}

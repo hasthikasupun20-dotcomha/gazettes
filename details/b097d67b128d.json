@@ -1,0 +1,75 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Organization",
+   "text": "Northern Provincial Council.",
+   "links": []
+  },
+  {
+   "label": "Advertisement Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Northern-Province-Graduate-Teaching-Vacancies-2026-2027-S.pdf"
+    },
+    {
+     "text": "Download Tamil PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Northern-Province-Graduate-Teaching-Vacancies-2026-2027-T.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Application Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Northern-Province-Graduate-Teaching-Vacancies-2026-2027-Application-S.pdf"
+    },
+    {
+     "text": "Download Tamil PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Northern-Province-Graduate-Teaching-Vacancies-2026-2027-Application-T.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "np.gov.lk",
+   "links": []
+  },
+  {
+   "label": "Age Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/age-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Salary Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/salary-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Interview Preparation Tools",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/interview-preparation-tools"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-08T14:41:31"
+}

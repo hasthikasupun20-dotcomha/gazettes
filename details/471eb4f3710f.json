@@ -1,0 +1,128 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Institution",
+   "text": "Department of Technical Education and Training (DTET)",
+   "links": []
+  },
+  {
+   "label": "Academic Year",
+   "text": "2027",
+   "links": []
+  },
+  {
+   "label": "Course Levels",
+   "text": "NVQ Level 3, 4, 5 & 6 and Language Courses",
+   "links": []
+  },
+  {
+   "label": "Course Type",
+   "text": "Full-Time / Part-Time",
+   "links": []
+  },
+  {
+   "label": "Medium",
+   "text": "Sinhala, Tamil & English",
+   "links": []
+  },
+  {
+   "label": "Minimum Age",
+   "text": "16 Years",
+   "links": []
+  },
+  {
+   "label": "Gazette Date",
+   "text": "October 30, 2026",
+   "links": []
+  },
+  {
+   "label": "Closing Date",
+   "text": "December 4, 2026",
+   "links": []
+  },
+  {
+   "label": "Download Gazette",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/2026/11/Technical-College-Courses-2027-DTET-S.pdf"
+    },
+    {
+     "text": "Download Englsih PDF",
+     "url": "https://www.gazette.lk/dl/2026/11/Technical-College-Courses-2027-DTET-E.pdf"
+    },
+    {
+     "text": "Download Tamil PDF",
+     "url": "https://www.gazette.lk/dl/2026/11/Technical-College-Courses-2027-DTET-T.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Download Specimen Application",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/2026/11/Technical-College-Courses-2027-Application-DTET-S.pdf"
+    },
+    {
+     "text": "Download Englsih PDF",
+     "url": "https://www.gazette.lk/dl/2026/11/Technical-College-Courses-2027-Application-DTET-E.pdf"
+    },
+    {
+     "text": "Download Tamil PDF",
+     "url": "https://www.gazette.lk/dl/2026/11/Technical-College-Courses-2027-Application-DTET-T.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Online Application",
+   "text": "",
+   "links": [
+    {
+     "text": "Apply Online",
+     "url": "https://mis.dtet.gov.lk/"
+    }
+   ]
+  },
+  {
+   "label": "NVQ Level 3 & 4",
+   "text": "Rs. 1,500",
+   "links": []
+  },
+  {
+   "label": "NVQ Level 5 & 6",
+   "text": "Rs. 2,500",
+   "links": []
+  },
+  {
+   "label": "Language Courses",
+   "text": "Rs. 2,500",
+   "links": []
+  },
+  {
+   "label": "Diploma Courses",
+   "text": "Rs. 25,000 per semester",
+   "links": []
+  },
+  {
+   "label": "One-Year Courses",
+   "text": "Rs. 30,000",
+   "links": []
+  },
+  {
+   "label": "Six-Month Courses",
+   "text": "Rs. 20,000",
+   "links": []
+  },
+  {
+   "label": "Courses Below Six Months",
+   "text": "Rs. 15,000",
+   "links": []
+  }
+ ],
+ "links": [],
+ "modified": null
+}

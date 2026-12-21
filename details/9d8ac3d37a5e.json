@@ -1,0 +1,64 @@
+{
+ "vacancies": [
+  "Cook"
+ ],
+ "rows": [
+  {
+   "label": "Organization",
+   "text": "Hillwood College Kandy",
+   "links": []
+  },
+  {
+   "label": "English Advertisement Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Cook-HCK.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Send CV",
+   "text": "Click Here",
+   "links": []
+  },
+  {
+   "label": "Source",
+   "text": "Official FB Page (2026.12.03)",
+   "links": []
+  },
+  {
+   "label": "Age Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/age-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Salary Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/salary-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Interview Preparation Tools",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/interview-preparation-tools"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-05T13:38:13"
+}
