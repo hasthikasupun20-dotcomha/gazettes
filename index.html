@@ -270,10 +270,28 @@ function sheet(id){
  const n=N.find(x=>x.id===id);if(!n)return;markRead(id);const sv=S.saved.includes(id);
  $("#pane").innerHTML=`<button class="close" data-close aria-label="Close">×</button><h3>${esc(n.title)}</h3>
  <dl><dt>${t("org")}</dt><dd>${n.org?esc(n.org):"–"}</dd><dt>${t("pub")}</dt><dd>${fmt(n.date)}</dd><dt>${t("close")}</dt><dd>${n.closing?fmt(n.closing)+" "+cdTag(n)+bar(n):t("closeNA")}</dd><dt>${t("src")}</dt><dd>${esc(n.url.replace("https://",""))}</dd></dl>
- <p class="note">${t("unc")}</p>
+ <div id="det" data-id="${n.id}"></div>
  <div class="stack"><a class="btn" href="${esc(n.url)}" target="_blank" rel="noopener">${t("open")}</a>
  <button class="btn alt" data-save="${n.id}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button><button class="btn alt" data-share="${n.id}">${t("share")}</button></div>`;
- $("#sheet").classList.add("on");
+ $("#sheet").classList.add("on");$("#pane").scrollTop=0;loadDet(n);
+}
+/* Key facts and download links saved by scripts/add_details.py */
+const DT={en:{wait:"Loading details…",none:"Details are not available yet. Open the article on Gazette.lk.",vac:"Vacancies",info:"Details and downloads"},
+si:{wait:"විස්තර ලැබෙමින්…",none:"විස්තර තවම නැත. Gazette.lk හි ලිපිය බලන්න.",vac:"පුරප්පාඩු",info:"විස්තර සහ downloads"},
+ta:{wait:"விவரங்கள் ஏற்றப்படுகின்றன…",none:"விவரங்கள் இன்னும் இல்லை. Gazette.lk கட்டுரையைப் பாருங்கள்.",vac:"காலியிடங்கள்",info:"விவரங்கள் மற்றும் பதிவிறக்கங்கள்"}};
+const SKIPROW=/calculator|interview preparation|facebook|whatsapp/i;
+const dlink=(l,label)=>/^https?:\/\//i.test(l.url)?`<a class="btn" style="margin:6px 8px 4px 0" href="${esc(l.url)}" target="_blank" rel="noopener">${/\.pdf(\?|$)/i.test(l.url)?"⬇ PDF":esc(label||l.text)}${label&&/\.pdf(\?|$)/i.test(l.url)?" · "+esc(label):""}</a>`:"";
+async function loadDet(n){
+ const L=DT[S.lang];let box=$("#det");box.innerHTML=`<p class="note">${L.wait}</p>`;let h="";
+ try{const r=await fetch("details/"+n.id+".json?v="+encodeURIComponent(n.modified||""));if(!r.ok)throw 0;const d=await r.json();
+  if((d.vacancies||[]).length)h+=`<h2>${L.vac}</h2><div class="set" style="padding:10px 14px 10px 32px"><ul>${d.vacancies.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></div>`;
+  let body="";
+  (d.rows||[]).filter(x=>!SKIPROW.test(x.label)).forEach(x=>{const ls=(x.links||[]).map(l=>dlink(l,x.links.length>1?l.text.replace(/^Download\s*/i,""):"")).join("");
+   if(ls||x.text)body+=`<dt>${esc(x.label)}</dt><dd>${ls||esc(x.text)}</dd>`});
+  const more=(d.links||[]).map(l=>dlink(l)).join("");
+  if(body||more)h+=`<h2>${L.info}</h2><dl>${body}</dl>${more}`;
+ }catch(e){h=""}
+ box=$("#det");if(box&&box.dataset.id===n.id)box.innerHTML=h||`<p class="note">${L.none}</p>`;
 }
 function toast(m){const e=$("#toast");e.textContent=m;e.style.display="block";setTimeout(()=>e.style.display="none",1800)}
 function toggleSave(id){const i=S.saved.indexOf(id);i<0?S.saved.push(id):S.saved.splice(i,1);store.set("saved",S.saved);favCount();if($("#savedp").classList.contains("on"))renderSaved()}
