@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-22T15:38:52",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Mahopadyaya-Vice-Chancellor-BUSL-E.pdf",
+ "summary": {
+  "about": "BHIKKU UNIVERSITY OF SRI LANKA, ANURADHAPURA invites applications for the POST OF MAHOPADYAYA (VICE-CHANCELLOR).",
+  "posts": [
+   {
+    "title": "MAHOPADYAYA (VICE-CHANCELLOR)",
+    "qualifications": "1. Post-graduate degree in Buddhist Studies or in any other subject connected thereto from a recognized university on a research done within a period of not less than two years. 2. Ten years experience in the field of teaching. 3. Possess a good knowledge of oriental languages. 4. Shall be a disciplined Upasampada Bhikku who has completed twenty years after Upasampada.",
+    "age": "less than 63 years of age by the closing date for submission of applications",
+    "salary": "highest salary scale of the University and other approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Soft copies of the application and all required documents should be submitted by email to registrar@busl.ac.lk on or before 3.00 p.m. on 20.01.2027. Hard copy of the application together with all relevant documents should be addressed to the Registrar, Bhikku University of Sri Lanka, Puttalam Road, Anuradhapura and sent under registered post or hand-delivered to reach him on or before 3.00 p.m. on 20.01.2027.",
+  "notes": "The envelope containing the application with relevant materials must be marked Post of the Mahopadyaya on its top left-hand corner."
+ }
+}

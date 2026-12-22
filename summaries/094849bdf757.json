@@ -1,18 +1,29 @@
 {
+ "v": 2,
  "modified": "2026-12-20T14:25:44",
  "model": "gemini-flash-lite-latest",
  "pdf": "https://www.gazette.lk/dl/2026/12/Chief-Information-Security-Officer-RDB-E.pdf",
  "summary": {
-  "about": "Pradeshiya Sanwardana Bank හි Chief Information Security Officer තනතුර සඳහා අයදුම්පත් කැඳවයි.",
+  "about": "Pradeshiya Sanwardana Bank invites applications for the Chief Information Security Officer post.",
   "posts": [
    {
     "title": "Chief Information Security Officer",
-    "qualifications": "(ISC)2 Certified Information Systems Security Professional (CISSP), GIAC Strategic Planning, Policy, and Leadership (GSTRT), GIAC Information Security Professional (GISP), ISACA Certified Information Systems Auditor (CISA) හෝ ISACA Certified Information Security Manager (CISM)/CRISC යන වෘත්තීය සුදුසුකම් වලින් එකක් සහ Computer Science/Information Technology පිළිබඳ Master's Degree එකක් තිබිය යුතුය. තවද, Information Security/Risk Management/Cybersecurity සහ Data Protection ක්ෂේත්‍රවල අවම වශයෙන් වසර 10 ක පළපුරුද්ද (Banking/Financial Sector හි වසර 5 ක් ඇතුළුව, ඉන් වසර 2 ක් Senior Managerial Level හෝ වසර 1 ක Chief Information Security Officer පළපුරුද්ද) අවශ්‍ය වේ.",
-    "age": "වයස අවුරුදු 57 ට අඩු",
-    "salary": ""
+    "qualifications": "(ISC)2 Certified Information Systems Security Professional (CISSP), GIAC Strategic Planning, Policy, and Leadership (GSTRT), GIAC Information Security Professional (GISP), ISACA Certified Information Systems Auditor (CISA)/ ISACA Certified Information Security Manager (CISM)/ ISACA Certified in Risk and Information Systems Control (CRISC), and Masters Degree in Information Security or Masters Degree in Computer Science/Information Technology specializing in Information Security.",
+    "age": "Below 57 years",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    }
   ],
-  "how_to_apply": "සම්පූර්ණ කරන ලද ජීව දත්ත සටහන (resume) සහ නිර්දේශකයින් දෙදෙනෙකුගේ විස්තර සඳහන් කර, 2026 දෙසැම්බර් 29 දිනට පෙර හෝ එදිනට කලින් careers@rdb.lk වෙත විද්‍යුත් තැපෑලෙන් (subject එකෙහි අදාළ තනතුර සඳහන් කර) යොමු කරන්න.",
-  "notes": "මෙම තනතුර Assistant General Manager (AGM) ග්‍රේඩ් එකට අයත් වේ. නුසුදුසු අයදුම්පත් ප්‍රතික්ෂේප කිරීමේ අයිතිය බැංකුව සතු වේ."
+  "how_to_apply": "Forward your completed resume with contact details of two non-related referees to careers@rdb.lk on or before December 29, 2026 with the respective post marked as the subject of the e-mail.",
+  "notes": "Position will be at the Assistant General Manager (AGM) grade."
  }
 }

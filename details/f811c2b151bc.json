@@ -1,0 +1,80 @@
+{
+ "vacancies": [
+  "Nurse",
+  "Matron (Health Center)"
+ ],
+ "rows": [
+  {
+   "label": "Organization",
+   "text": "University of Peradeniya",
+   "links": []
+  },
+  {
+   "label": "English Advertisement Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Nurse-Matron-UOP.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Instructions to Applicants",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Nurse-Matron-Instructions-to-Applicants-UOP.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Online Application",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://script.google.com/a/macros/ceit.pdn.ac.lk/s/AKfycbwGe6giser6nG-RNhAhpQoQHGGhDLneDFaZR_uvAGNj4rFCGvGC-oRksDUvJOq9VTiqhw/exec"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "Official Website (2026.12.19)",
+   "links": []
+  },
+  {
+   "label": "Age Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/age-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Salary Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/salary-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Interview Preparation Tools",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/interview-preparation-tools"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-22T16:37:50"
+}

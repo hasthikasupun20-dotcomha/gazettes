@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-22T15:54:41",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Instructor-English-UCA.pdf",
+ "summary": {
+  "about": "University College of Anuradhapura invites applications from qualified citizens of Sri Lanka for the post of Instructor (English Language).",
+  "posts": [
+   {
+    "title": "Instructor (English Language)",
+    "qualifications": "A Degree in a field relevant to English Language or English Language as a subject OR Not below National Vocational Qualifications Level 06 and five (05) years’ experience in the relevant field in a Government Department, Corporation or recognized mercantile establishment.",
+    "age": "Age should be not less than 22 years and not more than 45 years unless otherwise mentioned for the post of Instructor",
+    "salary": "U – AS 1 – 2025",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Duly filled applications along with photocopies of academic and professional qualifications should be sent by registered post to reach Director/CEO, University College of Anuradhapura, No. 328, Vidyala Mawatha, Anuradhapura on or before 20th January 2027.",
+  "notes": "Applicants presently employed in Higher Educational Institutions, Government Departments and Government Corporations should apply through the Heads of their Institutions. The post applied for should be indicated clearly on the top left-hand corner of the envelope."
+ }
+}

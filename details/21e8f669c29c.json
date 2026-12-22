@@ -1,0 +1,82 @@
+{
+ "vacancies": [
+  "Instructor in Computer Technology",
+  "Instructor in English",
+  "System Engineer",
+  "Programmer & Systems Analyst"
+ ],
+ "rows": [
+  {
+   "label": "Organization",
+   "text": "University of Peradeniya",
+   "links": []
+  },
+  {
+   "label": "English Advertisement Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/System-Engineer-Programmer-Systems-Analyst-Instructor-UOP.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Instructions to Applicants",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/System-Engineer-Programmer-Systems-Analyst-Lecturer-Senior-Lecturer-Instructor-General-Instructions-to-Applicants-UOP.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Online Application",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://application.pdn.ac.lk/"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "Official Website (2026.12.21)",
+   "links": []
+  },
+  {
+   "label": "Age Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/age-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Salary Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/salary-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Interview Preparation Tools",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/interview-preparation-tools"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-22T16:51:22"
+}

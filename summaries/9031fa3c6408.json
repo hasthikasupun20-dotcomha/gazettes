@@ -1,0 +1,173 @@
+{
+ "v": 2,
+ "modified": "2026-12-22T16:59:35",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Lecturer-Senior-Lecturer-Professor-UOP.pdf",
+ "summary": {
+  "about": "University of Peradeniya invites applications from suitably qualified individuals for various academic positions including Lecturer, Senior Lecturer, and Professor across multiple faculties up to 19.01.2027.",
+  "posts": [
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Department of Agricultural Engineering",
+    "qualifications": "B.Sc. Degree in Agricultural Technology and Management / Agriculture / Agricultural Engineering / Agricultural & Bio systems Engineering or any other related degree. Specialization in Agricultural Engineering / Agricultural & Bio systems Engineering, along with relevant postgraduate qualifications and experience as stipulated.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Department of Food Science & Technology",
+    "qualifications": "B.Sc. Degree in Food Science & Technology or B.Sc. Degree Agricultural Technology and Management / Agriculture with relevant postgraduate qualifications.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Mahailuppallama Teaching Unit (Department of Soil Science)",
+    "qualifications": "BSc Hons degree in Agriculture / BSc Hons degree in Agricultural Technology and Management with relevant postgraduate qualifications in soil survey, classification, and digital soil mapping.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Department of Basic Sciences",
+    "qualifications": "MBBS, B.Sc (Hons) in Physiotherapy, BDS, BVSc, B.Sc. (Hons) in Human Biology (specialized in Anatomy/Physiology) with appropriate postgraduate qualifications.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Department of Medical Laboratory Science",
+    "qualifications": "MBBS Degree with full registration at SLMC or equivalent, OR 4-year B.Sc. Degree in Medical Laboratory Science (MLS) or B.Sc. (Honours) Degree in Medical Laboratory Science with postgraduate qualifications in Haematology.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Department of Nursing",
+    "qualifications": "B.Sc. (Honours) Degree in Nursing and registration with Nursing Council (SLNC) with a postgraduate degree in Obstetrical Nursing.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Department of Radiography / Radiotherapy",
+    "qualifications": "B.Sc. (Honours) Degree in Radiography with a postgraduate degree in Medical Imaging Science, Radiological Science, Medical Physics, or Biomedical Engineering.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Department of Pharmacy",
+    "qualifications": "Degree in B.Sc. Pharmacy (Hons) / Degree in B.Pharm (Hons) with a postgraduate degree in Clinical Pharmacy, Pharmacology, Pharmacy Practices, or Pharmaceutical Sciences.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Department of Archaeology",
+    "qualifications": "B.A. (Hons.) in Archaeology from a recognized university with relevant postgraduate qualifications.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Lecturer (Probationary) / Lecturer (Unconfirmed) / Senior Lecturer Grade II / Senior Lecturer Grade I - Department of Arabic & Islamic Civilization",
+    "qualifications": "BA (Hons.) in Arabic Studies / Arabic Language & Literature / Arabic Linguistics and Translation with appropriate postgraduate qualifications.",
+    "age": "",
+    "salary": "Rs. 94,400 - 261,330 p.m. (depending on the grade)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications are accepted through online submission only via https://application.pdn.ac.lk, and a duly signed printed copy along with required documents must be sent under registered post to the Deputy Registrar, Academic Establishments Division, University of Peradeniya, Peradeniya.",
+  "notes": "Online applications must be submitted by 19 January 2027 and hard-copy applications must be posted on or before 20 January 2027 (except for Professor posts which have a deadline of 02.02.2027)."
+ }
+}

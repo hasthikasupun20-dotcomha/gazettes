@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "modified": "2026-12-22T16:37:50",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Nurse-Matron-UOP.pdf",
+ "summary": {
+  "about": "University of Peradeniya invites applications for Nurse Grade II and Matron vacancies in the Health Center.",
+  "posts": [
+   {
+    "title": "NURSE GRADE II (HEALTH CENTER)",
+    "qualifications": "G.C.E. (Ordinary Level) Examination in six subjects at not more than two sittings with credit passes in 03 subjects. Certificate of competence as a Nurse recognized by the Sri Lanka Medical Council.",
+    "age": "not less than 18 years and not more than 45 years",
+    "salary": "Rs. 51,095 - 7x540; 10x640 - 60,575 p.m. U-MT I (III)",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 3,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "MATRON (HEALTH CENTER)",
+    "qualifications": "Certificate of competence as a Nurse recognized by the Sri Lanka Medical Council and 16 years' experience as a Nurse of which 8 years should be in recognized Medical Institution. OR Certificate of competence as a Nurse recognized by the Sri Lanka Medical Council and 12 years' experience as a Nurse and possessing post primary qualifications in any aspects of nursing.",
+    "age": "not less than 18 years and not more than 45 years",
+    "salary": "Rs. 71,365- 20x1,190; 1x1,190 - 96,355 p.m. U-MN 4 (II)",
+    "req": {
+     "level": "unknown",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Visit the University website (https://www.pdn.ac.lk/Vacancies) to fill out the Google Form and send a hard copy of the generated PDF document with the signature of the candidate along with certified copies of relevant certificates under registered post to the Deputy Registrar, Non-Academic Establishments Division, University of Peradeniya, Peradeniya, Sri Lanka on or before 08/01/2027.",
+  "notes": "University reserves the right to shortlist applications and summon candidates for interview. Government, Corporation, and statutory board employees should forward applications through respective Heads of Institutions. Selected candidates will contribute to Universities Provident Fund and Universities Pension scheme."
+ }
+}

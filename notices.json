@@ -1,7 +1,106 @@
 {
- "updated": "2026-12-22T04:25:02Z",
+ "updated": "2026-12-22T11:59:46Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "9031fa3c6408",
+   "cat": "g",
+   "title": "Lecturer, Senior Lecturer, Professor",
+   "org": "University of Peradeniya",
+   "date": "2026-12-22",
+   "closing": "2027-01-19",
+   "url": "https://www.gazette.lk/2026/12/lecturer-senior-lecturer-professor-university-of-peradeniya-vacancies-2026.html",
+   "firstSeen": "2026-12-22T11:59:46Z",
+   "modified": "2026-12-22T16:59:35"
+  },
+  {
+   "id": "21e8f669c29c",
+   "cat": "g",
+   "title": "System Engineer, Programmer, Systems Analyst, Instructor",
+   "org": "University of Peradeniya",
+   "date": "2026-12-22",
+   "closing": "2027-01-19",
+   "url": "https://www.gazette.lk/2026/12/system-engineer-programmer-systems-analyst-instructor-university-of-peradeniya-vacancies-2026.html",
+   "firstSeen": "2026-12-22T11:59:46Z",
+   "modified": "2026-12-22T16:51:22"
+  },
+  {
+   "id": "f811c2b151bc",
+   "cat": "g",
+   "title": "Nurse, Matron",
+   "org": "University of Peradeniya",
+   "date": "2026-12-22",
+   "closing": "2027-01-08",
+   "url": "https://www.gazette.lk/2026/12/nurse-matron-university-of-peradeniya-vacancies-2026.html",
+   "firstSeen": "2026-12-22T11:59:46Z",
+   "modified": "2026-12-22T16:37:50"
+  },
+  {
+   "id": "5114905c4141",
+   "cat": "g",
+   "title": "Instructor (English Language)",
+   "org": "University College Anuradhapura",
+   "date": "2026-12-22",
+   "closing": "2027-01-20",
+   "url": "https://www.gazette.lk/2026/12/instructor-english-language-university-college-anuradhapura-vacancies-2026.html",
+   "firstSeen": "2026-12-22T11:59:46Z",
+   "modified": "2026-12-22T15:54:41"
+  },
+  {
+   "id": "2e35a1f2585e",
+   "cat": "g",
+   "title": "Instructor (Information Technology)",
+   "org": "University College Anuradhapura",
+   "date": "2026-12-22",
+   "closing": "2027-01-20",
+   "url": "https://www.gazette.lk/2026/12/instructor-information-technology-university-college-anuradhapura-vacancies-2026.html",
+   "firstSeen": "2026-12-22T11:59:46Z",
+   "modified": "2026-12-22T15:51:47"
+  },
+  {
+   "id": "5faa228bc0a3",
+   "cat": "g",
+   "title": "Mahopadyaya (Vice-Chancellor)",
+   "org": "Bhiksu University of Sri Lanka",
+   "date": "2026-12-22",
+   "closing": "2027-01-20",
+   "url": "https://www.gazette.lk/2026/12/mahopadyaya-vice-chancellor-bhiksu-university-of-sri-lanka-vacancies-2026.html",
+   "firstSeen": "2026-12-22T11:59:46Z",
+   "modified": "2026-12-22T15:38:52"
+  },
+  {
+   "id": "f123dff41cb6",
+   "cat": "p",
+   "title": "Biomedical Engineer, Resident Consultant Anaesthesiologist, Resident Consultant General Surgeon",
+   "org": "Nawaloka Hospitals PLC Job",
+   "date": "2026-12-22",
+   "closing": "2026-12-25",
+   "url": "https://www.gazette.lk/2026/12/biomedical-engineer-resident-consultant-anaesthesiologist-resident-consultant-general-surgeon-nawaloka-hospitals-plc-job-vacancies-2026.html",
+   "firstSeen": "2026-12-22T11:59:46Z",
+   "modified": "2026-12-22T15:14:04"
+  },
+  {
+   "id": "64787ef25d2c",
+   "cat": "g",
+   "title": "National Project Coordinator / Project Director",
+   "org": "Ministry of Environment",
+   "date": "2026-12-22",
+   "closing": "2027-01-07",
+   "url": "https://www.gazette.lk/2026/12/national-project-coordinator-project-director-ministry-of-environment-vacancies-2026.html",
+   "firstSeen": "2026-12-22T11:59:46Z",
+   "modified": "2026-12-22T15:03:35"
+  },
+  {
+   "id": "d022b8f5cdfe",
+   "cat": "g",
+   "title": "Management Assistant, Driver, Quantity Surveyor, Field Assistant, Legal Officer, Internal Auditor, Engineer, Programmer, Architect, Finance Assistant & More UDA Vacancies 2026",
+   "org": null,
+   "date": "2026-12-22",
+   "closing": "2026-12-30",
+   "url": "https://www.gazette.lk/2026/12/management-assistant-driver-quantity-surveyor-field-assistant-legal-officer-internal-auditor-engineer-programmer-architect-finance-assistant-more-uda-vacancies-2026.html",
+   "firstSeen": "2026-12-22T11:59:46Z",
+   "modified": "2026-12-22T14:34:34"
+  },
   {
    "id": "ca200582c81f",
    "cat": "u",
@@ -12,7 +111,7 @@
    "url": "https://www.gazette.lk/2026/12/www-doenets-lk-2026-a-l-results.html",
    "firstSeen": "2026-12-22T04:25:02Z",
    "modified": "2026-12-22T08:07:40",
-   "ctry": 1
+   "ctry": 2
   },
   {
    "id": "a4bf77f2636f",
@@ -24,7 +123,7 @@
    "url": "https://www.gazette.lk/2026/12/www-results-exams-gov-lk-2026-a-l-results.html",
    "firstSeen": "2026-12-22T04:25:02Z",
    "modified": "2026-12-22T08:02:47",
-   "ctry": 1
+   "ctry": 2
   },
   {
    "id": "8e483724baaf",

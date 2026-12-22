@@ -1,0 +1,157 @@
+{
+ "v": 2,
+ "modified": "2026-12-05T14:32:56",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Management-Assistant-Driver-Office-Aide-Mechanic-Sales-Officer-Pump-Operator-Assistant-Store-Keeper-Saltern-Officer-NSL-E.pdf",
+ "summary": {
+  "about": "National Salt Limited ආ, National Salt Limited ආයතනයේ පුරප්පාඩු සඳහා අයදුම්පත් කැඳවා ඇත.",
+  "posts": [
+   {
+    "title": "Saltern Officer",
+    "qualifications": "ජාතික වෘත්තීය අධ්‍යාපන කොමිෂන් සභාව විසින් පිළිගත් ආයතනයකින් NVQ මට්ටම 5 හෝ ඊට වැඩි වෘත්තීය ප්‍රවීණතා සහතිකයක් ලබා තිබීම.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ 45 ට නොවැඩි විය යුතුය.",
+    "salary": "MA 2-1-2025 - (රු. 50,540 - 10 x 540 - 7 x 630 - 4 x 890 - 20 x 1,190 - 87,710)",
+    "req": {
+     "level": "other",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Sales Officer",
+    "qualifications": "ව්‍යාපාර පරිපාලනය, අලෙවිකරණය හෝ ආශ්‍රිත ක්ෂේත්‍රයක ඩිප්ලෝමා මට්ටමේ අධ්‍යාපන සුදුසුකමක් (NVQ 05 ට නොඅඩු).",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ 45 ට නොවැඩි විය යුතුය.",
+    "salary": "රු. 50,540 /-, ජීවන වියදම් දීමනාව රු. 17,800 /-",
+    "req": {
+     "level": "other",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Management Assistant",
+    "qualifications": "G.C.E. (O/L) විභාගයෙන් සිංහල/දෙමළ, ඉංග්‍රීසි සහ ගණිතය ඇතුළුව විෂයයන් 6ක් සම්භව්‍ය කරගැනීම සහ O/L සම්භව්‍ය කිරීම, G.C.E. (A/L) විභාගයෙන් විෂයයන් 3ක් සමත්වීම.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ 45 ට නොවැඩි විය යුතුය.",
+    "salary": "MA 1-1 - 2025: රු. 46,220 - 10 x 540 - 7 x 630 - 4 x 890 - 20 x 1,190 - 83,390",
+    "req": {
+     "level": "al",
+     "ol_passes": 6,
+     "ol_credits": 4,
+     "maths": "C",
+     "english": "C",
+     "al_passes": 3,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Mechanic",
+    "qualifications": "ජාතික වෘත්තීය අධ්‍යාපන මට්ටම 04 (NVQ Level 04) ප්‍රවීණතා සහතිකයක් ලබා තිබීම.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ 45 ට නොවැඩි විය යුතුය.",
+    "salary": "PL - 3 - 2025: රු. 43,280 - 10 x 490 - 10 x 540 - 10 x 590 - 12 x 630 - 67,040",
+    "req": {
+     "level": "other",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Driver",
+    "qualifications": "G.C.E. (O/L) විභාගයෙන් විෂයයන් 6ක් සමත් වීම (සම්පත් අවම වශයෙන් දෙකක් සමඟින්) සහ මෝටර් රථ ප්‍රවාහන කොමසාරිස් ජෙනරාල් විසින් නිකුත් කරන ලද බර වාහන රියදුරු බලපත්‍රයක් තිබීම.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ 45 ට නොවැඩි විය යුතුය.",
+    "salary": "රු. 43,280 /-, ජීවන වියදම් දීමනාව රු. 17,800 /-",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 2,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Assistant Mechanic",
+    "qualifications": "ජාතික වෘත්තීය අධ්‍යාපන මට්ටම 02 (NVQ Level 2) ප්‍රවීණතා සහතිකයක් ලබා තිබීම.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ 45 ට නොවැඩි විය යුතුය.",
+    "salary": "PL 2 - 2025: රු. 42,300 - 10 x 490 - 10 x 540 - 10 x 590 - 12 x 630 - 66,060",
+    "req": {
+     "level": "other",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Pump Operator",
+    "qualifications": "මෝටර් කාර්මික / මෝටර් රථ කාර්මික හෝ පොම්ප ක්‍රියාකරුගේ කාර්යයට අදාළ වෙනත් සුදුසු ක්ෂේත්‍රයක ජාතික වෘත්තීය අධ්‍යාපන මට්ටම 2 (NVQ Level 2) ප්‍රවීණතා සහතිකයක් ලබා තිබීම.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ 45 ට නොවැඩි විය යුතුය.",
+    "salary": "PL 2 - 2025: රු. 42,300 - 10 x 490 - 10 x 540 - 10 x 590 - 12 x 630 - 66,060",
+    "req": {
+     "level": "other",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Assistant Store Keeper",
+    "qualifications": "ජාතික වෘත්තීය අධ්‍යාපන මට්ටම 2 (NVQ Level 2) ප්‍රවීණතා සහතිකයක් ලබා තිබීම.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ 45 ට නොවැඩි විය යුතුය.",
+    "salary": "PL 2 - 2025: රු. 42,300 - 10 x 490 - 10 x 540 - 10 x 590 - 12 x 630 - 66,060",
+    "req": {
+     "level": "other",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Office Aide",
+    "qualifications": "G.C.E. (O/L) විභාගයට පෙනී සිට ඇති අතර සිංහල/දෙමළ සහ ඉංග්‍රීසි විෂයයන් සමත් වී තිබිය යුතුය.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ 45 ට නොවැඩි විය යුතුය.",
+    "salary": "PL - 1 - 2025: රු. 40,500 - 10 x 450 - 10 x 490 - 7 x 540 - 15 x 590 - 62,530",
+    "req": {
+     "level": "ol",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "S",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "අයදුම්කරුගේ විස්තර (CV) සහ සහතිකපත්වල පිටපත් සමඟ ලියාපදිංචි තැපෑලෙන් 2022.12.22 දිනට පෙර හෝ එදිනට සාමාන්‍යාධිකාරී, ජාතික ලුණු සමාගම, අංක 561/3, එල්විටිගල මාවත, කොළඹ-05 යන ලිපිනයට යොමු කළ යුතුය. කවරයේ වම්පස ඉහළ කෙළවරේ තනතුරේ නම සඳھන් කළ යුතුය.",
+  "notes": ""
+ }
+}

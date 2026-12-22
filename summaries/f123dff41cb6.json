@@ -1,0 +1,61 @@
+{
+ "v": 2,
+ "modified": "2026-12-22T15:14:04",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Biomedical-Engineer-Resident-Consultant-Anaesthesiologist-Resident-Consultant-General-Surgeon-Nawaloka-Hospitals-2.pdf",
+ "summary": {
+  "about": "Nawaloka Hospitals PLC Colombo is looking for qualified professionals for Resident Consultant Anaesthesiologist, Resident Consultant General Surgeon, and Biomedical Engineer - Department Lead positions.",
+  "posts": [
+   {
+    "title": "RESIDENT CONSULTANT ANAESTHESIOLOGIST (Full-Time)",
+    "qualifications": "Consultant/Specialist with Board Certification from the Postgraduate Institute of Medicine (PGIM), Sri Lanka, or an equivalent specialist qualification, registrable with the Sri Lanka Medical Council (SLMC)",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "RESIDENT CONSULTANT GENERAL SURGEON (Full-Time)",
+    "qualifications": "Consultant/Specialist with Board Certification from the Postgraduate Institute of Medicine (PGIM), Sri Lanka, or an equivalent specialist qualification registrable with the Sri Lanka Medical Council (SLMC)",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "BIOMEDICAL ENGINEER - DEPARTMENT LEAD (Full-Time)",
+    "qualifications": "Bachelor's degree in Biomedical Engineering or a related engineering discipline, with 5 years of hands-on hospital medical equipment experience and strong diagnostic and documentation skills.",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Submit your complete Curriculum Vitae via email to dgmnh@sltnet.lk (stating the position applied for in the subject line) or scan the QR code to apply online, within 7 days of this advertisement (on or before 25th December 2026).",
+  "notes": "Nawaloka Hospitals PLC Colombo, 23, Deshamanya H. K. Dharmadasa Mawatha, Colombo 02."
+ }
+}
