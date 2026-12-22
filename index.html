@@ -264,6 +264,8 @@ const subList=(stream,g)=>{if(!stream)return"";const full=Object.keys(g).length>
 function fits(r,q){
  if(q.level==="degree")return r.level==="degree";
  if(!(r.level==="none"||r.level==="ol"||(r.level==="al"&&q.level==="al")))return false;
+ /* A/L filter asks only for O/L English; filters saved before that have no value, so skip it */
+ if(q.level==="al"&&q.english!==undefined&&r.english&&(RANK[q.english]||0)<(r.english==="C"?3:2))return false;
  if(q.level==="ol"){
   if((r.ol_passes||0)>q.passes||(r.ol_credits||0)>q.credits)return false;
   const need=(g,have)=>!g||(RANK[have]||0)>=(g==="C"?3:2);
@@ -275,7 +277,7 @@ function judge(n,q){
  const m=(QI[n.id]||[]).filter(r=>fits(r,q));if(!m.length)return null;
  const stream=r=>q.level!=="al"||!r.al_stream||/any/i.test(r.al_stream)||r.al_stream.toLowerCase().includes(q.stream.toLowerCase())||(q.stream==="Physical Science"&&/math/i.test(r.al_stream));
  const sure=m.filter(r=>!r.other&&stream(r));
- const ol=q.level==="al"&&(sure.length?sure:m).some(r=>r.ol_passes||r.ol_credits||r.maths||r.english);
+ const ol=q.level==="al"&&(sure.length?sure:m).some(r=>r.ol_passes||r.ol_credits||r.maths||(r.english&&q.english===undefined));
  return{ok:sure.length>0,ol,posts:(sure.length?sure:m).map(r=>r.t).filter(Boolean)};
 }
 function matchCard(n,j){
@@ -308,7 +310,7 @@ function filterPanel(level){
  let h=`<button class="close" data-fx aria-label="Close">×</button><h3>My qualifications</h3><div style="display:flex;gap:8px;margin-top:10px">${[["al","A/L"],["degree","Degree"]].map(a=>`<button class="fbtn${a[0]===level?" sel":""}" data-lv="${a[0]}">${a[1]}</button>`).join("")}</div>`;
  if(level==="al"){
   const st=AL_SUBS[q.stream]?q.stream:"";
-  h+=`<div style="margin-top:12px">`+sel("qs","Stream",[["","Select stream"],...Object.keys(AL_SUBS).map(x=>[x,STREAM_NAME[x]||x])],st)+`</div><div id="qsubs">${subList(st,q.grades||{})}</div>`;
+  h+=`<div style="margin-top:12px">`+sel("qs","Stream",[["","Select stream"],...Object.keys(AL_SUBS).map(x=>[x,STREAM_NAME[x]||x])],st)+`</div><div id="qsubs">${subList(st,q.grades||{})}</div>`+sel("qe","O/L English",[["","Not passed"],["A","A"],["B","B"],["C","C"],["S","S"]],q.english||"");
  }
  h+=`<p id="qerr" style="color:var(--danger);font-size:13px;margin-top:8px"></p><div class="stack"><button class="btn" data-apply="${level}">Show matches</button>${q.level?`<button class="btn alt" data-clear>Delete my results</button>`:""}</div>`;
  $("#fpane").innerHTML=h;$("#filtp").classList.add("on");
@@ -331,7 +333,7 @@ document.addEventListener("click",e=>{
   if(level==="al"){
    const grades=Object.fromEntries([...document.querySelectorAll("#qsubs [data-sub]")].filter(x=>x.value).map(x=>[x.dataset.sub,x.value]));
    const subjects=Object.keys(grades);
-   Object.assign(q,{stream:v("qs"),subjects,grades,al:subjects.length});
+   Object.assign(q,{stream:v("qs"),subjects,grades,al:subjects.length,english:v("qe")});
    if(!q.stream){$("#qerr").textContent="Select your A/L stream.";return}
    if(!q.al){$("#qerr").textContent="Choose a result for at least one subject.";return}
   }
