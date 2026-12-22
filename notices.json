@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-21T23:50:33Z",
+ "updated": "2026-12-22T04:25:02Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "ca200582c81f",
+   "cat": "u",
+   "title": "www doenets lk 2026 A/L Results",
+   "org": null,
+   "date": "2026-12-22",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/www-doenets-lk-2026-a-l-results.html",
+   "firstSeen": "2026-12-22T04:25:02Z",
+   "modified": "2026-12-22T08:07:40",
+   "ctry": 1
+  },
+  {
+   "id": "a4bf77f2636f",
+   "cat": "u",
+   "title": "www results exams gov lk 2026 A/L Results",
+   "org": null,
+   "date": "2026-12-22",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/www-results-exams-gov-lk-2026-a-l-results.html",
+   "firstSeen": "2026-12-22T04:25:02Z",
+   "modified": "2026-12-22T08:02:47",
+   "ctry": 1
+  },
   {
    "id": "8e483724baaf",
    "cat": "g",
@@ -166,9 +190,9 @@
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/2026-a-l-results-release-date-gce-advanced-level-results.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-21T21:36:33",
+   "modified": "2026-12-22T07:42:37",
    "ctry": 4,
-   "updatedAt": "2026-12-21T17:21:41Z"
+   "updatedAt": "2026-12-22T04:25:02Z"
   },
   {
    "id": "b00d8c503aba",
@@ -179,9 +203,9 @@
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/gce-a-l-results-2026-doenets-lk-department-of-education-sri-lanka.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-21T21:41:44",
+   "modified": "2026-12-22T07:42:25",
    "ctry": 4,
-   "updatedAt": "2026-12-21T17:21:41Z"
+   "updatedAt": "2026-12-22T04:25:02Z"
   },
   {
    "id": "8488e30d8dc3",

@@ -1,24 +1,45 @@
 {
+ "v": 2,
  "modified": "2026-12-20T12:20:33",
  "model": "gemini-flash-lite-latest",
  "pdf": "https://www.gazette.lk/dl/2026/12/Design-Draughtsman-Mechanical-Superintendent-DOGF-E.pdf",
  "summary": {
-  "about": "Ministry of Housing, Construction and Water Supply - Department of Government Factory 2026 සඳහා පρόවර්තිතා සහ අනෙකුත් තනතුරු සඳහා විවෘත තරග විභාගය මගින් බඳවා ගැනීම් සිදු කරයි.",
+  "about": "Department of Government Factory හි Supervisory Management Assistant - Technological Services Category හි තනතුරු සඳහා ශ්‍රී ලාංකික පුරවැසියන්ගෙන් අයැදුම්පත් කැඳවනු ලැබේ.",
   "posts": [
    {
     "title": "Mechanical Superintendent",
-    "qualifications": "G.C.E. A/L and G.C.E. O/L qualifications along with recognized professional qualifications such as National Technical Diploma, National Diploma in Engineering Sciences, NVQ Level 6, etc.",
-    "age": "Minimum 18 years, Maximum 30 years",
-    "salary": "MN 3 – 2025 (Rs. 52,250 – 10 × 800 – 11 × 1,190 – 10 × 1,320 – 10 × 1,350 – Rs. 100,040)"
+    "qualifications": "G.C.E. A/L in Science/Mathematics stream with 3 subjects (including Pure/Applied/Combined Maths and Physics) AND G.C.E. O/L in 6 subjects with credit passes for Sinhala/Tamil/English, Science, Maths and one other subject, plus a recognized professional qualification like National Technical Diploma, NDES, etc.",
+    "age": "Minimum 18 years, Maximum 30 years (born between 04.12.1996 and 04.12.2008)",
+    "salary": "MN 3 – 2025 (Rs. 52,250 – 10 × 800 – 11 × 1,190 – 10 × 1,320 – 10 × 1,350 – Rs. 100,040)",
+    "req": {
+     "level": "al",
+     "ol_passes": 6,
+     "ol_credits": 1,
+     "maths": "S",
+     "english": "S",
+     "al_passes": 3,
+     "al_stream": "Science/Mathematics",
+     "other": true
+    }
    },
    {
     "title": "Design Draughtsman",
-    "qualifications": "G.C.E. A/L and G.C.E. O/L qualifications along with recognized professional qualifications such as National Technical Diploma, National Diploma in Engineering Sciences, NVQ Level 6, etc.",
-    "age": "Minimum 18 years, Maximum 30 years",
-    "salary": "MN 3 – 2025 (Rs. 52,250 – 10 × 800 – 11 × 1,190 – 10 × 1,320 – 10 × 1,350 – Rs. 100,040)"
+    "qualifications": "G.C.E. A/L in Science/Mathematics stream with 3 subjects (including Pure/Applied/Combined Maths and Physics) AND G.C.E. O/L in 6 subjects with credit passes for Sinhala/Tamil/English, Science, Maths and one other subject, plus a recognized professional qualification like National Technical Diploma, NDES, etc.",
+    "age": "Minimum 18 years, Maximum 30 years (born between 04.12.1996 and 04.12.2008)",
+    "salary": "MN 3 – 2025 (Rs. 52,250 – 10 × 800 – 11 × 1,190 – 10 × 1,320 – 10 × 1,350 – Rs. 100,040)",
+    "req": {
+     "level": "al",
+     "ol_passes": 6,
+     "ol_credits": 1,
+     "maths": "S",
+     "english": "S",
+     "al_passes": 3,
+     "al_stream": "Science/Mathematics",
+     "other": true
+    }
    }
   ],
-  "how_to_apply": "Applications must be submitted online through the Department of Examinations website www.doenets.lk under 'Our Services' -> 'Online Applications – Recruitment Exams / E.B. Exams' from 04th of December 2026 at 9.00 a.m. to 01st of January 2027 at 9.00 p.m. Examination fee is Rs. 600.",
-  "notes": "විභාග ගාස්තුව රු. 600 කි. මාර්ගගත ක්‍රම මඟින් පමණක් ගෙවීම් කළ යුතුය."
+  "how_to_apply": "Department of Examinations website (www.doenets.lk) හරහා online මඟින් පමණක් ඉංග්‍රීසි භාෂාවෙන් අයැදුම් කරන්න. විභාග ගාස්තුව රු. 600 කි.",
+  "notes": "අයැදුම්පත් 2026.12.04 දින උදේ 9.00 සිට 2027.01.01 දින රාත්‍රී 9.00 දක්වා ඉදිරිපත් කළ හැකිය."
  }
 }

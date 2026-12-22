@@ -1,18 +1,29 @@
 {
+ "v": 2,
  "modified": "2026-12-20T14:07:21",
  "model": "gemini-flash-lite-latest",
  "pdf": "https://www.gazette.lk/dl/2026/12/Assistant-Manager-HRIS-CBSL.pdf",
  "summary": {
-  "about": "Central Bank of Sri Lanka (CBSL) invites applications for the Assistant Manager - Human Resource Information Systems (HRIS) position on a contract basis in the Human Resources Department.",
+  "about": "ශ්‍රී ලංකා මහ බැංකුව (Central Bank of Sri Lanka) Human Resources Department හි ASSISTANT MANAGER – HUMAN RESOURCE INFORMATION SYSTEMS (HRIS) තනතුර සඳහා කොන්ත්‍රාත් පදනම මත සුදුසුකම් ලත් අයදුම්කරුවන් කැඳවයි.",
   "posts": [
    {
-    "title": "ASSISTANT MANAGER – HUMAN RESOURCE INFORMATION SYSTEMS (HRIS)",
-    "qualifications": "A Bachelor's degree (minimum 03 years) in Human Resource Management, Business Administration, Data Analytics, Statistics, Management Information Systems, Information Technology, Artificial Intelligence, or a related discipline. Minimum of 8 years of experience in Human Resource management, HRIS implementation, HR analytics, MIS, workforce analytics, or performance reporting (with 3 years of experience in a management position).",
-    "age": "Not more than forty (40) years as at 03.01.2027.",
-    "salary": "Negotiable with contributions to Employees' Provident Fund (EPF), Employees' Trust Fund (ETF) and medical benefits."
+    "title": "ASSISTANT MANAGER – HUMAN RESOURCE INFORMATION SYSTEMS (HRIS) (ON CONTRACT)",
+    "qualifications": "Human Resource Management, Business Administration, Data Analytics, Statistics, Management Information Systems, Information Technology, Artificial Intelligence හෝ අදාළ විෂය ක්ෂේත්‍රයකින් උපාධියක් (Bachelor's degree - අවම වශයෙන් වර්ෂ 03ක්) සහ HR Management, HRIS implementation, HR analytics, MIS, workforce analytics හෝ performance reporting අංශයෙන් අවම වශයෙන් වර්ෂ 8ක පළපුරුද්ද (කළමනාකරණ තනතුරක වර්ෂ 3ක පළපුරුද්දක් සමඟ).",
+    "age": "2027.01.01 වන විට වයස අවුරුදු 40ට වැඩි නොවිය යුතුය.",
+    "salary": "සාකච්ඡා කරගත හැක (EPF, ETF සහ වෛද්‍ය ප්‍රතිලාභ සමඟ).",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
    }
   ],
-  "how_to_apply": "Submit applications only through the following link on or before 03.01.2027: https://www.cbsl.gov.lk/en/careers",
-  "notes": "On contract basis for a period not more than three (03) years. Officers recruited on contract basis will not be absorbed into the permanent cadre of CBSL."
+  "how_to_apply": "අයදුම්පත් https://www.cbsl.gov.lk/en/careers හරහා පමණක් 2027.01.01 දිනට හෝ එදිනට පෙර ඉදිරිපත් කළ යුතුය.",
+  "notes": "මෙම පත්වීම වර්ෂ 03කට නොවැඩි කාලයක් සඳහා කොන්ත්‍රාත් පදනම මත වන අතර, ස්ථිර සේවයට අන්තර්ග්‍රහණය කරනු නොලැබේ."
  }
 }

@@ -1,0 +1,42 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Results",
+   "text": "www.results.exams.gov.lk A/L Exam results",
+   "links": []
+  },
+  {
+   "label": "Year",
+   "text": "2026",
+   "links": []
+  },
+  {
+   "label": "Exam",
+   "text": "",
+   "links": [
+    {
+     "text": "A/L exam results",
+     "url": "https://www.gazette.lk/government-exam-results/a-l-eaxm-result"
+    }
+   ]
+  },
+  {
+   "label": "View results",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "http://www.results.exams.gov.lk"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "www.results.exams.gov.lk",
+   "links": []
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-22T08:02:47"
+}
