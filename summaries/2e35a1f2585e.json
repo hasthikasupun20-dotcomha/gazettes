@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-22T15:51:47",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Instructor-IT-UCA.pdf",
+ "summary": {
+  "about": "අනුරාධපුර විශ්වවිද්‍යාල විද්‍යාලයේ Instructor (Information Technology) ධුරය සඳහා ශ්‍රී ලංකා පුරවැසියන්ගෙන් අයැදුම්පත් කැඳවයි.",
+  "posts": [
+   {
+    "title": "Instructor (Information Technology)",
+    "qualifications": "1. A Degree in a field relevant to Information Technology. OR 2. Not below National Vocational Qualifications Level 06 and five (05) years’ experience in the relevant field in a Government Department, Corporation or recognized mercantile establishment.",
+    "age": "Age should be not less than 22 years and not more than 45 years",
+    "salary": "U – AS 1 – 2025",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "සම්පූර්ණ කරන ලද අයැදුම්පත් ශාස්ත්‍රීය හා වෘත්තීය සුදුසුකම්වල ඡායාපිටපත් සමඟ ලියාපදිංචි තැපෑලෙන් 'Director/CEO, University College of Anuradhapura, No. 328, Vidyala Mawatha, Anuradhapura' යන ලිපිනයට 2027 ජනවාරි 20 දිනට හෝ එදිනට පෙර ලැබෙන සේ එවිය යුතුය.",
+  "notes": "අයැදුම්පත යවන කවරයේ වම් ਪਾਸේ ඉහළ කෙළවරේ අදාළ තනතුර පැහැදිලිව සඳහන් කළ යුතුය. සම්පූර්ණ නොකළ අයැදුම්පත් ප්‍රතික්ෂේප කෙරේ."
+ }
+}

@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-22T11:59:46Z",
+ "updated": "2026-12-22T19:08:14Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "ca6651b2c363",
+   "cat": "g",
+   "title": "Driver, Fitter, Laboratory Attendant",
+   "org": "Industrial Technology Institute",
+   "date": "2026-12-22",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/driver-fitter-laboratory-attendant-industrial-technology-institute-vacancies-2026.html",
+   "firstSeen": "2026-12-22T19:08:14Z",
+   "modified": "2026-12-22T18:17:38"
+  },
+  {
+   "id": "3ed22f6afed8",
+   "cat": "g",
+   "title": "Computer System Engineer, Senior Computer System Engineer, Senior Computer System Administrator, Accounts Officer",
+   "org": "Industrial Technology Institute",
+   "date": "2026-12-22",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/computer-system-engineer-senior-computer-system-engineer-senior-computer-system-administrator-accounts-officer-industrial-technology-institute-vacancies-2026.html",
+   "firstSeen": "2026-12-22T19:08:14Z",
+   "modified": "2026-12-22T18:10:31"
+  },
+  {
+   "id": "dabcbb0cfa67",
+   "cat": "g",
+   "title": "IT Specialist",
+   "org": "Ministry of Finance, Planning and Economic Development",
+   "date": "2026-12-22",
+   "closing": "2027-01-08",
+   "url": "https://www.gazette.lk/2026/12/it-specialist-ministry-of-finance-planning-and-economic-development-vacancies-2026.html",
+   "firstSeen": "2026-12-22T19:08:14Z",
+   "modified": "2026-12-22T17:45:49"
+  },
   {
    "id": "9031fa3c6408",
    "cat": "g",
@@ -111,7 +144,7 @@
    "url": "https://www.gazette.lk/2026/12/www-doenets-lk-2026-a-l-results.html",
    "firstSeen": "2026-12-22T04:25:02Z",
    "modified": "2026-12-22T08:07:40",
-   "ctry": 2
+   "ctry": 3
   },
   {
    "id": "a4bf77f2636f",
@@ -123,7 +156,7 @@
    "url": "https://www.gazette.lk/2026/12/www-results-exams-gov-lk-2026-a-l-results.html",
    "firstSeen": "2026-12-22T04:25:02Z",
    "modified": "2026-12-22T08:02:47",
-   "ctry": 2
+   "ctry": 3
   },
   {
    "id": "8e483724baaf",
