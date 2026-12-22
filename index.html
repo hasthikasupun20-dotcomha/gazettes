@@ -239,10 +239,22 @@ const pushBox=()=>{const k=S.pstat||(("Notification" in window)?null:"nosup");co
  return `<div class="set" style="padding:12px 14px"><button class="btn" data-push style="display:block;width:100%" ${on||k==="busy"?"disabled":""}>${t(k==="busy"?"pushBusy":on?"pushOk":"pushOn")}</button>${on?`<button class="btn" data-pushoff style="display:block;width:100%;margin-top:12px;background:var(--card);color:var(--txt);border:1px solid var(--line);box-shadow:none">${t("pushOff")}</button>`:""}${m?`<p class="note" style="margin:10px 0 0">${t(m)}</p>`:""}</div>`};
 const sortBar=()=>`<div class="sort">${[["close","sClose"],["new","sNew"]].map(a=>`<button data-sort="${a[0]}" aria-pressed="${S.sort===a[0]}">${t(a[1])}</button>`).join("")}</div>`;
 
+/* "Applied" marks: keeps title, link and date so the record stays after a notice leaves the list */
+const APL={en:["Mark as applied","Applied","My applications","Remove"],si:["Apply කළා කියලා ලකුණු කරන්න","Apply කළා","මම Apply කළ ඒවා","අයින් කරන්න"],ta:["விண்ணப்பித்ததாகக் குறி","விண்ணப்பித்தது","என் விண்ணப்பங்கள்","நீக்கு"]};
+const ap=i=>(APL[S.lang]||APL.en)[i];
+const applied=()=>store.get("applied",{});
+function toggleApplied(id){
+ const a=applied(),n=N.find(x=>x.id===id);
+ if(a[id])delete a[id];else if(n)a[id]={title:n.title,url:n.url,on:new Date(Date.now()+198e5).toISOString()};
+ store.set("applied",a);
+}
+const appliedList=()=>{const a=Object.entries(applied()).sort((x,y)=>y[1].on.localeCompare(x[1].on));
+ return a.length?`<h3 style="margin-top:18px">${ap(2)} (${a.length})</h3>`+a.map(([id,x])=>`<article class="card"><h3>${esc(x.title)}</h3><div class="meta"><span>✓ ${ap(1)}: ${fmt(x.on.slice(0,10))}</span></div><div class="row"><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${t("open")}</a><button class="save" data-apl="${id}">${ap(3)}</button></div></article>`).join(""):""};
+
 function card(n){
  const sv=S.saved.includes(n.id);
  return `<article class="card" style="--c:${CAT[n.cat].v}"><h3>${esc(n.title)}</h3>${n.org?`<div class="org">${esc(n.org)}</div>`:""}
- <div class="meta"><span class="cat">${t(n.cat)}</span><span>${t("pub")}: ${fmt(n.date)}</span>${n.closing?`<span>${t("close")}: ${fmt(n.closing)}</span>${cdTag(n)}`:""}${isNew(n)?`<span class="badge">${t("nw")}</span>`:""}</div>
+ <div class="meta"><span class="cat">${t(n.cat)}</span><span>${t("pub")}: ${fmt(n.date)}</span>${n.closing?`<span>${t("close")}: ${fmt(n.closing)}</span>${cdTag(n)}`:""}${isNew(n)?`<span class="badge">${t("nw")}</span>`:""}${applied()[n.id]?`<span class="badge">✓ ${ap(1)}</span>`:""}</div>
  ${bar(n)}<div class="row"><button class="btn" data-open="${n.id}">${t("view")}</button><button class="save" data-save="${n.id}" aria-pressed="${sv}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button></div></article>`;
 }
 function list(arr,msg){return arr.length?arr.map(card).join(""):`<p class="empty">${msg||t("none")}</p>`}
@@ -375,7 +387,7 @@ function sheet(id){
  <dl><dt>${t("org")}</dt><dd>${n.org?esc(n.org):"–"}</dd><dt>${t("pub")}</dt><dd>${fmt(n.date)}</dd><dt>${t("close")}</dt><dd>${n.closing?fmt(n.closing)+" "+cdTag(n)+bar(n):t("closeNA")}</dd><dt>${t("src")}</dt><dd>${esc(n.url.replace("https://",""))}</dd></dl>
  <div id="sum" data-id="${n.id}"></div><div id="det" data-id="${n.id}"></div>
  <div class="stack"><a class="btn" href="${esc(n.url)}" target="_blank" rel="noopener">${t("open")}</a>
- <button class="btn alt" data-save="${n.id}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button><button class="btn alt" data-share="${n.id}">${t("share")}</button></div>`;
+ <button class="btn alt" data-save="${n.id}">${sv?"★ "+t("unsave"):"☆ "+t("save")}</button><button class="btn alt" data-apl="${n.id}" aria-pressed="${!!applied()[n.id]}">${applied()[n.id]?"✓ "+ap(1):ap(0)}</button><button class="btn alt" data-share="${n.id}">${t("share")}</button></div>`;
  $("#sheet").classList.add("on");$("#pane").scrollTop=0;loadDet(n);loadSum(n);
 }
 /* Sinhala summary written by scripts/add_summary.py (AI, so it can be wrong) */
@@ -449,10 +461,10 @@ function renderBell(){
  $("#npane").innerHTML=`<button class="close" data-nclose aria-label="Close">\u00d7</button><h3>\uD83D\uDD14 ${t("notifs")}</h3>`+(U.length?`<button class="mini" data-nall>${t("markAll")}</button>`:"")+(U.length?"":`<p class="empty">${t("nonew")}</p>`)+sec("secNew",U.slice(0,30),true)
 }
 function renderSaved(){const L=savedList().sort(byClose);
- $("#spane").innerHTML=`<button class="close" data-fclose aria-label="Close">\u00d7</button><h3>\u2605 ${t("saved")}</h3>`+(L.length?L.map(n=>`<div class="srow${rk(n)===2?" done":""}" style="--c:${CAT[n.cat].v}" data-open="${n.id}"><div class="tx"><div class="t">${esc(n.title)}</div><div class="o">${esc(n.org||"")}</div>${n.closing?`<div>${cdTag(n)}</div>`:""}</div><button class="unsave" data-unsave="${n.id}" aria-label="${t("unsave")}">\u2605</button></div>`).join(""):`<p class="empty">${t("nosaved")}</p>`)}
+ $("#spane").innerHTML=`<button class="close" data-fclose aria-label="Close">\u00d7</button><h3>\u2605 ${t("saved")}</h3>`+(L.length?L.map(n=>`<div class="srow${rk(n)===2?" done":""}" style="--c:${CAT[n.cat].v}" data-open="${n.id}"><div class="tx"><div class="t">${esc(n.title)}</div><div class="o">${esc(n.org||"")}</div>${n.closing?`<div>${cdTag(n)}</div>`:""}</div><button class="unsave" data-unsave="${n.id}" aria-label="${t("unsave")}">\u2605</button></div>`).join(""):`<p class="empty">${t("nosaved")}</p>`)+appliedList()}
 
 document.addEventListener("click",e=>{
- const b=e.target.closest("[data-tab],[data-open],[data-save],[data-share],[data-close],[data-sort],[data-push],[data-pushoff],[data-fav],[data-fclose],[data-bell],[data-nclose],[data-nopen],[data-nall],[data-unsave]");
+ const b=e.target.closest("[data-tab],[data-open],[data-save],[data-share],[data-close],[data-sort],[data-push],[data-pushoff],[data-fav],[data-fclose],[data-bell],[data-nclose],[data-nopen],[data-nall],[data-unsave],[data-apl]");
  if(e.target.id==="sheet"){$("#sheet").classList.remove("on");return}
  if(e.target.id==="savedp"){$("#savedp").classList.remove("on");return}
   if(e.target.id==="notifp"){$("#notifp").classList.remove("on");return}
@@ -460,6 +472,7 @@ document.addEventListener("click",e=>{
  if(b.dataset.tab){S.tab=b.dataset.tab;S.q="";render();scrollTo(0,0)}
  else if(b.dataset.open)sheet(b.dataset.open);
  else if(b.dataset.save){const open=$("#sheet").classList.contains("on");toggleSave(b.dataset.save);render();if(open)sheet(b.dataset.save)}
+ else if(b.dataset.apl){const open=$("#sheet").classList.contains("on"),sp=$("#savedp").classList.contains("on");toggleApplied(b.dataset.apl);render();if(sp)renderSaved();else if(open)sheet(b.dataset.apl)}
  else if(b.dataset.share){const n=N.find(x=>x.id===b.dataset.share);if(n)shareNotice(n);}
  else if(b.dataset.fav!==undefined){renderSaved();$("#savedp").classList.add("on")}
  else if(b.dataset.fclose!==undefined)$("#savedp").classList.remove("on");
@@ -516,6 +529,19 @@ async function refresh(){
   if(!/^(INPUT|SELECT|TEXTAREA)$/.test((document.activeElement||{}).tagName))render();
  }catch(e){}
 }
+/* New index.html uploaded: reload by itself, but never while a panel is open or the user is typing */
+const page=(url,cache)=>fetch(url,{cache}).then(r=>r.ok?r.text():null).catch(()=>null);
+const mine=page(location.pathname,"force-cache");
+async function selfUpdate(){
+ const a=await mine,b=await page(location.pathname+"?v="+Date.now(),"no-store");
+ if(!a||!b||a===b||!b.trim().endsWith("</html>"))return;
+ if(document.querySelector("#sheet.on,#savedp.on,#notifp.on,#filtp.on")||/^(INPUT|SELECT|TEXTAREA)$/.test((document.activeElement||{}).tagName))return;
+ await page(location.pathname,"reload");
+ location.reload();
+}
+setInterval(()=>{if(!document.hidden)selfUpdate()},300000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)selfUpdate()});
+setTimeout(selfUpdate,3000);
 const stale=ms=>{if(!document.hidden&&Date.now()-lastLoad>ms)refresh()};
 setInterval(()=>stale(290000),60000);
 document.addEventListener("visibilitychange",()=>stale(60000));
