@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-24T20:19:35",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "",
+ "summary": {
+  "about": "The University of Vocational Technology (UNIVOTEC) has called for degree applications for the academic year 2026/2027.",
+  "posts": [
+   {
+    "title": "UNIVOTEC Degree",
+    "qualifications": "",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "Apply Online",
+  "notes": "Closing Date: 29.01.2027. Prospectus 2026/2027 is available to View / Download."
+ }
+}
