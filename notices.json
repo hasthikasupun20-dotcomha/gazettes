@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-24T10:57:57Z",
+ "updated": "2026-12-24T17:38:22Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "e31832409e47",
+   "cat": "c",
+   "title": "UNIVOTEC Degree Application 2027 – UoVT Admission 2026/2027",
+   "org": null,
+   "date": "2026-12-24",
+   "closing": "2027-01-29",
+   "url": "https://www.gazette.lk/2026/12/univotec-degree-application-2027-uovt-admission-2026-2027.html",
+   "firstSeen": "2026-12-24T17:38:22Z",
+   "modified": "2026-12-24T20:19:35"
+  },
+  {
+   "id": "effeb3853240",
+   "cat": "g",
+   "title": "Merry Christmas 2026: 170 Wishes, Messages and Quotes",
+   "org": null,
+   "date": "2026-12-24",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/merry-christmas-2026-170-wishes-messages-and-quotes.html",
+   "firstSeen": "2026-12-24T17:38:22Z",
+   "modified": "2026-12-24T19:49:41",
+   "ctry": 1
+  },
   {
    "id": "ca6651b2c363",
    "cat": "g",

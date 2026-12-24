@@ -1,0 +1,37 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Institute",
+   "text": "The University of Vocational Technology",
+   "links": []
+  },
+  {
+   "label": "Closing Date",
+   "text": "29.01.2027",
+   "links": []
+  },
+  {
+   "label": "Online Application",
+   "text": "",
+   "links": [
+    {
+     "text": "Apply Online",
+     "url": "https://uovt.ac.lk/en/register"
+    }
+   ]
+  },
+  {
+   "label": "Prospectus 2026/2027",
+   "text": "",
+   "links": [
+    {
+     "text": "View / Download",
+     "url": "https://uovt.ac.lk/en/academics/prospectus"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-24T20:19:35"
+}
