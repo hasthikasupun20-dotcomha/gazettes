@@ -1,0 +1,52 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Issued by",
+   "text": "Sri Lanka Governement",
+   "links": []
+  },
+  {
+   "label": "Sinhala Calendar",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/2027%20%28S%29_1793874648.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Tamil Calendar",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/2027%20%28T%29_1793874656.pdf"
+    }
+   ]
+  },
+  {
+   "label": "English Calendar",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/2027%20%28E%29_1793874668.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Government Printing Department",
+   "text": "",
+   "links": [
+    {
+     "text": "Official Website",
+     "url": "https://documents.gov.lk/web/calendars"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-27T08:38:45"
+}

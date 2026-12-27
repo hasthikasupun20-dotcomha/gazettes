@@ -1,7 +1,54 @@
 {
- "updated": "2026-12-27T01:57:42Z",
+ "updated": "2026-12-27T08:37:48Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "747aeed50523",
+   "cat": "g",
+   "title": "Sri Lanka’s A/L Island First Rankers from 2017 to 2026, including top schools, student names and subject streams",
+   "org": null,
+   "date": "2026-12-27",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/sri-lankas-a-l-island-first-rankers-from-2017-to-2026-including-top-schools-student-names-and-subject-streams.html",
+   "firstSeen": "2026-12-27T08:37:48Z",
+   "modified": "2026-12-27T13:11:31",
+   "ctry": 1
+  },
+  {
+   "id": "80fdf9ff522c",
+   "cat": "g",
+   "title": "Happy New Year 2027 Wishes",
+   "org": null,
+   "date": "2026-12-27",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/happy-new-year-2027-wishes.html",
+   "firstSeen": "2026-12-27T08:37:48Z",
+   "modified": "2026-12-27T11:38:10",
+   "ctry": 1
+  },
+  {
+   "id": "802ba16b1892",
+   "cat": "g",
+   "title": "Sri Lanka Government Calendar 2027",
+   "org": null,
+   "date": "2026-12-27",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/sri-lanka-government-calendar-2027.html",
+   "firstSeen": "2026-12-27T08:37:48Z",
+   "modified": "2026-12-27T08:38:45",
+   "ctry": 1
+  },
+  {
+   "id": "d431db0be9b1",
+   "cat": "c",
+   "title": "OUSL Advanced Certificate in Science 2027 – Apply Online",
+   "org": null,
+   "date": "2026-12-27",
+   "closing": "2027-02-02",
+   "url": "https://www.gazette.lk/2026/12/ousl-advanced-certificate-in-science-2027-apply-online.html",
+   "firstSeen": "2026-12-27T08:37:48Z",
+   "modified": "2026-12-27T08:15:40"
+  },
   {
    "id": "e31832409e47",
    "cat": "c",
