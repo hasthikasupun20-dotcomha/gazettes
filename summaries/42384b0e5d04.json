@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "modified": "2026-12-28T20:01:55",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Lecturer-Senior-Lecturer-UCIARS.pdf",
+ "summary": {
+  "about": "University of Colombo Institute for Agro-Technology and Rural Sciences (UCIARS) Weligatta, Hambantota invites applications for Lecturer and Senior Lecturer posts up to 11.01.2027.",
+  "posts": [
+   {
+    "title": "Lecturer (Probationary)/ Lecturer (Unconfirmed)/Senior Lecturer Grade II/I - Precision Agriculture and Agricultural Engineering",
+    "qualifications": "Candidate must be qualified with BSc. (Hons) Degree in Agriculture, Agriculture Science / BSc. (Hons) Degree in Agricultural Resource Management and Technology /BSc. (Hons) Degree in Agricultural Sciences and Management/ BSc. (Hons) Degree in Agricultural Technology and Management/ Bachelor of Industrial Studies (Hons) in Agriculture and Bachelor of Agro-Technology Honours",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   },
+   {
+    "title": "Lecturer (Probationary)/ Lecturer (Unconfirmed)/Senior Lecturer Grade II/I - Aquaculture",
+    "qualifications": "Candidate must be qualified with BSc. (Hons) Degree in Agriculture/ BSc. (Hons) Degree in Agricultural Resource Management and Technology /BSc. (Hons) Degree in Agricultural Sciences and Management/ BSc. (Hons) Degree in Agricultural Technology and Management/ Bachelor of Agro-Technology Honours",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "Applications are invited through the official portal of UCIARS (www.uciars.cmb.ac.lk) via https://vacancies.uciars.com. Download and print the filled application form from the confirmation email, and forward it with certified copies of relevant educational certificates (with transcripts), professional qualifications, research publications, and service certificates under registered cover to reach the 'Deputy Registrar, University of Colombo Institute for Agro-Technology and Rural Sciences, Weligatta New Town, Hambantota' on or before 11.01.2027. Indicate the post applied for on the top lefthand corner of the envelope.",
+  "notes": "Preference will be given to candidates with postgraduate qualifications, teaching, and research experience in the respective fields. Submit a separate application for each post if applying for more than one."
+ }
+}

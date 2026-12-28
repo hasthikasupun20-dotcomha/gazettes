@@ -1,0 +1,61 @@
+{
+ "v": 2,
+ "modified": "2026-12-28T19:39:48",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Technical-Officer-Technical-Assistant-Security-Guard-BOI.pdf",
+ "summary": {
+  "about": "ශ්‍රී ලංකා ආයෝජන මණ්ඩලය (BOI) විසින් විවිධ තනතුරු සඳහා සුදුසුකම් ලත් ශ්‍රී ලාංකිකයන්ගෙන් අයැදුම්පත් කැඳවනු ලැබේ.",
+  "posts": [
+   {
+    "title": "POST OF TECHNICAL OFFICER (CIVIL) - JM 1-1 – GRADE II",
+    "qualifications": "A Bachelor's Degree in Engineering recognized by U.G.C. OR NVQ Level 7 certificate in relevant field OR NVQ Level 6 certificate with 5 years experience OR NVQ Level 5 certificate with 10 years experience.",
+    "age": "Should not be less than 22 years and not more than 45 years.",
+    "salary": "JM 1-1 2025 - Rs. 72,650 – 10x1360, 18x2040 - 122,970 p.m.",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "POST OF TECHNICAL ASSISTANT (CIVIL) – MA 2-2 – GRADE III",
+    "qualifications": "Having obtained a certificate of proficiency not below than the National Vocational Qualification Level 5 in Civil Engineering field, issued by a Technical/ Vocational Training Institute accepted by the Tertiary and Vocational Education Commission.",
+    "age": "Should not be less than 18 years and not more than 45 years.",
+    "salary": "MA 2-2 – 2025 - Rs. 50,540 – 10x540, 7x630, 4x1080, 20x1280 - 90,270 p.m.",
+    "req": {
+     "level": "none",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "POST OF SECURITY GUARD – PL -1 – GRADE III",
+    "qualifications": "Having passed six (06) subjects in G.C.E. (O/L) examination, at least with two (02) credit passes in maximum of two sittings. AND Height - Minimum 5'6\", Chest - Minimum 34\"",
+    "age": "Should not be less than 18 years and not more than 45 years.",
+    "salary": "PL 1 - 2025 - Rs. 40,500 - 10x450, 10x490, 7x540, 15x590 – 62,530 p.m.",
+    "req": {
+     "level": "ol",
+     "ol_passes": 6,
+     "ol_credits": 2,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applicants should access BOI website www.investsrilanka.com, select \"careers\" and follow the relevant link to submit their applications via online only on or before 03 January 2027.",
+  "notes": "The upper age limit stipulated above does not apply to the employees in the State Sector."
+ }
+}

@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-28T05:57:29Z",
+ "updated": "2026-12-28T16:15:46Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "507596a10b7a",
+   "cat": "g",
+   "title": "Aswesuma Name List 2026/2027 – Check 2nd Beneficiary List & Appeal Application",
+   "org": null,
+   "date": "2026-12-28",
+   "closing": "2027-01-11",
+   "url": "https://www.gazette.lk/2026/12/aswesuma-name-list-2026-2027-check-2nd-beneficiary-list-appeal-application.html",
+   "firstSeen": "2026-12-28T16:15:46Z",
+   "modified": "2026-12-28T21:02:51"
+  },
+  {
+   "id": "4eca1d7d22d8",
+   "cat": "g",
+   "title": "Physiotherapist (Super Province)",
+   "org": "Sri Lanka Cricket Job",
+   "date": "2026-12-28",
+   "closing": "2026-12-30",
+   "url": "https://www.gazette.lk/2026/12/physiotherapist-super-province-sri-lanka-cricket-job-vacancies-2026.html",
+   "firstSeen": "2026-12-28T16:15:46Z",
+   "modified": "2026-12-28T20:41:38"
+  },
+  {
+   "id": "8c3cd95363d2",
+   "cat": "g",
+   "title": "Spin Bowling Coach",
+   "org": "Sri Lanka Cricket Job",
+   "date": "2026-12-28",
+   "closing": "2026-12-30",
+   "url": "https://www.gazette.lk/2026/12/spin-bowling-coach-sri-lanka-cricket-job-vacancies-2026.html",
+   "firstSeen": "2026-12-28T16:15:46Z",
+   "modified": "2026-12-28T20:39:47"
+  },
+  {
+   "id": "42384b0e5d04",
+   "cat": "g",
+   "title": "Lecturer, Senior Lecturer",
+   "org": "Institute for Agro-Technology and Rural Sciences",
+   "date": "2026-12-28",
+   "closing": "2027-01-11",
+   "url": "https://www.gazette.lk/2026/12/lecturer-senior-lecturer-institute-for-agro-technology-and-rural-sciences-vacancies-2026.html",
+   "firstSeen": "2026-12-28T16:15:46Z",
+   "modified": "2026-12-28T20:01:55"
+  },
+  {
+   "id": "e499145a74b1",
+   "cat": "g",
+   "title": "Technical Officer, Technical Assistant, Security Guard",
+   "org": "BOI Job",
+   "date": "2026-12-28",
+   "closing": "2027-01-03",
+   "url": "https://www.gazette.lk/2026/12/technical-officer-technical-assistant-security-guard-boi-job-vacancies-2026.html",
+   "firstSeen": "2026-12-28T16:15:46Z",
+   "modified": "2026-12-28T19:39:48"
+  },
+  {
+   "id": "a5a6f2c194b7",
+   "cat": "g",
+   "title": "Deputy Director / Assistant Director (Finance)",
+   "org": "National Dangerous Drugs Control Board",
+   "date": "2026-12-28",
+   "closing": "2027-01-08",
+   "url": "https://www.gazette.lk/2026/12/deputy-director-assistant-director-finance-national-dangerous-drugs-control-board-vacancies-2026.html",
+   "firstSeen": "2026-12-28T16:15:46Z",
+   "modified": "2026-12-28T19:11:25"
+  },
+  {
+   "id": "4a8dd90f9654",
+   "cat": "u",
+   "title": "A/L Results Re-scrutiny 2026 – Online Application, Closing Date & Fee",
+   "org": null,
+   "date": "2026-12-28",
+   "closing": "2026-12-28",
+   "url": "https://www.gazette.lk/2026/12/a-l-results-re-scrutiny-2026-online-application-closing-date-fee.html",
+   "firstSeen": "2026-12-28T16:15:46Z",
+   "modified": "2026-12-28T18:41:31"
+  },
   {
    "id": "747aeed50523",
    "cat": "g",
@@ -451,8 +528,9 @@
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/sri-lanka-government-gazette-2026-december-18-sinhala-tamil-english.html",
    "firstSeen": "2026-12-20T06:15:27Z",
-   "modified": "2026-12-19T15:36:10",
-   "ctry": 4
+   "modified": "2026-12-28T18:49:06",
+   "ctry": 4,
+   "updatedAt": "2026-12-28T16:15:46Z"
   },
   {
    "id": "4358341668e2",

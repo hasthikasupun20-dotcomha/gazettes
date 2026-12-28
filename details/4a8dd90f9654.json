@@ -1,0 +1,67 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Examination",
+   "text": "G.C.E. Advanced Level (A/L) Examination 2026",
+   "links": []
+  },
+  {
+   "label": "Application Opening Date",
+   "text": "December 28, 2026",
+   "links": []
+  },
+  {
+   "label": "Closing Date",
+   "text": "January 11, 2027",
+   "links": []
+  },
+  {
+   "label": "Application Fee",
+   "text": "Rs. 250 per subject",
+   "links": []
+  },
+  {
+   "label": "Application Method",
+   "text": "Online Only",
+   "links": []
+  },
+  {
+   "label": "Online Application",
+   "text": "",
+   "links": [
+    {
+     "text": "Apply Online",
+     "url": "https://onlineexams.gov.lk/index.php/welcome/job/38"
+    }
+   ]
+  },
+  {
+   "label": "Technical Instructions",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/Exam%20Result/AL-Results-Re-scrutiny-2026-Technical-Instructions.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Common Instructions",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/Exam%20Result/AL-Results-Re-scrutiny-2026-Coomon-Instructions-S.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "Department of Examinations",
+   "links": []
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-28T18:41:31"
+}

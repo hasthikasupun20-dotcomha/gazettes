@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-28T20:41:38",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Physiotherapist-Sri-Lanka-Cricket.pdf",
+ "summary": {
+  "about": "Sri Lanka Cricket invites applications for the position of Physiotherapist - Super Province (Galle).",
+  "posts": [
+   {
+    "title": "Physiotherapist - Super Province (Galle)",
+    "qualifications": "A BSc in Physiotherapy or a Higher National Diploma in Physiotherapy from the School of Physiotherapy and Occupational Therapy, Sri Lanka, registered as a physiotherapist with the Sri Lanka Medical Council, and a minimum of two (2) years of relevant working experience.",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applicants should submit a detailed curriculum vitae, a cover letter outlining suitability for the role, copies or details of professional qualifications, and contact details of two non-related referees who are not employed by Sri Lanka Cricket to vacancies@srilankacricket.lk.",
+  "notes": "Closing date: 30.12.2026. Subject line: Physiotherapist - Super Province (Galle)."
+ }
+}
