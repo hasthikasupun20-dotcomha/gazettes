@@ -1,0 +1,57 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Programme",
+   "text": "Research Grant Programme 2027",
+   "links": []
+  },
+  {
+   "label": "Institution",
+   "text": "National Institute of Education (NIE)",
+   "links": []
+  },
+  {
+   "label": "Department",
+   "text": "Department of Research and Development",
+   "links": []
+  },
+  {
+   "label": "Maximum Grant",
+   "text": "Rs. 1,500,000",
+   "links": []
+  },
+  {
+   "label": "Research Duration",
+   "text": "12 Months",
+   "links": []
+  },
+  {
+   "label": "Minimum Research Team Members",
+   "text": "03",
+   "links": []
+  },
+  {
+   "label": "Application Type",
+   "text": "Expression of Interest (EOI)",
+   "links": []
+  },
+  {
+   "label": "Closing Date",
+   "text": "31.12.2026",
+   "links": []
+  },
+  {
+   "label": "Official Website",
+   "text": "",
+   "links": [
+    {
+     "text": "National Institute of Education",
+     "url": "https://www.nie.ac.lk/departments/department-of-research-development/"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-29T16:59:32"
+}

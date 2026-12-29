@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-29T07:43:19Z",
+ "updated": "2026-12-29T15:59:13Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "3b75bba65217",
+   "cat": "g",
+   "title": "NIE Research Grant Programme 2027",
+   "org": "Grants Up to Rs. 1.5 Million",
+   "date": "2026-12-29",
+   "closing": "2026-12-31",
+   "url": "https://www.gazette.lk/2026/12/nie-research-grant-programme-2027-grants-up-to-rs-1-5-million.html",
+   "firstSeen": "2026-12-29T15:59:13Z",
+   "modified": "2026-12-29T16:59:32"
+  },
+  {
+   "id": "0110da6fbb3c",
+   "cat": "g",
+   "title": "GCE O/L 2026 SBA Marks – Online Submission & Instructions for School Principals",
+   "org": null,
+   "date": "2026-12-29",
+   "closing": "2027-01-28",
+   "url": "https://www.gazette.lk/2026/12/gce-o-l-2026-sba-marks-online-submission-instructions-for-school-principals.html",
+   "firstSeen": "2026-12-29T15:59:13Z",
+   "modified": "2026-12-29T16:51:15"
+  },
+  {
+   "id": "b9071ba86fa4",
+   "cat": "g",
+   "title": "Technical Officer, Legal Officer, Internal Auditor, Accounts Officer, Audit Assistant, Assistant Librarian & More Vacancies",
+   "org": "Sri Lanka Broadcasting Corporation 2026",
+   "date": "2026-12-29",
+   "closing": "2027-01-11",
+   "url": "https://www.gazette.lk/2026/12/technical-officer-legal-officer-internal-auditor-accounts-officer-audit-assistant-assistant-librarian-more-vacancies-sri-lanka-broadcasting-corporation-2026.html",
+   "firstSeen": "2026-12-29T15:59:13Z",
+   "modified": "2026-12-29T13:42:05"
+  },
   {
    "id": "028ccbd3d60f",
    "cat": "g",
@@ -111,7 +144,7 @@
    "url": "https://www.gazette.lk/2026/12/vidyapeeta-gazette-2027-ncoe-application-intake-dates.html",
    "firstSeen": "2026-12-29T07:43:19Z",
    "modified": "2026-12-29T08:25:09",
-   "ctry": 1
+   "ctry": 2
   },
   {
    "id": "507596a10b7a",
@@ -188,7 +221,8 @@
    "closing": "2026-12-28",
    "url": "https://www.gazette.lk/2026/12/a-l-results-re-scrutiny-2026-online-application-closing-date-fee.html",
    "firstSeen": "2026-12-28T16:15:46Z",
-   "modified": "2026-12-28T18:41:31"
+   "modified": "2026-12-29T15:16:20",
+   "updatedAt": "2026-12-29T15:59:13Z"
   },
   {
    "id": "747aeed50523",

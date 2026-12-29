@@ -1,0 +1,72 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Examination",
+   "text": "G.C.E. Ordinary Level Examination 2026",
+   "links": []
+  },
+  {
+   "label": "Assessment",
+   "text": "School-Based Assessment (SBA)",
+   "links": []
+  },
+  {
+   "label": "Relevant Grades",
+   "text": "Grades 10 & 11",
+   "links": []
+  },
+  {
+   "label": "Relevant Circular",
+   "text": "23/2017",
+   "links": []
+  },
+  {
+   "label": "Submission Opening Date",
+   "text": "December 28, 2026",
+   "links": []
+  },
+  {
+   "label": "Closing Date",
+   "text": "January 28, 2027",
+   "links": []
+  },
+  {
+   "label": "Online Submission",
+   "text": "",
+   "links": [
+    {
+     "text": "School Login",
+     "url": "https://onlineexams.gov.lk/"
+    }
+   ]
+  },
+  {
+   "label": "Instructions for School Principals",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/Exam%20Result/GCE-OL-2026-SBA-Marks-S.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Technical Instructions",
+   "text": "",
+   "links": [
+    {
+     "text": "Download PDF",
+     "url": "https://www.gazette.lk/dl/Exam%20Result/GCE-OL-2026-SBA-Marks-Technical-Instructions.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "Department of Examinations",
+   "links": []
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-29T16:51:15"
+}
