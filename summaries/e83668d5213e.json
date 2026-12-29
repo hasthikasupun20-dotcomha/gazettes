@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-29T11:01:38",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Legal-Officer-NGJA.pdf",
+ "summary": {
+  "about": "National Gem and Jewellery Authority invites applications for Legal Officer on a task-based (תתකාර්ය) basis.",
+  "posts": [
+   {
+    "title": "Legal Officer",
+    "qualifications": "විශ්වවිද්‍යාල ප්‍රතිපාදන කොමිෂන් සභාව විසින් පිළිගත් විශ්ව විද්‍යාලයකින් නීති උපාධිය ලබා තිබීම සහ නීතිඥවරයකු වීම හා නොතාරිස්වරයකු ලෙස ලියාපදිංචි වී තිබීම.",
+    "age": "වයස අවුරුදු 25 නොඅඩු අවුරුදු 60 ට නොවැඩි වීම.",
+    "salary": "මාසිකව රු. 50,000/-",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "අයදුම්පත 2026.12.31 දින හෝ එදිනට පෙර 'සභාපති සහ ප්‍රධාන විධායක නිලධාරී, ජාතික මැණික් සහ ස්වර්ණාභරණ අධිකාරිය, අංක 260, RTFC & WMC ගොඩනැගිල්ල, ගල්ක් ඩ්‍රයිව්, කොළඹ 05' යන ලිපිනයට ලියාපදිංචි තැපෑලෙන් එවිය යුතුය.",
+  "notes": "රාජ්‍ය අංශයේ සේවය කරන අයදුම්කරුවන් සිය දෙපාර්තමේන්තු ප්‍රධානීන් මඟින් අයදුම්පත් එවිය යුතු අතර, ප්‍රමාද වී ලැබෙන අයදුම්පත් ප්‍රතික්ෂේප කෙරේ."
+ }
+}

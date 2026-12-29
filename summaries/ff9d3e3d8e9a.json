@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-29T10:36:02",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Programmer-and-System-Analyst-SUSL.pdf",
+ "summary": {
+  "about": "Sabaragamuwa University of Sri Lanka is seeking qualified persons for the Programmar cum System Analyst Gr. II post in the Faculty of Technology.",
+  "posts": [
+   {
+    "title": "PROGRAMMER CUM SYSTEM ANALYST GR. II",
+    "qualifications": "A first class or second class in the B.Sc special degree in Computer Science/Computer Engineering from a recognized University OR other specified degree and experience pathways.",
+    "age": "",
+    "salary": "Rs. 85,305-3 x 2,400 - 92,505(EB) 94,905-14x2400-128,505 p.m. [U-AS 2 (II)2025]",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Application forms and qualification guidelines can be downloaded from www.sab.ac.lk/vacancies. Duly completed applications with certified copies of certificates should be sent under registered cover to the Deputy Registrar (Academic Establishments), Sabaragamuwa University of Sri Lanka, P.O. Box - 02, Belihuloya on or before 07.01.2027.",
+  "notes": "Applicants from Public Service/Corporations/Statutory Boards should forward applications through their respective heads. Advanced copy (scanned copy) can be emailed to academicest@adm.sab.ac.lk before the closing date."
+ }
+}

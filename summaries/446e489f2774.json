@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-29T10:25:35",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Assistant-Director-SLSI.pdf",
+ "summary": {
+  "about": "ශ්‍රී ලංකා ප්‍රමිති ආයතනයේ (SLSI) Assistant Director (Documentation & Information) ධුරය සඳහා අයදුම්පත් කැඳවා ඇත.",
+  "posts": [
+   {
+    "title": "Assistant Director (Documentation & Information)",
+    "qualifications": "External: බැචලර්ස් උපාධියක් (Library and Information Science හෝ අදාළ විෂය ක්ෂේත්‍රයක්) සහ පළමු උපාධිය ලබා ගැනීමෙන් පසු අදාළ ක්ෂේත්‍රයේ අවම වශයෙන් වසරක පශ්චාත් සුදුසුකම් අත්දැකීම්. Internal: (අ) බාහිර අපේක්ෂකයින් සඳහා අවශ්‍ය සුදුසුකම් ලබා තිබීම හෝ (ආ) කනිෂ්ඨ කළමනාකාරීත්ව කාණ්ඩයේ (JM) අදාළ විෂය ක්ෂේත්‍රයේ අවම වශයෙන් වසර 05ක සෘජු සේවා කාලයක් සම්පූර්ණ කර තිබීම.",
+    "age": "වයස අවුරුදු 22ට නොඅඩු සහ අවුරුදු 45ට නොවැඩි විය යුතුය (අභ්‍යන්තර අපේක්ෂකයින් සඳහා ඉහළ වයස් සීමාව අදාළ නොවේ).",
+    "salary": "Management Services Circular 01/2025 ට අනුව MM 1-1 - 2025 Rs. [91 690– 10 x 2 480 – 15 x 3 450 – 168 240]",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "නිල වෙබ් අඩවියෙන් (https://slsi.lk/en/careers/) නියමිත අයදුම්පත බාගත කර පුරවා, එම ලින්කුවේ හෝ QR කේතයේ ඇති Google Form එක සමඟ 2027 ජනවාරි 04 දිනට හෝ එදිනට පෙර යොමු කළ යුතුය.",
+  "notes": "රජයේ දෙපාර්තමේන්තුවල, සංස්ථා සහ ව්‍යවස්ථාපිත මණ්ඩලවල සේවය කරන අයදුම්කරුවන් තම ආයතනවල ප්‍රධානීන් හරහා අයදුම්පත් ඉදිරිපත් කළ යුතුය."
+ }
+}

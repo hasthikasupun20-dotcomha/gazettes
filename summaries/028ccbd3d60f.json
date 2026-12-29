@@ -1,0 +1,157 @@
+{
+ "v": 2,
+ "modified": "2026-12-29T11:47:23",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Technical-Assistant-Human-Resource-Officer-and-More-Vacancies-NGJA.pdf",
+ "summary": {
+  "about": "National Gem & Jewellery Authority හි හිස්ව පවතින තනතුරු සඳහා ශ්‍රී ලංකා පුරවැසියන්ගෙන් අයැදුම්පත් කැඳවයි.",
+  "posts": [
+   {
+    "title": "Assistant Director (Enforcement & Regional Development) MM 1-1",
+    "qualifications": "Bachelor’s Degree in Business Administration / Management / Commerce / Chemistry or, and Earth Resource Mining Engineering from a University recognized by the UGC with three (03) years post qualifying experience.",
+    "age": "22 - 45 (Upper age limit does not apply to internal candidates)",
+    "salary": "MM 1-1 – (Rs. 91,690/- x 2480 x 10 – 3,450 x 15 – 168,240/-) + Government approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Assistant Director (Administration) MM 1-1",
+    "qualifications": "Bachelor’s Degree in Business Administration or Management / Commerce / Economics/ Marketing Management/ Human Resource Management from a University recognized with three (03) years post qualifying experience.",
+    "age": "22 - 45 (Upper age limit does not apply to internal candidates)",
+    "salary": "MM 1-1 – (Rs. 91,690/- x 2480 x 10 – 3,450 x 15 – 168,240/-) + Government approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Export Services Officer (JM 1-1)",
+    "qualifications": "A Bachelor’s Degree in Marketing Management / Business Administration / Management / Commerce / Economics / Strategic Management / International Business / International Trade / Industrial Studies which is university recognized by the UGC OR intermediate examination of a recognized professional charted institute.",
+    "age": "22 - 45 (Upper age limit does not apply to internal candidates)",
+    "salary": "MM 1-1 – (Rs. 72,650/- x 1,360 x 10 – 2,040 x 18 – 122,970/-) + Government approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Enforcement & Regional Development Officer - (JM 1-1)",
+    "qualifications": "A Bachelor’s Degree in Science/Economics/ Law/ Business Administration/ Management/ Art/ Commerce recognized by the UGC OR intermediate examination of a recognized professional charted institute.",
+    "age": "22 - 45 (Upper age limit does not apply to internal candidates)",
+    "salary": "JM 1-1 – (Rs. 72,650/- x 1,360 x 10 – 2,040 x 18 – 122,970/-) + Government approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Assistant Valuer/ Gemologist (JM 1-1)",
+    "qualifications": "Bachelor’s Degree in Gemology or Mineralogy / Environment Science & Natural Resources Management / Science (Gemology / Mineralogy / Chemistry / Geology / Physics) with certificate/diploma or professional qualifications and experience.",
+    "age": "22 - 45 (Upper age limit does not apply to internal candidates)",
+    "salary": "MA 5-1 – (Rs. 72,650/- x 1,360 x 10 – 2,040 x 18 – 122,970/-) + Government approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Human Resource Officer (JM 1-1)",
+    "qualifications": "Bachelor’s Degree in Business Administration or Management / Commerce / Human Resource Management recognized by the UGC OR intermediate examination of a recognized professional charted institute.",
+    "age": "22 - 45 (Upper age limit does not apply to internal candidates)",
+    "salary": "MA 5-1 – (Rs. 72,650/- x 1,360 x 10 – 2,040 x 18 – 122,970/-) + Government approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "Export Services & Export Marketing Assistant MA 5-1",
+    "qualifications": "Bachelor’s Degree in Marketing Management / Business Administration / Management / Commerce / Economics/ Strategic Management / International Business / International Trade / Industrial Studies recognized by the UGC.",
+    "age": "22 - 45 (Upper age limit does not apply to internal candidates)",
+    "salary": "MA 5-1 – (Rs. 58,740/- x 1,190 x 10 – 1,360 x 15 – 1,670 x 11 – 109,410/-) + Government approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   },
+   {
+    "title": "Assy and Hall Marking Assistant MA 5-1",
+    "qualifications": "Bachelor’s Degree in Science (Subject as a Chemistry / Physics) recognized by the UGC.",
+    "age": "22 - 45 (Upper age limit does not apply to internal candidates)",
+    "salary": "MA 5-1 – (Rs. 58,740/- x 1,190 x 10 – 1,360 x 15 – 1,670 x 11 – 109,410/-) + Government approved allowances",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   },
+   {
+    "title": "Technical Assistant (Civil & Electrical) MA 1-2",
+    "qualifications": "Having obtained a Technical qualification in civil / electronic not below than the National Vocational Qualification level 5 or similar.",
+    "age": "22 - 45 (Upper age limit does not apply to internal candidates)",
+    "salary": "MA 1-2 – (Rs. 50540/- 540 x 10 – 630 x 7 – 1,080 x 4 – – 1,280 x 20 - 90,270/-) + Government approved allowances",
+    "req": {
+     "level": "none",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "අයැදුම්පත්‍ර සහතික කරන ලද අධ්‍යාපනික, වෘත්තීය සහ අනෙකුත් සහතිකවල පිටපත් සමඟ සහ දෙදෙනෙකුගේ නම්, තනතුරු හා දුරකථන අංක සමඟ ලියාපදිංචි තැපෑලෙන් 2027 ජනවාරි 04 දිනට හෝ එදිනට පෙර 'Chairman and Chief Executive Officer, National Gem & Jewellery Authority, No. 260, RTFC & WMC Building, Lake Drive, Colombo 05' යන ලිපිනයට එවිය යුතුය. කවරයේ ඉහළ වම් කෙළවරේ අදාළ තනතුර සඳහන් කළ යුතුය.",
+  "notes": "රාජ්‍ය සේවයේ සේවය කරන අයැදුම්කරුවන් දෙපාර්තමේන්තු ප්‍රධානියා හරහා අයැදුම්පත් එවිය යුතුය."
+ }
+}

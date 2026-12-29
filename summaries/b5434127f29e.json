@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-29T08:25:09",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "",
+ "summary": {
+  "about": "National Colleges of Education (NCoE) හි National Diploma in Teaching (NDT) පාඨමාලාව සහ විද්‍යාපීට ගැසට් පුවත පිළිබඳ තොරතුරු.",
+  "posts": [
+   {
+    "title": "National Diploma in Teaching (NDT)",
+    "qualifications": "2025 G.C.E. A/L",
+    "age": "",
+    "salary": "",
+    "req": {
+     "level": "al",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "Online (අපේක්ෂිතයි)",
+  "notes": "පාඨමාලා කාලය වසර 3කි. අයදුම්පත් කැඳවීම 2026 දෙසැම්බර් හෝ 2027 ජනවාරි මාසවලදී අපේක්ෂා කෙරේ."
+ }
+}

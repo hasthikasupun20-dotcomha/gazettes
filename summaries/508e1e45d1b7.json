@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-29T10:23:37",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Senior-Deputy-Director-SLSI.pdf",
+ "summary": {
+  "about": "Sri Lanka Standards Institution (SLSI) මගින් Senior Deputy Director (Civil Engineering) තනතුරක් සඳහා අයැදුම්පත් කැඳවා ඇත.",
+  "posts": [
+   {
+    "title": "Senior Deputy Director [Engineering (Civil Engineering Only)]",
+    "qualifications": "මෘදුකාංගයේ දක්වා ඇති පරිදි Civil Engineering උපාධියක් සමඟ පශ්චාත් උපාධියක් හෝ වෘත්තීය සාමාජිකත්වයක් සහ වසර 13ක අත්දැකීම් (බාහිර අපේක්ෂකයන් සඳහා) හෝ අදාළ සුදුසුකම්.",
+    "age": "අවුරුදු 35ත් 55ත් අතර (අභ්‍යන්තර අපේක්ෂකයන්ට ඉහළ වයස් සීමාව අදාළ නොවේ).",
+    "salary": "HM 1-1 – 2025 Rs. [140 640 – 15 x 4 100 – 202 140]",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "https://slsi.lk/en/careers/ හරහා නියමිත අයැදුම්පත බාගත කර, Google Form එක සමඟ 2027 ජනවාරි 04 දිනට හෝ පෙර යොමු කරන්න.",
+  "notes": "ශ්‍රී ලංකා පුරවැසියකු විය යුතුය."
+ }
+}

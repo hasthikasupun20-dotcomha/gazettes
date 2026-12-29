@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-29T10:42:15",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Senior-Student-Counselor-SUSL.pdf",
+ "summary": {
+  "about": "Sabaragamuwa University of Sri Lanka invites applications for the post of Senior Student Counselor from academic staff members holding the post of Senior Lecturer or above.",
+  "posts": [
+   {
+    "title": "Senior Student Counselor",
+    "qualifications": "Academic staff members who are holding the post of Senior Lecturer or above.",
+    "age": "",
+    "salary": "Rs. 1,500/=",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Applications as per the 'specimen' attached herewith, indicating your interest and proposed contribution, should be submitted in a sealed envelope with the post applied for clearly indicated on the top left-hand corner to the Deputy Registrar (Academic Establishments), Academic Establishment Branch on or before 30.12.2026. Late applications will not be entertained.",
+  "notes": "The term of this appointment is one year."
+ }
+}

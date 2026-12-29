@@ -1,7 +1,118 @@
 {
- "updated": "2026-12-29T00:39:01Z",
+ "updated": "2026-12-29T07:43:19Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "028ccbd3d60f",
+   "cat": "g",
+   "title": "Technical Assistant, Human Resource Officer & More Vacancies",
+   "org": "National Gem & Jewellery Authority 2026",
+   "date": "2026-12-29",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/technical-assistant-human-resource-officer-more-vacancies-national-gem-jewellery-authority-2026.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T11:47:23"
+  },
+  {
+   "id": "e83668d5213e",
+   "cat": "g",
+   "title": "Legal Officer",
+   "org": "National Gem & Jewellery Authority Job",
+   "date": "2026-12-29",
+   "closing": "2026-12-31",
+   "url": "https://www.gazette.lk/2026/12/legal-officer-national-gem-jewellery-authority-job-vacancies-2026.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T11:01:38"
+  },
+  {
+   "id": "7d457d631259",
+   "cat": "g",
+   "title": "Management Assistant, Audit Assistant, Graduate Translator, Mason, Swimming Pool Attendant & Life Guard",
+   "org": "Sabaragamuwa University of Sri Lanka",
+   "date": "2026-12-29",
+   "closing": "2027-01-06",
+   "url": "https://www.gazette.lk/2026/12/management-assistant-audit-assistant-graduate-translator-mason-swimming-pool-attendant-life-guard-sabaragamuwa-university-of-sri-lanka-vacancies-2026.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T10:52:13"
+  },
+  {
+   "id": "ccf5d3ce65a3",
+   "cat": "g",
+   "title": "Senior Student Counselor",
+   "org": "Sabaragamuwa University of Sri Lanka",
+   "date": "2026-12-29",
+   "closing": "2026-12-30",
+   "url": "https://www.gazette.lk/2026/12/senior-student-counselor-sabaragamuwa-university-of-sri-lanka-vacancies-2026.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T10:42:15"
+  },
+  {
+   "id": "ff9d3e3d8e9a",
+   "cat": "g",
+   "title": "Programmer & System Analyst",
+   "org": "Sabaragamuwa University of Sri Lanka",
+   "date": "2026-12-29",
+   "closing": "2027-01-07",
+   "url": "https://www.gazette.lk/2026/12/programmer-system-analyst-sabaragamuwa-university-of-sri-lanka-vacancies-2026.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T10:36:02"
+  },
+  {
+   "id": "446e489f2774",
+   "cat": "g",
+   "title": "Assistant Director",
+   "org": "Sri Lanka Standards Institution",
+   "date": "2026-12-29",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/assistant-director-sri-lanka-standards-institution-vacancies-2026-2.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T10:25:35"
+  },
+  {
+   "id": "508e1e45d1b7",
+   "cat": "g",
+   "title": "Senior Deputy Director",
+   "org": "Sri Lanka Standards Institution",
+   "date": "2026-12-29",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/senior-deputy-director-sri-lanka-standards-institution-vacancies-2026-2.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T10:23:37"
+  },
+  {
+   "id": "b57b2e34cbd6",
+   "cat": "g",
+   "title": "Director",
+   "org": "Sri Lanka Standards Institution",
+   "date": "2026-12-29",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/director-sri-lanka-standards-institution-vacancies-2026.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T10:22:03"
+  },
+  {
+   "id": "9c46721df6fb",
+   "cat": "g",
+   "title": "Deputy Director General",
+   "org": "Sri Lanka Standards Institution",
+   "date": "2026-12-29",
+   "closing": "2027-01-04",
+   "url": "https://www.gazette.lk/2026/12/deputy-director-general-sri-lanka-standards-institution-vacancies-2026.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T10:20:31"
+  },
+  {
+   "id": "b5434127f29e",
+   "cat": "c",
+   "title": "Vidyapeeta Gazette 2027 – NCoE Application & Intake Dates",
+   "org": null,
+   "date": "2026-12-29",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/vidyapeeta-gazette-2027-ncoe-application-intake-dates.html",
+   "firstSeen": "2026-12-29T07:43:19Z",
+   "modified": "2026-12-29T08:25:09",
+   "ctry": 1
+  },
   {
    "id": "507596a10b7a",
    "cat": "g",

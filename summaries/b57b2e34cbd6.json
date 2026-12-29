@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-29T10:22:03",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Director-SLSI.pdf",
+ "summary": {
+  "about": "ශ්‍රී ලංකා ප්‍රමිති ආයතනය (SLSI) වෙතින් Senior Manager Category යටතේ Director (Technical) තනතුරු 2ක් සඳහා අයැදුම්පත් කැඳවා ඇත.",
+  "posts": [
+   {
+    "title": "Director (Technical)",
+    "qualifications": "ඉංජිනේරු හෝ විද්‍යා/තාක්ෂණ ප්‍රවේශයකින් උපාධියක් සමඟ පශ්චාත් උපාධියක් හෝ වෘත්තීය වරප්‍රසාද සාමාජිකත්වයක් සහ කළමනාකරණ මට්ටමේ වසර 15ක පළපුරුද්ද.",
+    "age": "වයස අවුරුදු 35ට නොඅඩු සහ 55ට නොවැඩි විය යුතුය (අභ්‍යන්තර අපේක්ෂකයින්ට ඉහළ වයස් සීමාව අදාළ නොවේ).",
+    "salary": "රු. [152 500 – 15 x 4 100 – 214 000] (Management Services Circular 01/2025)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "https://slsi.lk/en/careers/ හරහා නියමිත අයැදුම්පත බාගත කර, සම්පූර්ණ කර, Google Form එක සමඟ 2027 ජනවාරි 04 හෝ එදිනට පෙර යොමු කළ යුතුය.",
+  "notes": "ශ්‍රී ලංකා පුරවැසියකු විය යුතුය. රජයේ දෙපාර්තමේන්තුවල සහ ව්‍යවස්ථාපිත මණ්ඩලවල අයැදුම්කරුවන් ආයතන ප්‍රධානියා හරහා අයැදුම් කළ යුතුය."
+ }
+}

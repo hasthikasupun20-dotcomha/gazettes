@@ -1,0 +1,81 @@
+{
+ "vacancies": [
+  "Graduate Translator",
+  "Audit Assistant",
+  "Management Assistant",
+  "Mason",
+  "Swimming Pool Attendant & Life Guard"
+ ],
+ "rows": [
+  {
+   "label": "Organization",
+   "text": "Sabaragamuwa University of Sri Lanka",
+   "links": []
+  },
+  {
+   "label": "Advertisement Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Management-Assistant-Audit-Assistant-Graduate-Translator-Mason-Swimming-Pool-Attendant-and-Life-Guard-SUSL-S.pdf"
+    },
+    {
+     "text": "Download English PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Management-Assistant-Audit-Assistant-Graduate-Translator-Mason-Swimming-Pool-Attendant-and-Life-Guard-SUSL-E.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Application Download",
+   "text": "",
+   "links": [
+    {
+     "text": "Download Sinhala PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Management-Assistant-Audit-Assistant-Graduate-Translator-Mason-Swimming-Pool-Attendant-and-Life-Guard-Application-SUSL-S.pdf"
+    },
+    {
+     "text": "Download English PDF",
+     "url": "https://www.gazette.lk/dl/2026/12/Management-Assistant-Audit-Assistant-Graduate-Translator-Mason-Swimming-Pool-Attendant-and-Life-Guard-Application-SUSL-E.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Source",
+   "text": "sab.ac.lk (2026.12.21)",
+   "links": []
+  },
+  {
+   "label": "Age Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/age-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Salary Calculator",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/salary-calculator"
+    }
+   ]
+  },
+  {
+   "label": "Interview Preparation Tools",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.gazette.lk/interview-preparation-tools"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-29T10:52:13"
+}
