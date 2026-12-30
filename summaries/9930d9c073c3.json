@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-30T14:24:30",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Technical-Officer-PIM.pdf",
+ "summary": {
+  "about": "Postgraduate Institute of Management (PIM) ආ-ආයතනය විසින් TECHNICAL OFFICER (CIVIL) තනතුරක් සඳහා Walk-in Interview එකක් කැඳවා ඇත.",
+  "posts": [
+   {
+    "title": "TECHNICAL OFFICER (CIVIL)",
+    "qualifications": "G.C.E. (Advanced Level) Physical Science Stream හෝ Technology Stream (Engineering Technology/Information Communication Technology) යටතේ එකම අවස්ථාවක විෂයයන් 03ක් සමත් වීම සහ Civil Engineering හෝ ඊට සමාන ක්ෂේත්‍රයක NVQ Level 5 හෝ ඊට වැඩි Certificate of Proficiency එකක් ලබා තිබීම.",
+    "age": "අවුරුදු 18ට නොඅඩු සහ අවුරුදු 45ට නොවැඩි විය යුතුය.",
+    "salary": "Rs. 51,095.00 (Basic Salary) සහ ජීවන වියදම් දීමනාව ඇතුළු අනුමත දීමනා.",
+    "req": {
+     "level": "al",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 3,
+     "al_stream": "Physical Science Stream or Engineering Technology (ET)/Information Communication Technology (ICT) under the Technology Stream",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "2026 දෙසැම්බර් 28, 29 සහ 30 යන දිනවල පෙ.ව. 10.00 සිට ප.ව. 2.00 දක්වා Postgraduate Institute of Management (PIM) හි Board Room හිදී පැවැත්වෙන Walk-in Interview එක වෙත Curriculum Vitae (CV), අධ්‍යාපනික හා වෘත්තීය සහතිකවල මුල් පිටපත් හා පිටපත්, ජාතික හැඳුනුම්පත සහ අදාළ අනෙකුත් ලේඛන රැගෙන පැමිණෙන්න.",
+  "notes": "මෙය මාස 03ක ගිවිසුම්ගත (Contract) තනතුරකි. ඩ්‍රාෆ්ටිං වැඩ, BOQ සකස් කිරීම සහ නඩත්තු කටයුතු පිළිබඳ පළපුරුද්ද අමතර වාසියකි. සම්මුඛ පරීක්ෂණය සඳහා විධිමත් ඇඳුම් ආයිත්තම් (Formal Attire) පැළඳිය යුතුය."
+ }
+}
