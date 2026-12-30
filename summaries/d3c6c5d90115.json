@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-30T11:46:51",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Coordinator-Learning-Resources-USJ.pdf",
+ "summary": {
+  "about": "University of Sri Jayewardenepura invites applications for the post of Coordinator/ Learning Resources in External Degrees and Extension Courses Unit (EDECU).",
+  "posts": [
+   {
+    "title": "Coordinator/ Learning Resources",
+    "qualifications": "Permanent academic staff members of the University of Sri Jayewardenepura holding the rank of Senior Lecturer Grade II or above.",
+    "age": "",
+    "salary": "Allowance of 20% of the basic salary of substantive post",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "Submit Curriculum Vitae (CV) with detailed documentary evidence to the Office of the Vice-Chancellor on or before 01/01/2027. Send a soft copy to dr.ac_estab@sjp.ac.lk with the position applied as \"Coordinator/ Learning Resources in External Degrees and Extension Courses Unit (EDECU)\" in the subject line.",
+  "notes": "Term of office is 3 years with provision to extend."
+ }
+}

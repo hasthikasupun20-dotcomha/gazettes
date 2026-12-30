@@ -1,0 +1,93 @@
+{
+ "v": 2,
+ "modified": "2026-12-30T12:15:52",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Driver-Supervisor-Public-Health-Inspector-Works-Superintendent-USJ.pdf",
+ "summary": {
+  "about": "ශ්‍රී ජයවර්ධනපුර විශ්වවිද්‍යාලයේ ඛාණ්ඩයේ තනතුරු සඳහා අයදුම්පත් කැඳවීම.",
+  "posts": [
+   {
+    "title": "WORKS SUPERINTENDENT (CIVIL) (GRADE II)",
+    "qualifications": "ජාතික තාක්ෂණික ඩිප්ලෝමාව (NCT) හෝ මට්ටම සුදුසුකම් සහ පළපුරුද්ද.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ අවුරුදු 45 ට නොවැඩි විය යුතුය.",
+    "salary": "රු. 61,275 - 18X90 - 77,295 (මධ්‍යම U-MN 2(II))",
+    "req": {
+     "level": "unknown",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "PUBLIC HEALTH INSPECTOR (GRADE III)",
+    "qualifications": "සෞඛ්‍ය සේවාවන්හි සේවය කිරීමට සහ මහජන සෞඛ්‍ය පරීක්ෂක විභාගය සමත් වීම.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ අවුරුදු 45 ට නොවැඩි විය යුතුය.",
+    "salary": "රු. 51,095-7x540; 10×640-60,575 (මධ්‍යම) U-MT 1(III)",
+    "req": {
+     "level": "unknown",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   },
+   {
+    "title": "SUPERVISOR (CIVIL) (GRADE III)",
+    "qualifications": "ජාතික තාක්ෂණික සහතිකපත්‍ර (NCT) හෝ මට්ටම සුදුසුකම් සහ වෘත්තීය පළපුරුද්ද.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ අවුරුදු 45 ට නොවැඩි විය යුතුය.",
+    "salary": "රු. 51,095-7×540; 10×640- 60,575 (මධ්‍යම) U-MT 1(III)",
+    "req": {
+     "level": "unknown",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "SUPERVISOR (ELECTRICAL) (GRADE III)",
+    "qualifications": "ජාතික තාක්ෂණික සහතිකපත්‍ර (NCT) හෝ මට්ටම සුදුසුකම් සහ වෘත්තීය පළපුරුද්ද.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ අවුරුදු 45 ට නොවැඩි විය යුතුය.",
+    "salary": "රු. 51,095-7×540; 10×640- 60,575 (මධ්‍යම) U-MT 1(III)",
+    "req": {
+     "level": "unknown",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   },
+   {
+    "title": "DRIVER (GRADE III)",
+    "qualifications": "අටවන ශ්‍රේණිය සමත්වීම සහ වලංගු රියදුරු බලපත්‍රය (අ.ශ්‍රේ, සා.ශ්‍රේ) සහ (06) මට්ටම.",
+    "age": "අවුරුදු 18 ට නොඅඩු සහ අවුරුදු 45 ට නොවැඩි විය යුතුය.",
+    "salary": "රු. 48,005 - 16×490 - 55,845 (මධ්‍යම) U-PL 3(III)",
+    "req": {
+     "level": "none",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "අයදුම්පත් මාර්ගගත ක්‍රමයට (Online Portal) https://www.sjp.ac.lk/vacancies හෝ https://hrms.sjp.ac.lk/vacancies/nonacademic/open වෙත පිවිස 2027.01.03 දින ප.ව. 4.00 ට පෙර යැවිය යුතුය. සහතික බැංකු රිසිට්පත සමඟ තැපැල් කළ යුතුය.",
+  "notes": "අයදුම්පත් භාරගන්නා අවසාන දිනය 2027.01.03 වේ."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-30T12:19:46",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Interior-Designer-USJ.pdf",
+ "summary": {
+  "about": "University of Sri Jayewardenepura හි Faculty of Management Studies and Commerce (FMSC) සඳහා Interior Designer (Assignment Basis) තනතුරක් සඳහා අයදුම්පත් කැඳවා ඇත.",
+  "posts": [
+   {
+    "title": "Interior Designer (Assignment Basis)",
+    "qualifications": "Bachelor of Architecture (B. Arch.) or Bachelor of Design (B. Des), or Bachelor of Engineering (B. Eng) or BSc. in Interior Design සහ එක් වشරක අත්දැකීම්.",
+    "age": "",
+    "salary": "Rs. 75,000/- per month (all inclusive)",
+    "req": {
+     "level": "degree",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": true
+    }
+   }
+  ],
+  "how_to_apply": "විස්තරාත්මක CV එකක් සහ අදාළ අධ්‍යාපනික සහ වෘත්තීය සහතිකවල ස්කෑන් පිටපත් 2026 දෙසැම්බර් 31 දින හෝ එදිනට පෙර 3.00 p.m. වන විට dofmsc@sjp.ac.lk (Dean's Office - FMSC) වෙත විද්‍යුත් තැපෑලෙන් යවන්න. විෂය නිර්දේශයේ (Subject line) \"INTERIOR DESIGNER (ASSIGNMENT BASIS)\" ලෙස සඳහන් කරන්න.",
+  "notes": "ස්ථාවර කාලීන ගිවිසුමක් යටතේ (මුලින් මාස 6ක්, අලුත් කළ හැක), සතියේ දින 5ක් (සති අන්ත ද ඇතුළුව) සහ දිගු වේලාවක් වැඩ කිරීමට සූදානම් විය යුතුය."
+ }
+}

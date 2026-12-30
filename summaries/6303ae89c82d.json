@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "modified": "2026-12-30T11:30:34",
+ "model": "gemini-flash-lite-latest",
+ "pdf": "https://www.gazette.lk/dl/2026/12/Trainee-Full-Stack-Development-Engineer-WUSL.pdf",
+ "summary": {
+  "about": "Wayamba University of Sri Lanka, ICT Center Kuliyapitiya invites applications for Trainee Full Stack Development Engineer internship positions.",
+  "posts": [
+   {
+    "title": "Trainee Full Stack Development Engineer",
+    "qualifications": "Good knowledge of full stack web development, familiarity with frontend and backend technologies, understanding of databases and API integration, passion for learning, problem-solving and developing real-world applications, ability to work collaboratively as part of a team, and hands-on experience with, or knowledge of, Next.js.",
+    "age": "",
+    "salary": "LKR 15,000 monthly allowance",
+    "req": {
+     "level": "unknown",
+     "ol_passes": 0,
+     "ol_credits": 0,
+     "maths": "",
+     "english": "",
+     "al_passes": 0,
+     "al_stream": "",
+     "other": false
+    }
+   }
+  ],
+  "how_to_apply": "Submit your Curriculum Vitae (CV) on or before 7 January 2027 using Google Form: https://bit.ly/4BY5CQP or Email: directorictckul@wyb.ac.lk",
+  "notes": "Appointment duration is 06 months. Available vacancies: 03 positions."
+ }
+}
