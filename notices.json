@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:07:52Z",
+ "updated": "2026-12-30T02:45:24Z",
  "source": "wp-json",
  "notices": [
   {
@@ -144,7 +144,7 @@
    "url": "https://www.gazette.lk/2026/12/vidyapeeta-gazette-2027-ncoe-application-intake-dates.html",
    "firstSeen": "2026-12-29T07:43:19Z",
    "modified": "2026-12-29T08:25:09",
-   "ctry": 3
+   "ctry": 4
   },
   {
    "id": "507596a10b7a",
@@ -155,7 +155,8 @@
    "closing": "2027-01-11",
    "url": "https://www.gazette.lk/2026/12/aswesuma-name-list-2026-2027-check-2nd-beneficiary-list-appeal-application.html",
    "firstSeen": "2026-12-28T16:15:46Z",
-   "modified": "2026-12-28T21:02:51"
+   "modified": "2026-12-30T06:30:54",
+   "updatedAt": "2026-12-30T02:45:24Z"
   },
   {
    "id": "4eca1d7d22d8",
@@ -245,8 +246,9 @@
    "closing": null,
    "url": "https://www.gazette.lk/2026/12/happy-new-year-2027-wishes.html",
    "firstSeen": "2026-12-27T08:37:48Z",
-   "modified": "2026-12-27T11:38:10",
-   "ctry": 4
+   "modified": "2026-12-30T06:51:35",
+   "ctry": 4,
+   "updatedAt": "2026-12-30T02:45:24Z"
   },
   {
    "id": "802ba16b1892",
@@ -1470,7 +1472,8 @@
    "closing": "2026-12-30",
    "url": "https://www.gazette.lk/2026/12/central-province-graduate-teaching-vacancies-2026-2027-recruitment-of-bachelor-of-education-bed-graduates.html",
    "firstSeen": "2026-12-20T12:16:41Z",
-   "modified": "2026-12-05T16:23:01"
+   "modified": "2026-12-30T07:08:17",
+   "updatedAt": "2026-12-30T02:45:24Z"
   },
   {
    "id": "b4ccfd9998bc",
