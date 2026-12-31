@@ -1,0 +1,52 @@
+{
+ "vacancies": [],
+ "rows": [
+  {
+   "label": "Examination",
+   "text": "Competitive Examination for Recruitment to Grade III of Sri Lanka Grama Niladhari Service",
+   "links": []
+  },
+  {
+   "label": "Examination Year",
+   "text": "2025 (2026)",
+   "links": []
+  },
+  {
+   "label": "Conducting Institution",
+   "text": "Department of Examinations, Sri Lanka",
+   "links": []
+  },
+  {
+   "label": "Examination Date",
+   "text": "29.03.2026",
+   "links": []
+  },
+  {
+   "label": "Result Type",
+   "text": "Individual Examination & Interview Marks",
+   "links": []
+  },
+  {
+   "label": "Check Results Online",
+   "text": "",
+   "links": [
+    {
+     "text": "Click Here",
+     "url": "https://www.results.exams.gov.lk/home.htm"
+    }
+   ]
+  },
+  {
+   "label": "Official Website",
+   "text": "",
+   "links": [
+    {
+     "text": "www.doenets.lk",
+     "url": "https://www.doenets.lk/"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-31T13:44:08"
+}

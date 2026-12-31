@@ -1,7 +1,75 @@
 {
- "updated": "2026-12-31T03:35:22Z",
+ "updated": "2026-12-31T11:30:18Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "cbc004d74fda",
+   "cat": "g",
+   "title": "Eastern Province Graduate Teaching Vacancies 2026/2027",
+   "org": "Recruitment of Bachelor of Education (BEd) Graduates",
+   "date": "2026-12-31",
+   "closing": "2027-01-18",
+   "url": "https://www.gazette.lk/2026/12/eastern-province-graduate-teaching-vacancies-2026-2027-recruitment-of-bachelor-of-education-bed-graduates.html",
+   "firstSeen": "2026-12-31T11:30:18Z",
+   "modified": "2026-12-31T16:04:59"
+  },
+  {
+   "id": "53334ec50f00",
+   "cat": "u",
+   "title": "SLICTS Open Exam Results 2026",
+   "org": "Grade II Class 2 Interview List",
+   "date": "2026-12-31",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/slicts-open-exam-results-2026-grade-ii-class-2-interview-list.html",
+   "firstSeen": "2026-12-31T11:30:18Z",
+   "modified": "2026-12-31T15:41:55",
+   "ctry": 1
+  },
+  {
+   "id": "36981e53a466",
+   "cat": "u",
+   "title": "Grama Niladhari Exam Results 2026 – Individual Exam & Interview Marks",
+   "org": null,
+   "date": "2026-12-31",
+   "closing": null,
+   "url": "https://www.gazette.lk/2026/12/grama-niladhari-exam-results-2026-individual-exam-interview-marks.html",
+   "firstSeen": "2026-12-31T11:30:18Z",
+   "modified": "2026-12-31T13:44:08",
+   "ctry": 1
+  },
+  {
+   "id": "ab004b22c7c3",
+   "cat": "g",
+   "title": "Structural Engineer, Geotechnical Engineer, Architect, Procurement Manager",
+   "org": "National Building Research Institute",
+   "date": "2026-12-31",
+   "closing": "2027-01-05",
+   "url": "https://www.gazette.lk/2026/12/structural-engineer-geotechnical-engineer-architect-procurement-manager-national-building-research-institute-vacancies-2026.html",
+   "firstSeen": "2026-12-31T11:30:18Z",
+   "modified": "2026-12-31T13:33:19"
+  },
+  {
+   "id": "ffbb2ee1ebe3",
+   "cat": "g",
+   "title": "Internal Auditor",
+   "org": "Sri Lanka Thriposha Limited",
+   "date": "2026-12-31",
+   "closing": "2027-01-08",
+   "url": "https://www.gazette.lk/2026/12/internal-auditor-sri-lanka-thriposha-limited-vacancies-2026.html",
+   "firstSeen": "2026-12-31T11:30:18Z",
+   "modified": "2026-12-31T13:17:41"
+  },
+  {
+   "id": "ca04d3e1d0d1",
+   "cat": "g",
+   "title": "Project Coordinator, Project Director",
+   "org": "Ministry of Environment",
+   "date": "2026-12-31",
+   "closing": "2027-01-13",
+   "url": "https://www.gazette.lk/2026/12/project-coordinator-project-director-ministry-of-environment-vacancies-2026.html",
+   "firstSeen": "2026-12-31T11:30:18Z",
+   "modified": "2026-12-31T13:08:00"
+  },
   {
    "id": "96fc19985e1e",
    "cat": "g",
