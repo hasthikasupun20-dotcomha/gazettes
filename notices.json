@@ -1,7 +1,18 @@
 {
- "updated": "2027-01-01T07:06:51Z",
+ "updated": "2027-01-01T15:45:58Z",
  "source": "wp-json",
  "notices": [
+  {
+   "id": "efdcfc5885b6",
+   "cat": "g",
+   "title": "GCE A/L Vocational Stream Application 2027/2028 – Grade 12 Admission",
+   "org": null,
+   "date": "2027-01-01",
+   "closing": "2027-01-20",
+   "url": "https://www.gazette.lk/2027/01/gce-a-l-vocational-stream-application-2027-2028-grade-12-admission.html",
+   "firstSeen": "2027-01-01T15:45:58Z",
+   "modified": "2027-01-01T15:09:32"
+  },
   {
    "id": "cbc004d74fda",
    "cat": "g",
